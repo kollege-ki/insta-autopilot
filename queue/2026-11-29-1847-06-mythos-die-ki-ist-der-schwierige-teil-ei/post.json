@@ -1,0 +1,62 @@
+{
+  "pillar": "making_of",
+  "format": "mythos",
+  "title": "Mythos: Die KI ist der schwierige Teil einer KI-Pipeline",
+  "slides": [
+    {
+      "headline": "Der schwierigste Teil unserer KI-Pipeline? Eine *E-Mail-Adresse*.",
+      "body": "Und danach wurde es nicht einfacher."
+    },
+    {
+      "headline": "Alle fürchten den *Prompt*",
+      "body": "Die Annahme: Die KI ist der knifflige Teil. Modelle, Prompts, Halluzinationen. Bei uns hakte es früher – schon beim Anmelden."
+    },
+    {
+      "headline": "GitHub wollte unsere *Hotmail* nicht",
+      "body": "Neuer Account, Outlook- oder Hotmail-Adresse – nicht angenommen. Die Lösung war banal: eine Gmail-Adresse."
+    },
+    {
+      "headline": "Meta gab uns nur *Unified Login*",
+      "body": "Neue Apps bekamen bei Meta nur noch diese Login-Variante. Eine Wahl hatten wir nicht. Also damit weiterbauen."
+    },
+    {
+      "headline": "Der *Token* sah anders aus",
+      "body": "Der Token ist der Schlüssel, mit dem die Pipeline postet. Unserer hatte nicht die Form, die wir erwartet hatten. Die Pipeline musste umgebaut werden."
+    },
+    {
+      "headline": "Und die KI? Hakte an der *Verwaltung*",
+      "body": "Auch Claude lief nicht sofort: Key ohne Workspace, nicht unterstütztes Tool-Format, zu lange Antworten. Die meisten Probleme lagen bei Einstellungen, nicht beim Schreiben."
+    },
+    {
+      "headline": "Plan Zeit für die *Türen* ein",
+      "body": "Baust du selbst so etwas? Rechne mit Konten, Freigaben und Schlüsseln. Dort steckt die Wartezeit.",
+      "box": "Mail-Adresse → Ausweich-Adresse bereithalten\nMeta-App → Login-Variante vorab prüfen\nToken → erst anschauen, dann einbauen\nKI-Key → Workspace zuordnen"
+    }
+  ],
+  "caption": "Diese Page schreibt, gestaltet und postet sich selbst: Claude schreibt, ein Python-Script baut die Slides, GitHub Actions postet, ein Mensch gibt frei.\n\nDie meisten Tutorials zeigen den Prompt. Fast keines zeigt den Tag davor – an dem man mit Anmeldemasken, Login-Varianten und Schlüsseln kämpft. Dabei veralten genau diese Schritte am schnellsten. Was heute stimmt, sieht in drei Monaten vielleicht schon anders aus.\n\nUnser Tipp deshalb: Behandle das Setup als eigenes Projekt, nicht als Vorarbeit. Und schreib mit, was schiefgeht. Wir machen das in einem Journal – daraus entsteht auch dieser Post.\n\nWo ist dein letztes KI-Projekt hängen geblieben: bei der KI – oder schon davor?",
+  "hashtags": [
+    "BuildInPublic",
+    "KIPipeline",
+    "GitHubActions",
+    "Automatisierung",
+    "KollegeKI"
+  ],
+  "review_notes": "Alle Hürden stammen aus dem Journal vom 11.11.2026, keine Websuche. Bitte vor dem Posten prüfen: 1) Nimmt GitHub bei neuen Accounts weiterhin keine Outlook-/Hotmail-Adressen an? Falls sich das geändert hat, als damaligen Stand formulieren (z. B. „im November“). 2) Heißt die Meta-Login-Variante offiziell genau „Unified Login“? 3) Die Formulierung zum Token bleibt bewusst vage, das Journal nennt keine Details. Bitte keine erfundenen Details zur Form des Tokens ergänzen.",
+  "caption_final": "Diese Page schreibt, gestaltet und postet sich selbst: Claude schreibt, ein Python-Script baut die Slides, GitHub Actions postet, ein Mensch gibt frei.\n\nDie meisten Tutorials zeigen den Prompt. Fast keines zeigt den Tag davor – an dem man mit Anmeldemasken, Login-Varianten und Schlüsseln kämpft. Dabei veralten genau diese Schritte am schnellsten. Was heute stimmt, sieht in drei Monaten vielleicht schon anders aus.\n\nUnser Tipp deshalb: Behandle das Setup als eigenes Projekt, nicht als Vorarbeit. Und schreib mit, was schiefgeht. Wir machen das in einem Journal – daraus entsteht auch dieser Post.\n\nWo ist dein letztes KI-Projekt hängen geblieben: bei der KI – oder schon davor?\n\nErstellt mit KI-Unterstützung.\n\n#BuildInPublic #KIPipeline #GitHubActions #Automatisierung #KollegeKI",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 34.9,
+    "thumb_offset_ms": 1100,
+    "music": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "pillar": "skill",
+  "format": "fehler",
+  "title": "Der Austriazismen-Skill: Damit die KI endlich Jänner sagt",
+  "slides": [
+    {
+      "headline": "Du tippst „schreib österreichisch“ – und kriegst *Oida*?",
+      "body": "Drei Nachrichten später heißt es dann wieder Januar."
+    },
+    {
+      "headline": "Die KI kennt *zwei* Österreichs",
+      "body": "Das Klischee aus Kabarett und Werbung. Und das Deutsch aus Bescheid, Speisekarte und Elternbrief. Ein vager Einzeiler lädt zum *Klischee* ein."
+    },
+    {
+      "headline": "Und dann *vergisst* sie es wieder",
+      "body": "Ein Satz im Chat ist eine Bitte, keine Regel. Je länger der Chat, desto weiter rutscht die Bitte nach hinten."
+    },
+    {
+      "headline": "Mach eine *Regel* draus, keine Bitte",
+      "body": "Die nächsten drei Kästen kommen einmal in eine Projekt-Anweisung in Claude oder ChatGPT – oder in einen *Skill* für Claude. Fertig."
+    },
+    {
+      "headline": "Die *Begriffsliste* zum Kopieren",
+      "body": "Auch die Grammatik gehört rein – nicht nur Wörter.",
+      "box": "Schreib österreichisches Standarddeutsch.\nJanuar → Jänner\nTomate → Paradeiser\nKartoffel → Erdapfel\nQuark → Topfen\nSahne → Schlagobers\ndieses Jahr → heuer\nAbitur → Matura\nTüte → Sackerl\nhat gesessen → ist gesessen"
+    },
+    {
+      "headline": "Sag ihr auch, was sie *lassen* soll",
+      "body": "Gegenbeispiele bremsen die Übertreibung. Nenn genau, was nach *Kabarett* klingt.",
+      "box": "Kein Dialekt → kein Oida, leiwand, gell\nKein Servus in Geschäftsmails\nKein Schmäh, außer ich verlange ihn\nNur tauschen, wo Österreich wirklich anders sagt\nZitate, Namen, Fachbegriffe → nie tauschen"
+    },
+    {
+      "headline": "Und wenn *Deutschland* mitliest?",
+      "body": "Bei Topfen stutzt man in Hamburg. Darum eine dritte Regel für gemischtes Publikum.",
+      "box": "Leser auch in DE/CH →\nverständliche Wörter bleiben (Jänner, Sackerl)\nunklare beim ersten Mal erklären: Matura (Abitur)\nZutaten, Ämter → im Zweifel neutral\nZielgruppe unklar → nachfragen, nicht raten"
+    },
+    {
+      "headline": "Vier Testaufträge – dann *weißt* du's",
+      "body": "Teste die Regel gleich nach dem Einrichten – mit Wörtern, die gern kippen.",
+      "box": "Einkaufsliste für Gulasch-Abend → Erdäpfel? Paradeiser?\nMail an Kundin in Graz → kein Oida, kein Servus?\nBewerbung für Köln → Matura erklärt?\nRückblick aufs Jahr → heuer statt dieses Jahr?"
+    }
+  ],
+  "caption": "Der Fehler liegt nicht bei der KI – sondern im Wort „österreichisch“. Es ist zu ungenau. Die KI muss raten, ob du Speisekarte oder Kabarett meinst.\n\nEine Begriffsliste mit Gegenbeispielen nimmt ihr das Raten ab. Und weil sie als Projekt-Anweisung oder Skill gespeichert ist, tippst du sie nie wieder.\n\nDasselbe Muster funktioniert überall, wo Sprache regional oder intern ist: Schweizer Texte ohne ß, mit Velo und parkieren. Oder das Vokabular deiner Firma, das die KI ständig „korrigiert“.\n\nWelches Wort musst du der KI am öftesten ausbessern?",
+  "hashtags": [
+    "Austriazismen",
+    "KIaufDeutsch",
+    "ClaudeSkills",
+    "PromptTipps",
+    "Österreichisch"
+  ],
+  "review_notes": "Projekt-Anweisungen gibt es in Claude und in ChatGPT (bestätigt). Bewusst keine Angaben zu Tarifen: Claudes Hilfe-Seiten widersprechen sich (Projekte für alle inkl. Free, an einer Stelle heißt es aber, Projekt-Anweisungen gäbe es nur in Bezahl-Plänen). Skills in Claude: SKILL.md, Upload unter Customize → Skills. Bitte prüfen: Eine SKILL.md braucht oben Name und Beschreibung (Frontmatter), und Claude lädt den Skill nur, wenn die Beschreibung zur Aufgabe passt – im Post steht deshalb nicht mehr, dass er „in jedem Chat“ gilt. Die Austriazismen (Jänner, Paradeiser, Erdapfel, Topfen, Schlagobers, heuer, Matura, Sackerl, „ist gesessen“) und die Schweizer Beispiele in der Caption (kein ß, Velo, parkieren) stammen aus eigenem Wissen – bitte kurz gegenlesen. Außerdem prüfen, ob „Sackerl“ in Deutschland wirklich ohne Erklärung verstanden wird (steht in Slide 7 als Beispiel für ein verständliches Wort). Quelle: https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects | Quelle: https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features | Quelle: https://help.openai.com/en/articles/10169521-projects-in-chatgpt | Quelle: https://code.claude.com/docs/en/skills",
+  "caption_final": "Der Fehler liegt nicht bei der KI – sondern im Wort „österreichisch“. Es ist zu ungenau. Die KI muss raten, ob du Speisekarte oder Kabarett meinst.\n\nEine Begriffsliste mit Gegenbeispielen nimmt ihr das Raten ab. Und weil sie als Projekt-Anweisung oder Skill gespeichert ist, tippst du sie nie wieder.\n\nDasselbe Muster funktioniert überall, wo Sprache regional oder intern ist: Schweizer Texte ohne ß, mit Velo und parkieren. Oder das Vokabular deiner Firma, das die KI ständig „korrigiert“.\n\nWelches Wort musst du der KI am öftesten ausbessern?\n\nErstellt mit KI-Unterstützung.\n\n#Austriazismen #KIaufDeutsch #ClaudeSkills #PromptTipps #Österreichisch",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 34.8,
+    "thumb_offset_ms": 1700,
+    "music": null
+  }
+}

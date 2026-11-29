@@ -1,0 +1,72 @@
+{
+  "pillar": "workflow",
+  "format": "zweckfremd",
+  "title": "Die Einkaufsliste, die deinen Supermarkt kennt",
+  "slides": [
+    {
+      "headline": "Warum du im Supermarkt dreimal zum *Kühlregal* läufst",
+      "body": "Die KI kann das abstellen. Sie muss nur einmal deinen *Laden* kennenlernen."
+    },
+    {
+      "headline": "Geh deine Filiale *einmal* ab",
+      "body": "Vom Eingang bis zur Kassa. Notier jede Abteilung in der Reihenfolge, in der du vorbeikommst. Kostet dich genau *einen* Einkauf.",
+      "box": "1 Obst & Gemüse → 2 Brot & Gebäck → 3 Molkerei → 4 Käse & Wurst → 5 Nudeln, Reis, Konserven → 6 Gewürze & Backen → 7 Tiefkühl → 8 Drogerie → 9 Getränke"
+    },
+    {
+      "headline": "Daraus wird eine *feste* Anweisung",
+      "body": "Leg sie als Projekt-Anweisung ab oder kopier sie jede Woche mit rein. Ab dann kennt die KI *deinen* Laden.",
+      "box": "Mein Supermarkt: [Filiale]. Regal-Reihenfolge: [deine Liste]. Sortiere jede Einkaufsliste exakt so, Abteilungen als Überschriften. Unbekanntes Produkt → Block „Wo steht das?“ ganz unten. Nicht raten."
+    },
+    {
+      "headline": "Erst der *Essensplan*, dann die Zutaten",
+      "body": "Die KI plant die Woche und zieht die Zutaten raus. Gleiches soll sie *zusammenfassen* – sonst steht Zwiebel dreimal drauf.",
+      "box": "Essensplan Mo–Fr, 2 Personen, max. 30 Min. Kochzeit. Dann alle Zutaten mit Mengen. Doppelte zusammenfassen → „Zwiebeln 3 Stk (Mo + Do)“."
+    },
+    {
+      "headline": "Den Vorrat fragt die *KI* ab",
+      "body": "Du tippst deine Speisekammer nicht ab. Die KI fragt die Basics als nummerierte Liste – du antwortest nur mit *Zahlen*.",
+      "box": "Bevor du die Liste schreibst: Frag mich nummeriert, welche Grundzutaten aus dem Plan ich schon habe. Ich antworte nur mit Nummern. Streich, was da ist.\n\nKI → 1 Reis · 2 Olivenöl · 3 Passata · 4 Knoblauch\nDu → „1, 3“"
+    },
+    {
+      "headline": "Tahini? Die KI darf nicht *raten*",
+      "body": "Manches steht in jeder Filiale woanders. Unklares landet in „Wo steht das?“. Einmal nachschauen, Anweisung *ergänzen* – nächste Woche sitzt es."
+    },
+    {
+      "headline": "Eine Liste in *Gehrichtung*",
+      "body": "Von oben nach unten lesen, von vorne nach hinten gehen. Kein *Zurücklaufen*.",
+      "box": "OBST & GEMÜSE: Zwiebeln 3 (Mo+Do) · Paprika 2\nMOLKEREI: Joghurt 500 g\nNUDELN & CO: Penne 500 g\nTIEFKÜHL: Erbsen\nWO STEHT DAS?: Tahini"
+    },
+    {
+      "headline": "Zwei Supermärkte? Zwei *Reihenfolgen*",
+      "body": "Diskonter unter der Woche, großer Markt am Samstag? Leg beide an und schreib in den Prompt nur noch, *wohin* du gehst.",
+      "box": "Laden A (Diskonter): [Reihenfolge]\nLaden B (Samstag): [Reihenfolge]\nHeute → Laden B"
+    }
+  ],
+  "caption": "Eine Einkaufsliste entsteht meist in Kochreihenfolge: Montag, Dienstag, Mittwoch. Dein Supermarkt ist aber in Gehreihenfolge gebaut. Genau diese Lücke schließt die KI – wenn du ihr einmal sagst, wie dein Laden aussieht.\n\nDas Prinzip dahinter funktioniert auch woanders: Die KI sortiert nicht nach ihrer Logik, sondern nach deiner Realität. Baumarkt-Liste nach Gängen, Packliste nach Kofferfächern, Umzugskartons nach Zimmern.\n\nUnd der Block „Wo steht das?“ ist kein Fehler, sondern Absicht. Lieber eine ehrliche Lücke als ein Produkt, das falsch einsortiert ist und dich doch wieder zurücklaufen lässt.\n\nWie läufst du deinen Supermarkt ab – Obst zuerst oder Getränke zuerst?",
+  "hashtags": [
+    "einkaufsliste",
+    "essensplanung",
+    "kiimalltag",
+    "promptvorlage",
+    "wochenplan"
+  ],
+  "review_notes": "Keine tool-spezifischen Details außer „Projekt-Anweisung“: Projekte mit eigenen Anweisungen gibt es meines Wissens bei ChatGPT und Claude – nicht per Websuche geprüft, aber bewusst allgemein formuliert (Alternative „jede Woche mit reinkopieren“ steht dabei). Vor dem Posten kurz prüfen, ob die Funktion in beiden Tools noch so heißt bzw. existiert. Die Regal-Reihenfolge und die Beispielliste sind ausdrücklich Beispiele, keine Erfahrung der Page. Keine Supermarkt-Marken genannt, damit es nicht nach Werbung aussieht.",
+  "caption_final": "Eine Einkaufsliste entsteht meist in Kochreihenfolge: Montag, Dienstag, Mittwoch. Dein Supermarkt ist aber in Gehreihenfolge gebaut. Genau diese Lücke schließt die KI – wenn du ihr einmal sagst, wie dein Laden aussieht.\n\nDas Prinzip dahinter funktioniert auch woanders: Die KI sortiert nicht nach ihrer Logik, sondern nach deiner Realität. Baumarkt-Liste nach Gängen, Packliste nach Kofferfächern, Umzugskartons nach Zimmern.\n\nUnd der Block „Wo steht das?“ ist kein Fehler, sondern Absicht. Lieber eine ehrliche Lücke als ein Produkt, das falsch einsortiert ist und dich doch wieder zurücklaufen lässt.\n\nWie läufst du deinen Supermarkt ab – Obst zuerst oder Getränke zuerst?\n\nErstellt mit KI-Unterstützung.\n\n#einkaufsliste #essensplanung #kiimalltag #promptvorlage #wochenplan",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 35.0,
+    "thumb_offset_ms": 1600,
+    "music": null
+  }
+}
