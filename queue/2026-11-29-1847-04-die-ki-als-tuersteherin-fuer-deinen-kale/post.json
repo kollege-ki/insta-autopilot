@@ -1,0 +1,70 @@
+{
+  "pillar": "skill",
+  "format": "rolle",
+  "title": "Die KI als Türsteherin für deinen Kalender",
+  "slides": [
+    {
+      "headline": "Welcher deiner Termine käme an einer *Türsteherin* vorbei?",
+      "body": "Sie stellt jeder Einladung vier Fragen. Und schreibt die Absage gleich mit."
+    },
+    {
+      "headline": "Eine Türsteherin *diskutiert* nicht",
+      "body": "Sie hat eine Liste, prüft jeden gleich und sagt klar: rein, raus oder später. Genau so baust du den *Skill*."
+    },
+    {
+      "headline": "Fällt eine *Entscheidung* – und braucht es dich?",
+      "body": "Kein Beschluss in Sicht? Dann ist es ein Update. Entscheiden andere? Dann reicht oft dein *Input* vorab."
+    },
+    {
+      "headline": "Reicht eine *Mail*? Gibt es eine *Agenda*?",
+      "body": "Reine Info kannst du lesen statt anhören. Keine Agenda heißt: Niemand weiß, wofür die Stunde gut ist."
+    },
+    {
+      "headline": "Der Skill zum *Kopieren*",
+      "body": "Leg ihn als Projekt-Anweisung oder Skill ab. Dann kopierst du nur noch die Einladung rein.",
+      "box": "Du bist meine Kalender-Türsteherin. Prüfe jede Einladung:\nFällt eine Entscheidung?\nBraucht es dafür mich?\nBraucht es ein Gespräch – oder reicht eine Mail?\nGibt es eine Agenda?\nUrteil: ZUSAGEN, ABSAGEN oder GEGENVORSCHLAG. Ein Satz Begründung, fertige Antwort in meinem Ton. Info fehlt → nachfragen, nicht raten."
+    },
+    {
+      "headline": "Drei *Urteile*, jedes mit Antwort",
+      "body": "Häng diese Regeln an den Skill an. Dann urteilt sie jedes Mal *gleich*.",
+      "box": "Alles erfüllt → Zusagen\nNur Info → Absagen + Bitte um kurze Mail\nKeine Entscheidung → Absagen + Bitte um Protokoll\nAgenda fehlt → Gegenvorschlag: erst Agenda, dann Termin\nNur kurz gebraucht → Gegenvorschlag: 15 Minuten für meinen Teil"
+    },
+    {
+      "headline": "So klingt ein *Gegenvorschlag*",
+      "body": "Freundlich, konkret, ohne Ausrede. Die Antwort ist fertig – du schickst sie nur noch ab.",
+      "box": "Danke für die Einladung! Damit ich gut vorbereitet bin: Schickst du mir vorab die Agenda und was wir am Ende entscheiden wollen? Falls es nur ein Update ist, reicht mir auch eine kurze Mail."
+    },
+    {
+      "headline": "Die Tür bleibt *deine*",
+      "body": "Sie empfiehlt, du entscheidest. Schreib *Ausnahmen* in den Skill – sonst sagt sie deiner Chefin ab.",
+      "box": "Ausnahmen:\nEinladung von [Name] → immer zusagen\nKundentermine → nie absagen, nur Agenda erfragen\nPrivate Termine → nicht prüfen"
+    }
+  ],
+  "caption": "Die vier Fragen sind nicht nur ein Filter für deinen Kalender. Sie sind auch ein Spiegel.\n\nBevor du selbst eine Einladung verschickst: Lass sie durch dieselbe Tür gehen. Fällt sie durch, wird aus dem Termin vielleicht eine Mail – und jemand anderer bekommt eine Stunde zurück.\n\nWichtig: Die Türsteherin entscheidet nie allein. Sie liefert Urteil und Antworttext, abschicken tust du.\n\nWelche der vier Fragen würde dein nächster Termin nicht bestehen?",
+  "hashtags": [
+    "Meetings",
+    "Kalender",
+    "ClaudeSkills",
+    "KIimBüro",
+    "Zeitmanagement"
+  ],
+  "review_notes": "Ablauf bewusst so formuliert, dass man den Einladungstext reinkopiert – nicht per Kalender-Anbindung (Connector-Details nicht geprüft, daher weggelassen). Skills in Claude: SKILL.md mit Name und Beschreibung, Upload unter Customize → Skills. Alternative: Projekt-Anweisung in Claude oder ChatGPT. Quelle: https://code.claude.com/docs/en/skills | Quelle: https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects | Quelle: https://help.openai.com/en/articles/10169521-projects-in-chatgpt\n\nVor dem Posten prüfen: Der Text in der Box ist direkt als Projekt-Anweisung nutzbar. Als Claude-Skill braucht er zusätzlich den SKILL.md-Kopf mit Name und Beschreibung – bitte prüfen, ob der Menüpfad „Customize → Skills“ noch aktuell ist. Außerdem überlegen, ob ein kurzer Hinweis in die Caption gehört: Dienstliche Einladungen nur einfügen, wenn das die Firmenrichtlinien zum Einsatz von KI-Tools erlauben.",
+  "caption_final": "Die vier Fragen sind nicht nur ein Filter für deinen Kalender. Sie sind auch ein Spiegel.\n\nBevor du selbst eine Einladung verschickst: Lass sie durch dieselbe Tür gehen. Fällt sie durch, wird aus dem Termin vielleicht eine Mail – und jemand anderer bekommt eine Stunde zurück.\n\nWichtig: Die Türsteherin entscheidet nie allein. Sie liefert Urteil und Antworttext, abschicken tust du.\n\nWelche der vier Fragen würde dein nächster Termin nicht bestehen?\n\nErstellt mit KI-Unterstützung.\n\n#Meetings #Kalender #ClaudeSkills #KIimBüro #Zeitmanagement",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 34.8,
+    "thumb_offset_ms": 966,
+    "music": null
+  }
+}

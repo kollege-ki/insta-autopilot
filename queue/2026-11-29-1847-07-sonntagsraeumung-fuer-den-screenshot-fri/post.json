@@ -1,0 +1,70 @@
+{
+  "pillar": "workflow",
+  "format": "rezept",
+  "title": "Sonntagsräumung für den Screenshot-Friedhof",
+  "slides": [
+    {
+      "headline": "Dein *Screenshot-Friedhof* wird geräumt. Wer überlebt?",
+      "body": "Zehn Minuten, ein Prompt – und eine Zutat, die fast alle vergessen."
+    },
+    {
+      "headline": "*20 Screenshots*, ein Timer, eine KI",
+      "body": "Nimm die letzten 20 aus deiner Galerie – Paketzettel, Chatnachricht, Kochidee, egal. Stell den Timer auf *10 Minuten*.",
+      "box": "20 Screenshots der Woche\n1 Chat-KI, die Bilder liest\nheutiges Datum\n1 Timer"
+    },
+    {
+      "headline": "Erst *aussieben*, dann hochladen",
+      "body": "Kontoauszug, Befund, Chat mit fremden Namen? Die bleiben auf dem Handy. Die sortierst du selbst – die KI muss nicht alles sehen."
+    },
+    {
+      "headline": "Die vergessene Zutat: das *Datum*",
+      "body": "„Bis Freitag“ hilft nur, wenn die KI weiß, welcher Tag heute ist. Verlass dich nicht drauf – schreib das Datum dazu. Dann rechnet sie echte Termine aus."
+    },
+    {
+      "headline": "Alle Bilder, *ein Prompt*",
+      "body": "Lad die Bilder in eine Nachricht. Nimmt die App nicht alle auf einmal? Teil sie auf zwei Nachrichten auf.",
+      "box": "Heute ist Sonntag, [Datum]. Sortier diese Screenshots: ERLEDIGEN, MERKEN, BEHALTEN, LÖSCHEN. Jedes Bild mit Nummer + 3 Wörtern. ERLEDIGEN → Aufgabe mit Fälligkeit. Keine Frist sichtbar → schlag eine vor, Vermerk (geschätzt). MERKEN → Info in einer Zeile. BEHALTEN → nur, was als Bild gebraucht wird. Unklar → Fragezeichen, nicht raten."
+    },
+    {
+      "headline": "Was zu tun ist, kriegt einen *Termin*",
+      "body": "Eine Zeile pro Aufgabe – kopieren, in die To-do-App, fertig. Das *Fragezeichen* ist Absicht: Da schaust du selbst nach.",
+      "box": "Bild 3 · Zahnarzt zurückrufen → Montag\nBild 7 · Paket abholen → Freitag (laut Zettel)\nBild 12 · Konzertkarten kaufen → Mittwoch (geschätzt)\nBild 15 · Gutschein einlösen → ? Ablaufdatum unleserlich"
+    },
+    {
+      "headline": "Was du dir merkst, wird eine *Zeile*",
+      "body": "Buchtipp, Pasta-Idee, Öffnungszeiten: ab damit in deine Notizen. Das Bild braucht's danach nicht mehr.",
+      "box": "Bild 5 · Buchtipp → Titel + wer ihn empfohlen hat\nBild 9 · Pasta-Idee → Zutaten in einer Zeile\nBild 14 · Wertstoffhof → Öffnungszeiten in die Notiz"
+    },
+    {
+      "headline": "Wer überlebt? Fast *niemand*",
+      "body": "Aufgaben in der App, Wissen in der Notiz. Behalte nur, was als Bild zählt – Ticket, QR-Code. Lösch den Rest. Er hat seinen Job getan."
+    }
+  ],
+  "caption": "Ein Screenshot ist ein kleines Versprechen an dich selbst: „Kümmere ich mich später drum.“ Das Problem ist nicht das Versprechen – sondern dass es zwischen Urlaubsfotos und Memes verschwindet.\n\nDeshalb funktioniert die Räumung am besten als fester Termin. Sonntag, Kaffee, Timer. Nicht erst, wenn der Speicher voll ist.\n\nDer Trick steckt im letzten Schritt: Erst wenn die Info woanders steht, traust du dich, das Bild zu löschen. Die KI sortiert nicht für den Papierkorb – sie macht ihn möglich.\n\nWas ist der älteste Screenshot in deiner Galerie – und weißt du noch, warum du ihn gemacht hast?",
+  "hashtags": [
+    "Screenshots",
+    "DigitalAufräumen",
+    "KIimAlltag",
+    "Wochenroutine",
+    "ToDoListe"
+  ],
+  "review_notes": "Upload-Limits bewusst NICHT im Post genannt, weil Quellen widersprüchlich sind (nur Drittseiten, keine offizielle Doku direkt geprüft): ChatGPT laut mehreren Seiten seit Feb. 2026 bis zu 20 Dateien pro Nachricht, andere Seiten nennen noch 10; Free-Plan angeblich nur wenige Uploads pro Tag – mit Gratis-ChatGPT klappen 20 Screenshots evtl. nicht. Claude.ai: 20 Bilder pro Nachricht laut Anthropic-Vision-Doku (zitiert über Drittseiten), Help Center nennt 20 Dateien pro Chat. Gemini-App laut einer Quelle 10 Dateien pro Prompt. Deshalb im Post nur der Hinweis „auf zwei Nachrichten aufteilen“. Falls gewünscht, vor dem Posten in offizieller Doku prüfen und ggf. ergänzen.\n„10 Minuten“ ist als Timer-Anweisung formuliert, nicht als gemessenes Ergebnis – bitte so lassen.\nBeispiele in den Boxen (Zahnarzt, Paket, Buchtipp usw.) sind erfundene Illustrationen, keine echten Erlebnisse der Page.\nSlide 4 bewusst vorsichtig formuliert („verlass dich nicht drauf“): Manche Chat-Apps kennen das aktuelle Datum, andere nicht verlässlich – keine pauschale Aussage über einzelne Tools machen.\nVor dem Posten einmal mit echten Screenshots testen, ob der Prompt in einer gängigen Chat-App wirklich das gezeigte Zeilenformat liefert.\nQuelle: https://www.tinypngnow.com/blog/chatgpt-claude-gemini-image-upload-limits/\nQuelle: https://www.ai-toolbox.co/chatgpt-management-and-productivity/chatgpt-file-upload-limits-2026\nQuelle: https://claudeimagine.com/claude-image-upload-limit\nQuelle: https://www.memorylake.ai/en/blogs/claude-file-upload-limits",
+  "caption_final": "Ein Screenshot ist ein kleines Versprechen an dich selbst: „Kümmere ich mich später drum.“ Das Problem ist nicht das Versprechen – sondern dass es zwischen Urlaubsfotos und Memes verschwindet.\n\nDeshalb funktioniert die Räumung am besten als fester Termin. Sonntag, Kaffee, Timer. Nicht erst, wenn der Speicher voll ist.\n\nDer Trick steckt im letzten Schritt: Erst wenn die Info woanders steht, traust du dich, das Bild zu löschen. Die KI sortiert nicht für den Papierkorb – sie macht ihn möglich.\n\nWas ist der älteste Screenshot in deiner Galerie – und weißt du noch, warum du ihn gemacht hast?\n\nErstellt mit KI-Unterstützung.\n\n#Screenshots #DigitalAufräumen #KIimAlltag #Wochenroutine #ToDoListe",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 34.8,
+    "thumb_offset_ms": 1700,
+    "music": null
+  }
+}

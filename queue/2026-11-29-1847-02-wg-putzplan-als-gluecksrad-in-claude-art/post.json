@@ -1,0 +1,65 @@
+{
+  "pillar": "tool",
+  "format": "rueckwaerts",
+  "title": "WG-Putzplan als Glücksrad in Claude Artifacts",
+  "slides": [
+    {
+      "headline": "Warum ein *Glücksrad* fairer putzt als Excel",
+      "body": "Und warum es trotzdem niemanden ans *Klo* erinnert."
+    },
+    {
+      "headline": "Ein Rad, ein *Klick* – keine Diskussion",
+      "body": "Ein Dreh verteilt alle Aufgaben. Niemand hat entschieden, also streitet auch niemand. Die Woche bleibt *gespeichert* – mit Datum und Verlauf.",
+      "box": "Woche ab 30.11.\nBad → Jonas\nKüche → Mira\nMüll → Sam\nBöden → Lea\nStatus → vergeben"
+    },
+    {
+      "headline": "Prompt eins baut nur das *Rad*",
+      "body": "Klein anfangen. Erst muss das Drehen funktionieren, dann kommt das Speichern. Claude baut es als *Artifact* direkt neben dem Chat.",
+      "box": "Bau mir als Artifact ein klickbares Glücksrad für unseren WG-Putzplan. Namen: Jonas, Mira, Sam, Lea. Aufgaben: Bad, Küche, Müll, Böden. Ein Dreh verteilt alle Aufgaben, keine doppelt. Große Buttons, fürs Handy."
+    },
+    {
+      "headline": "Neu laden – und die Woche ist *weg*",
+      "body": "Ohne Speicher vergisst das Rad jeden Dreh. Artifacts können Daten speichern – nicht im *Gratis*-Plan. Mit geteiltem Speicher sieht die ganze WG dasselbe.",
+      "box": "Speichere jeden Dreh im geteilten Speicher: Datum + Zuteilung. Zeig die letzten 4 Wochen als Verlauf. Niemand bekommt zwei Wochen hintereinander dieselbe Aufgabe."
+    },
+    {
+      "headline": "Das Rad weiß nicht, *wer* klickt",
+      "body": "Geteilter Speicher kennt keine Personen. Wer das Bad zieht, könnte einfach nochmal drehen. Der dritte Prompt *sperrt* das.",
+      "box": "Pro Woche nur ein Dreh. Danach Button grau, Text: „Diese Woche ist vergeben“. Neuer Dreh erst ab Montag. Kein Reset-Button."
+    },
+    {
+      "headline": "Vor dem Teilen: *privates* Fenster",
+      "body": "Freigabe auf „Jeder mit dem Link“. Dann den Link im privaten Browserfenster öffnen. Lädt das Rad? Bleibt der Dreh? Erst dann in die *WG-Gruppe*."
+    },
+    {
+      "headline": "Es erinnert niemanden ans *Klo*",
+      "body": "Ein Artifact läuft nur, solange es offen ist. Kein Montags-Wecker, keine Push-Nachricht. Das übernimmt ein wiederkehrender *Kalendertermin* – mit dem Link drin."
+    }
+  ],
+  "caption": "Zufall allein ist nicht fair. Ein echtes Rad kann dieselbe Person dreimal hintereinander ins Bad schicken. Fair macht es erst eine Zeile im zweiten Prompt: nie zwei Wochen hintereinander dieselbe Aufgabe.\n\nDer Verlauf erledigt den Rest. Er beendet den Satz „Ich hatte doch schon dreimal Bad!“, weil die letzten Wochen einfach dastehen.\n\nUnd die Sperre ist kein Misstrauen, sondern Ehrlichkeit gegenüber dem Werkzeug. Geteilter Speicher weiß nicht, wer klickt. Also muss die Regel ins Rad selbst.\n\nWelche Aufgabe will bei euch wirklich niemand – und würdet ihr sie einem Rad überlassen?",
+  "hashtags": [
+    "wgleben",
+    "putzplan",
+    "claudeai",
+    "artifacts",
+    "kiimalltag"
+  ],
+  "review_notes": "WICHTIG: Die Page hat das Rad nicht selbst gebaut – Slide 2 beschreibt das Zielbild, die Slides formulieren „wo es hakt“ aus der Doku, nicht als eigenes Erlebnis. Vor dem Posten die drei Prompts einmal selbst in Claude durchspielen; wenn es klappt, gern einen echten Screenshot ergänzen. Beim Durchspielen besonders prüfen, ob Claude die Regel „nie zwei Wochen hintereinander dieselbe Aufgabe“ zusammen mit dem Zufall sauber umsetzt.\n\nGeprüft (Stand Ende Nov. 2026): Artifacts können Daten zwischen Sitzungen speichern, persönlich oder geteilt. Persistenter Speicher laut mehreren Quellen auf Pro, Max, (Ultra,) Team, Enterprise – nicht im Free-Plan. Slide 4 sagt darum nur „nicht im Gratis-Plan“ – vor dem Posten auf der offiziellen Anthropic-Plan-/Hilfeseite gegenchecken. Speicherlimit bewusst weggelassen: Quellen widersprechen sich (20 MB vs. 100 MB/25.000 Einträge). Geteilter Speicher unterscheidet laut Quelle nicht zwischen Personen. Neue Artifacts brauchen laut Hilfe-Center kein Veröffentlichen mehr, um zu speichern.\n\nTeilen: Die Regeln hat Anthropic 2026 mehrfach geändert. Aktuelle Hilfeseite: Die meisten Artifacts mit „Anyone with the link“ öffnen ohne Claude-Konto; ältere Fassung: alle brauchen ein Konto. Darum nur der Tipp mit dem privaten Fenster, keine feste Aussage. Artifacts, die Claude selbst aufrufen oder Apps anbinden, können nicht per „Anyone with the link“ geteilt werden – das Rad tut beides nicht. Deutsches UI-Label („Jeder mit dem Link“) vor dem Posten in der App prüfen.\n\n„Läuft nur, solange offen, kein Zeitplan“ stammt aus einer Drittquelle (contextbolt) – passt zur Doku, kurz gegenchecken.\n\nQuelle: https://support.anthropic.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them\nQuelle: https://support.claude.com/en/articles/9547008-share-artifacts\nQuelle: https://contextbolt.com/blog/claude-artifacts/\nQuelle: https://homespun.dev/guides/can-claude-artifacts-store-data\nQuelle: https://www.geeky-gadgets.com/claude-artifacts-team-collaboration/",
+  "caption_final": "Zufall allein ist nicht fair. Ein echtes Rad kann dieselbe Person dreimal hintereinander ins Bad schicken. Fair macht es erst eine Zeile im zweiten Prompt: nie zwei Wochen hintereinander dieselbe Aufgabe.\n\nDer Verlauf erledigt den Rest. Er beendet den Satz „Ich hatte doch schon dreimal Bad!“, weil die letzten Wochen einfach dastehen.\n\nUnd die Sperre ist kein Misstrauen, sondern Ehrlichkeit gegenüber dem Werkzeug. Geteilter Speicher weiß nicht, wer klickt. Also muss die Regel ins Rad selbst.\n\nWelche Aufgabe will bei euch wirklich niemand – und würdet ihr sie einem Rad überlassen?\n\nErstellt mit KI-Unterstützung.\n\n#wgleben #putzplan #claudeai #artifacts #kiimalltag",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 34.8,
+    "thumb_offset_ms": 1333,
+    "music": null
+  }
+}

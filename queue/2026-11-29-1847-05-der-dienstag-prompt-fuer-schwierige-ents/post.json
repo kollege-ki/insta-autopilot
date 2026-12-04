@@ -1,0 +1,68 @@
+{
+  "pillar": "prompt",
+  "format": "experiment",
+  "title": "Der Dienstag-Prompt für schwierige Entscheidungen",
+  "slides": [
+    {
+      "headline": "Schwere Entscheidung? Frag nicht nach Gründen – frag nach *Dienstag*.",
+      "body": "Deine Pro/Contra-Liste verschweigt etwas Wichtiges."
+    },
+    {
+      "headline": "Listen wiegen Argumente, nicht *Alltag*",
+      "body": "Pro und Contra zählen Gründe. Leben tust du aber keinen Grund – sondern einen Dienstag. Mit Wecker, Arbeitsweg und Abendessen."
+    },
+    {
+      "headline": "Warum ausgerechnet *Dienstag*?",
+      "body": "Kein Wochenende, kein Urlaub, kein Neustart. Den Dienstag lebst du am häufigsten – und denkst ihn am seltensten mit."
+    },
+    {
+      "headline": "Lass die KI zwei *Dienstage* schreiben",
+      "body": "Einmal mit Option A, einmal mit Option B. Gleicher Tag, gleiche Uhrzeit. Nichts Besonderes passiert.",
+      "box": "Ich schwanke zwischen A: [Option] und B: [Option]. Beschreib meinen ganz normalen Dienstag in einem halben Jahr – einmal mit A, einmal mit B. Von 7 bis 22 Uhr, konkret, ohne Bewertung, ohne Highlights. Über mich: [Wohnort, Arbeit, Familie, Gewohnheiten]."
+    },
+    {
+      "headline": "Die KI kennt deinen Dienstag *nicht*",
+      "body": "Sie füllt Lücken mit Klischees. Korrigier sie. Jeder Fehler, der dich stört, verrät, was dir wichtig ist.",
+      "box": "Pendelzeit falsch → nachtragen\nKinder fehlen → ergänzen\nAbend zu rosig → realistischer\nKollegen fehlen → dazuschreiben"
+    },
+    {
+      "headline": "Lies beide – und achte aufs *Aufatmen*",
+      "body": "Bei welcher Version wird es innen leichter? Bei welcher ziehen sich die Schultern hoch? Notier es, bevor du nachdenkst."
+    },
+    {
+      "headline": "Jetzt der *schlechte* Dienstag",
+      "body": "Lass beide Tage noch einmal schreiben – diesmal geht etwas schief. Welcher schlechte Tag ist erträglicher? Oft sagt das mehr als der gute.",
+      "box": "Schreib beide Dienstage noch einmal. Diesmal ein schlechter Tag: zu wenig Schlaf, Regen, etwas geht schief. Gleiche Regeln, keine Bewertung."
+    },
+    {
+      "headline": "Der Dienstag entscheidet *nicht* für dich",
+      "body": "Er ersetzt kein Nachdenken. Er zeigt nur, was deine Liste weglässt: wie sich ein ganz normaler Tag damit anfühlt."
+    }
+  ],
+  "caption": "Pro/Contra-Listen haben ein Problem: Sie lassen sich gewinnen. Wer lange genug sucht, findet für jede Option noch ein Argument.\n\nEin ganz normaler Dienstag lässt sich nicht so leicht schönrechnen. Er zeigt den Arbeitsweg, die Abende, die Leute um dich herum – also das, was jede Woche wiederkommt.\n\nDein Aufatmen beim Lesen ist keine fertige Antwort. Es ist ein Hinweis, den du ernst nehmen kannst. Am besten testest du es an etwas Greifbarem: Umzug oder bleiben, neues Team oder altes, Projekt annehmen oder absagen.\n\nWelche Entscheidung würdest du gern einmal als Dienstag lesen?",
+  "hashtags": [
+    "KIPrompts",
+    "EntscheidungenTreffen",
+    "KIimAlltag",
+    "PromptIdeen"
+  ],
+  "review_notes": "Der Prompt fragt nach persönlichen Angaben (Wohnort, Familie, Gewohnheiten). Prüfen, ob ein kurzer Hinweis in die Caption soll, nur so viel preiszugeben wie nötig. Keine Tool-Details, Zahlen oder Erlebnisse der Page enthalten.",
+  "caption_final": "Pro/Contra-Listen haben ein Problem: Sie lassen sich gewinnen. Wer lange genug sucht, findet für jede Option noch ein Argument.\n\nEin ganz normaler Dienstag lässt sich nicht so leicht schönrechnen. Er zeigt den Arbeitsweg, die Abende, die Leute um dich herum – also das, was jede Woche wiederkommt.\n\nDein Aufatmen beim Lesen ist keine fertige Antwort. Es ist ein Hinweis, den du ernst nehmen kannst. Am besten testest du es an etwas Greifbarem: Umzug oder bleiben, neues Team oder altes, Projekt annehmen oder absagen.\n\nWelche Entscheidung würdest du gern einmal als Dienstag lesen?\n\nErstellt mit KI-Unterstützung.\n\n#KIPrompts #EntscheidungenTreffen #KIimAlltag #PromptIdeen",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 34.9,
+    "thumb_offset_ms": 1100,
+    "music": null
+  }
+}
