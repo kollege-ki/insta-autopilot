@@ -1,0 +1,68 @@
+{
+  "pillar": "workflow",
+  "format": "rueckwaerts",
+  "title": "20 Jahresend-Grüße, jeder mit einem echten Detail",
+  "slides": [
+    {
+      "headline": "Drei Grüße, die nach dir klingen. Getippt: je eine *Zeile*.",
+      "body": "Welche Zeile das war, siehst du gleich."
+    },
+    {
+      "headline": "Für die Kollegin mit dem *Makro*",
+      "box": "Liebe Petra, ohne dein Excel-Makro wär der März-Abschluss mein persönlicher Weltuntergang geworden. Danke fürs Retten – und schöne Feiertage!"
+    },
+    {
+      "headline": "Für den Nachbarn mit der *Gießkanne*",
+      "box": "Lieber Herr Huber, drei Wochen haben Sie im August meine Tomaten gegossen. Sie haben überlebt – die ersten im Sommer gehören Ihnen. Frohe Weihnachten!"
+    },
+    {
+      "headline": "Für die Tante mit den *Kipferln*",
+      "box": "Liebe Tante Gerti, heuer hab ich deine Vanillekipferl endlich hinbekommen. Fast so gut wie deine. Fast. Frohe Weihnachten!"
+    },
+    {
+      "headline": "Das hast du *wirklich* getippt",
+      "body": "Pro Person eine Zeile: Name, Anrede, ein echtes *Detail* aus diesem Jahr. Mehr nicht.",
+      "box": "Petra | du | Excel-Makro, März-Abschluss gerettet\nHerr Huber | Sie | Tomaten gegossen, 3 Wochen Aug., haben überlebt → kriegt die ersten\nTante Gerti | du | ihre Vanillekipferl, heuer geschafft, fast so gut"
+    },
+    {
+      "headline": "Die KI darf nur dieses Detail *nutzen*",
+      "body": "Alle 20 Zeilen auf einmal rein. Die wichtigste Regel: nichts *dazuerfinden*.",
+      "box": "Jede Zeile: Name | Anrede | Detail.\nSchreib pro Zeile einen Jahresend-Gruß, max. 3 Sätze.\nNur das Detail aus der Zeile – nichts erfinden.\nAnrede wie angegeben.\nVerboten: „besinnlich“, „die Liebsten“, „erfolgreiches neues Jahr“.\nZu wenig Material → „Detail fehlt“ statt Gruß."
+    },
+    {
+      "headline": "Passt der Satz zu jedem? *Streichen*.",
+      "body": "Die Grußformel am Ende darf bleiben. Alles davor muss genau *dieser* Person gehören.",
+      "box": "„besinnliche Feiertage“ → raus\n„Zeit mit deinen Liebsten“ → raus\n„alles Gute für 2027“ → raus\n„die Tomaten haben überlebt“ → bleibt"
+    },
+    {
+      "headline": "Kein Detail? Das ist die *Antwort*.",
+      "body": "Dann hilft dir auch keine KI. Ruf kurz an, frag, wie das Jahr war – und schreib danach. Oder lass es *ehrlich* bleiben."
+    }
+  ],
+  "caption": "Der Trick steckt nicht im Prompt. Er steckt in der Zeile davor. Findest du für jemanden kein echtes Detail, schreibt dir keine KI einen persönlichen Gruß – sie schreibt eine Vorlage, in der zufällig ein Name steht.\n\nNebeneffekt: Die Liste mit 20 Zeilen ist ein kleiner Jahresrückblick. Beim Tippen merkst du, wem du wirklich danken willst – und wem nur aus Gewohnheit.\n\nKurz zu Daten: Du gibst Details über andere Menschen in ein KI-Tool. Vornamen und harmlose Erinnerungen reichen. Gesundheit, Familienkrisen oder Firmeninterna bleiben draußen.\n\nWelches Detail aus diesem Jahr kommt in deinen ersten Gruß?",
+  "hashtags": [
+    "weihnachtsgrüße",
+    "kiworkflow",
+    "promptvorlage",
+    "schreibenmitki"
+  ],
+  "review_notes": "Die drei Grüße und Personen (Petra, Herr Huber, Tante Gerti) sind erfundene Beispiele zum Nachmachen, keine Erlebnisse der Page. Die Stichwortzeilen enthalten bewusst jedes Detail, das im fertigen Gruß vorkommt (z. B. ‚haben überlebt‘, ‚kriegt die ersten‘, ‚fast so gut‘), damit Beispiel und Regel ‚nichts erfinden‘ zusammenpassen. Keine Tool-, Preis- oder Feature-Angaben, daher keine Websuche nötig. Timing: passt für Anfang/Mitte Dezember – rasch posten.",
+  "caption_final": "Der Trick steckt nicht im Prompt. Er steckt in der Zeile davor. Findest du für jemanden kein echtes Detail, schreibt dir keine KI einen persönlichen Gruß – sie schreibt eine Vorlage, in der zufällig ein Name steht.\n\nNebeneffekt: Die Liste mit 20 Zeilen ist ein kleiner Jahresrückblick. Beim Tippen merkst du, wem du wirklich danken willst – und wem nur aus Gewohnheit.\n\nKurz zu Daten: Du gibst Details über andere Menschen in ein KI-Tool. Vornamen und harmlose Erinnerungen reichen. Gesundheit, Familienkrisen oder Firmeninterna bleiben draußen.\n\nWelches Detail aus diesem Jahr kommt in deinen ersten Gruß?\n\nErstellt mit KI-Unterstützung.\n\n#weihnachtsgrüße #kiworkflow #promptvorlage #schreibenmitki",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 34.9,
+    "thumb_offset_ms": 1733,
+    "music": null
+  }
+}

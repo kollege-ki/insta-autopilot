@@ -1,0 +1,67 @@
+{
+  "pillar": "prompt",
+  "format": "experiment",
+  "title": "Die Anti-Version: Lass die KI die schlechteste Fassung deines Textes schreiben",
+  "slides": [
+    {
+      "headline": "Wie viel von deinem Text hätte die *KI* auch geschrieben?",
+      "body": "Um das herauszufinden, bittest du sie, so *schlecht* wie möglich zu schreiben."
+    },
+    {
+      "headline": "„Mach's besser“ bringt dir hier nichts",
+      "body": "Beim Verbessern tauscht die KI alte Floskeln gegen neue. Die *Anti-Version* zeigt dir dagegen, wo der Durchschnitt liegt – und wie nah du dran bist."
+    },
+    {
+      "headline": "Bestell die *schlechteste* Fassung",
+      "body": "Gleiches Thema, gleiche Zielgruppe, gleiche Länge. Nur eben absichtlich beliebig. Ernst gemeint, nicht als Parodie.",
+      "box": "Schreib zum Thema [THEMA] für [ZIELGRUPPE] die langweiligste, austauschbarste Version, die möglich ist. Ca. [N] Wörter. Nimm jeden erwartbaren Einstieg, jede Floskel, jede leere Schlussformel. Keine Ironie, keine Übertreibung – so, wie es tausend andere auch schreiben würden."
+    },
+    {
+      "headline": "Leg beide Texte *nebeneinander*",
+      "body": "Links deine Fassung, rechts die Anti-Version. Markier in deinem Text jeden Satz, der rechts sinngemäß auch vorkommt."
+    },
+    {
+      "headline": "Jeder Treffer ist ein *Füllsatz*",
+      "body": "Wenn die beliebigste Version denselben Satz liefert, sagt er nichts Eigenes. Streich ihn – oder ersetz ihn durch etwas, das nur *du* weißt."
+    },
+    {
+      "headline": "So sehen typische *Treffer* aus",
+      "box": "„In Zeiten von …“ → Einstieg streichen\n„Wir freuen uns sehr“ → worüber genau?\n„Qualität steht im Mittelpunkt“ → ein Beispiel statt Behauptung\n„Bei Fragen gern melden“ → eine konkrete Frage stellen"
+    },
+    {
+      "headline": "Den Abgleich darf die KI machen",
+      "body": "Sie findet Überschneidungen schnell. Was davon raus muss, entscheidest *du* – sie kennt nicht, was dir wichtig ist.",
+      "box": "Text A = mein Text. Text B = absichtlich beliebige Version. Liste jeden Satz aus A, der inhaltlich oder im Ton auch in B stehen könnte. Pro Satz eine Begründung in max. 5 Wörtern. Schreib nichts um."
+    },
+    {
+      "headline": "Was übrig bleibt, gehört *dir*",
+      "body": "Namen, Zahlen, ein echter Fall, eine Meinung mit Kante. Bleibt kaum etwas übrig, braucht dein Text keinen Feinschliff – sondern mehr *Inhalt*."
+    }
+  ],
+  "caption": "Die meisten fragen die KI: „Wie wird mein Text besser?“ Hier fragst du umgekehrt: „Wie sähe er aus, wenn er wirklich schlecht wäre?“ Und dann schaust du, wie viel davon schon in deinem steckt.\n\nDer Test funktioniert auch bei KI-Entwürfen. Teilt dein Entwurf viele Sätze mit der Anti-Version, hat die KI dir den Durchschnitt geliefert. Das ist ein klares Signal: Da fehlt Material von dir, nicht ein besserer Prompt.\n\nTipp: Heb dir die Anti-Version auf. Bei Newsletter, Produkttext oder Vereinsaussendung kannst du jedes Mal dagegen prüfen.\n\nWelcher Satz in deinem letzten Text wäre als Erstes rausgeflogen?",
+  "hashtags": [
+    "schreibenmitki",
+    "promptdesign",
+    "textenmitki",
+    "kiprompts"
+  ],
+  "review_notes": "Keine Tool-spezifischen Details, Preise oder Zahlen enthalten – daher keine Websuche nötig. Inhaltlich abgegrenzt von „Verbiete der KI ihre ersten Ideen“ (dort: Ideenfindung; hier: Text gegen eine bewusst schlechte Version abgleichen) – bitte kurz prüfen, ob sich das für Follower genug unterscheidet. Beispiel-Floskeln in Slide 6 sind frei formuliert, keine echten Kundentexte.",
+  "caption_final": "Die meisten fragen die KI: „Wie wird mein Text besser?“ Hier fragst du umgekehrt: „Wie sähe er aus, wenn er wirklich schlecht wäre?“ Und dann schaust du, wie viel davon schon in deinem steckt.\n\nDer Test funktioniert auch bei KI-Entwürfen. Teilt dein Entwurf viele Sätze mit der Anti-Version, hat die KI dir den Durchschnitt geliefert. Das ist ein klares Signal: Da fehlt Material von dir, nicht ein besserer Prompt.\n\nTipp: Heb dir die Anti-Version auf. Bei Newsletter, Produkttext oder Vereinsaussendung kannst du jedes Mal dagegen prüfen.\n\nWelcher Satz in deinem letzten Text wäre als Erstes rausgeflogen?\n\nErstellt mit KI-Unterstützung.\n\n#schreibenmitki #promptdesign #textenmitki #kiprompts",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 34.8,
+    "thumb_offset_ms": 1666,
+    "music": null
+  }
+}

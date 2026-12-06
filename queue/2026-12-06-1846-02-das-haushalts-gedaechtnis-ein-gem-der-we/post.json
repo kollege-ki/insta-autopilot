@@ -1,0 +1,70 @@
+{
+  "pillar": "skill",
+  "format": "rezept",
+  "title": "Das Haushalts-Gedächtnis: Ein Gem, der weiß, welche Glühbirne ins Bad gehört",
+  "slides": [
+    {
+      "headline": "Baumarkt, Regal 14: Welche *Birne* gehört ins Bad?",
+      "body": "Du hast es einmal gewusst. Dein Handy könnte es für immer wissen."
+    },
+    {
+      "headline": "Du kennst dein Zuhause – nur nicht *auswendig*",
+      "body": "Sockel der Badlampe. Filter der Dunstabzugshaube. Beutel für den Staubsauger. Alles steht irgendwo. Nur nicht dort, wo du gerade stehst."
+    },
+    {
+      "headline": "Ein Rundgang mit der *Kamera*",
+      "body": "Geh einmal durch die Wohnung. Fotografier Typenschilder, alte Leuchtmittel, Filter. Dann lass die KI aus den Fotos eine Liste machen.",
+      "box": "Ich schicke dir Fotos, Raum für Raum, und nenne jeweils den Raum. Lies die Typenschilder. Pro Gerät eine Zeile: Raum → Gerät → Modell → Verbrauchsteil. Was du nicht sicher lesen kannst: „?“ statt raten."
+    },
+    {
+      "headline": "So sieht die *Liste* aus",
+      "body": "Eine Zeile pro Ding. Fragezeichen sind erlaubt – die füllst du beim nächsten Rundgang.",
+      "box": "Bad, Decke → Sockel [vom alten Leuchtmittel], warmweiß\nStaubsauger → [Modell], Beutel [Typ]\nDunstabzug → Fettfilter [Maße]\nTherme → Wartung jährlich, zuletzt [Monat]\nRauchmelder Flur → Batterie ?"
+    },
+    {
+      "headline": "Die Liste lebt in *Google Drive*",
+      "body": "Speicher sie als Google Doc. Hängst du sie aus Drive an einen Gem, liest er immer die neueste Version. Neue Lampe? Doc ändern, fertig."
+    },
+    {
+      "headline": "Lieber *„Nicht notiert“* als geraten",
+      "body": "Ein Gedächtnis, das erfindet, ist schlimmer als keins. Darum antwortet der Gem nur aus deiner Liste.",
+      "box": "Du bist mein Haushalts-Gedächtnis. Antworte nur aus der Datei „Haushalt“. Format: Raum, Teil, genaue Bezeichnung. Steht etwas nicht drin → „Nicht notiert“ + welches Typenschild ich fotografieren soll. Nie raten, keine Alternativen erfinden."
+    },
+    {
+      "headline": "Bauen im Web, *fragen* in der App",
+      "body": "Gems legst du in der Gemini-Web-App an – geht auch im Handy-Browser. Danach nutzt du ihn in der Gemini-App, mitten im Gang.",
+      "box": "gemini.google.com → Gems → Neuer Gem\nName + Anweisung einfügen\nWissen → Dateien hinzufügen → Doc aus Drive\nSpeichern"
+    },
+    {
+      "headline": "Einmal im Monat: *Was ist fällig?*",
+      "body": "Die Wartungstermine stehen in der Liste. Also frag regelmäßig nach. Und im Regal: Bezeichnung mit der *Packung* abgleichen, dann erst kaufen."
+    }
+  ],
+  "caption": "Das Wertvolle hier ist nicht der Gem. Es ist die Liste. Die funktioniert genauso als Datei in einem ChatGPT-Projekt oder in jedem anderen Chatbot, der Dateien liest. Wechselst du das Tool, nimmst du dein Zuhause einfach mit.\n\nDie Fragezeichen-Regel ist der wichtigste Teil. Eine KI, die beim Staubsaugerbeutel „wahrscheinlich Typ G“ sagt, schickt dich mit dem falschen Beutel heim. „Nicht notiert“ ist die ehrlichere Antwort.\n\nWas nicht in die Liste gehört: WLAN-Passwort, Alarmcode, Schlüsselversteck. Gerätemodelle ja, Geheimnisse nein.\n\nWas suchst du im Baumarkt jedes Mal aufs Neue?",
+  "hashtags": [
+    "GeminiGems",
+    "KIimAlltag",
+    "Haushaltsorganisation",
+    "KISkills",
+    "KollegeKI"
+  ],
+  "review_notes": "Bestätigt (Google Gemini Hilfe): Eigene Gems lassen sich nur in der Gemini-Web-App erstellen, bearbeiten und löschen (laut Android-Hilfe auch über gemini.google.com im Handy-Browser); nutzen kann man sie in Web und mobiler App. Unter „Knowledge/Wissen“ → „Add files“ lassen sich Dateien vom Gerät oder aus Drive anhängen; bei Drive-Dateien nutzt Gemini die neueste Version, Änderungen fließen ein. Voraussetzung für Drive-Dateien: Gemini-Aktivitäten („Keep Activity“) an und Google Workspace mit Gemini Apps verbunden – evtl. im Post ergänzen, falls Rückfragen kommen. Deutsche Menübezeichnungen („Wissen“, „Neuer Gem“) aus dem Englischen übertragen – bitte in der deutschen Oberfläche gegenprüfen. Keine Preise oder Abo-Stufen genannt (nicht aktuell geprüft). Die frühere Aussage, dass sich ein Gem nie von selbst meldet, ist entfernt, weil Gemini geplante Aktionen haben könnte und das nicht bestätigt ist; die letzte Slide rät jetzt nur zum regelmäßigen Nachfragen. Falls geplante Aktionen mit Gems funktionieren, wäre das ein Thema für einen Folgepost. „Regal 14“ ist erkennbar ein erfundenes Szenen-Detail, keine Erfahrung der Page. Quelle: https://support.google.com/gemini/answer/15146780?hl=en&co=GENIE.Platform%3DAndroid Quelle: https://support.google.com/gemini/answer/15235603?hl=en",
+  "caption_final": "Das Wertvolle hier ist nicht der Gem. Es ist die Liste. Die funktioniert genauso als Datei in einem ChatGPT-Projekt oder in jedem anderen Chatbot, der Dateien liest. Wechselst du das Tool, nimmst du dein Zuhause einfach mit.\n\nDie Fragezeichen-Regel ist der wichtigste Teil. Eine KI, die beim Staubsaugerbeutel „wahrscheinlich Typ G“ sagt, schickt dich mit dem falschen Beutel heim. „Nicht notiert“ ist die ehrlichere Antwort.\n\nWas nicht in die Liste gehört: WLAN-Passwort, Alarmcode, Schlüsselversteck. Gerätemodelle ja, Geheimnisse nein.\n\nWas suchst du im Baumarkt jedes Mal aufs Neue?\n\nErstellt mit KI-Unterstützung.\n\n#GeminiGems #KIimAlltag #Haushaltsorganisation #KISkills #KollegeKI",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 34.9,
+    "thumb_offset_ms": 1500,
+    "music": null
+  }
+}
