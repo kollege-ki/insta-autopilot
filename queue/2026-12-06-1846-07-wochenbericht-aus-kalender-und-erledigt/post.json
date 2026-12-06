@@ -1,0 +1,70 @@
+{
+  "pillar": "workflow",
+  "format": "fehler",
+  "title": "Wochenbericht aus Kalender und Erledigt-Liste statt aus dem Gedächtnis",
+  "slides": [
+    {
+      "headline": "Warum dein Wochenbericht immer nach *Donnerstag* klingt",
+      "body": "An deiner Woche liegt es nicht."
+    },
+    {
+      "headline": "Dein Gedächtnis kennt nur den *Schluss*",
+      "body": "Freitag um 15 Uhr fällt dir das Letzte und das Lauteste ein – die Krise vom Donnerstag. Was du am Montag still erledigt hast? Weg."
+    },
+    {
+      "headline": "Die Woche steht längst *aufgeschrieben*",
+      "body": "Dein Kalender weiß, wo du warst. Deine Aufgabenliste weiß, was fertig ist. Zusammen sind sie ehrlicher als dein Kopf."
+    },
+    {
+      "headline": "Freitag, 15 Uhr: zwei Listen *rauskopieren*",
+      "body": "Nicht aufräumen, nicht formatieren. Rohmaterial reicht – die KI sortiert.",
+      "box": "Kalender → Wochenansicht als Liste kopieren\nAufgaben → Filter „diese Woche erledigt“\nEigene Notizen → nur Stichworte"
+    },
+    {
+      "headline": "Ein Prompt, zwei Ergebnisse: *Entwurf* plus Streichliste",
+      "body": "Der Trick steckt im letzten Satz. Die KI schreibt nicht nur – sie schlägt auch vor, was rausfliegt.",
+      "box": "Hier sind meine Termine und erledigten Aufgaben dieser Woche: [einfügen]. Schreib daraus einen Wochenbericht an meine Führungskraft, Ergebnisse zuerst. Erfinde nichts. Markier jeden Punkt, den sie vermutlich nicht wissen muss, mit [STREICHEN?] und einem kurzen Grund."
+    },
+    {
+      "headline": "Die Pointe steht unter *[STREICHEN?]*",
+      "body": "Jour fixe, IT-Kram, interne Abstimmungen. Die KI schlägt vor, du entscheidest. Streichen geht schneller als Erinnern.",
+      "box": "Jour fixe Team → Routine, raus\nPasswort-Reset IT → Interna, raus\nAngebot Kunde fertig → bleibt, Ergebnis"
+    },
+    {
+      "headline": "Ein Termin verrät kein *Ergebnis*",
+      "body": "Im Kalender steht „Workshop“, nicht was rauskam. Lass die KI bei solchen Punkten nachfragen, statt zu raten.",
+      "box": "Ans Prompt anhängen: Wo nur ein Termin steht und kein Ergebnis, rate nicht. Stell mir zuerst Fragen dazu und schreib erst nach meinen Antworten.\nWorkshop Di → Was wurde entschieden?\nCall Lieferant → fixiert oder vertagt?"
+    },
+    {
+      "headline": "Vorher kurz die *Firmenregeln* checken",
+      "body": "Kalender stecken voller Namen und Interna. Nimm das KI-Tool, das deine Firma erlaubt – oder ersetz Namen vorher durch Kürzel."
+    }
+  ],
+  "caption": "Der Wochenbericht aus dem Gedächtnis hat ein stilles Problem: Er belohnt das Laute. Die Krisensitzung vom Donnerstag landet drin, die drei sauber abgeschlossenen Kleinigkeiten vom Montag nicht.\n\nKalender und Erledigt-Liste drehen das um. Du fängst nicht bei null an, sondern bei allem. Deine Arbeit ist dann nur noch: streichen.\n\nNebeneffekt: Die Streichliste zeigt dir schwarz auf weiß, wie viel deiner Woche Routine war. Das ist manchmal unangenehmer als der Bericht selbst.\n\nWas steht bei dir jede Woche im Bericht, das vermutlich niemand liest?",
+  "hashtags": [
+    "wochenbericht",
+    "kiimjob",
+    "promptvorlage",
+    "arbeitsorganisation",
+    "bueroalltag"
+  ],
+  "review_notes": "Die Zeitangaben aus der Idee (40 Minuten Grübeln vs. 5 Minuten Streichen) wurden bewusst weggelassen. Sie sind nicht gemessen und würden gegen Regel 3 verstoßen. Der Dreh „Streichen statt Grübeln“ bleibt ohne Zahlen erhalten. Es werden keine konkreten Tool-Funktionen genannt (Export-Formate, Upload-Funktionen), nur „Wochenansicht als Liste kopieren“ und „Filter erledigt“. Darum war keine Websuche nötig. Bitte trotzdem prüfen, ob die Formulierung für gängige Kalender- und Aufgaben-Tools passt (manche Tools bieten keinen Filter „diese Woche erledigt“). Der Datenschutz-Hinweis auf Slide 8 ist absichtlich allgemein gehalten, das ist keine Rechtsberatung.",
+  "caption_final": "Der Wochenbericht aus dem Gedächtnis hat ein stilles Problem: Er belohnt das Laute. Die Krisensitzung vom Donnerstag landet drin, die drei sauber abgeschlossenen Kleinigkeiten vom Montag nicht.\n\nKalender und Erledigt-Liste drehen das um. Du fängst nicht bei null an, sondern bei allem. Deine Arbeit ist dann nur noch: streichen.\n\nNebeneffekt: Die Streichliste zeigt dir schwarz auf weiß, wie viel deiner Woche Routine war. Das ist manchmal unangenehmer als der Bericht selbst.\n\nWas steht bei dir jede Woche im Bericht, das vermutlich niemand liest?\n\nErstellt mit KI-Unterstützung.\n\n#wochenbericht #kiimjob #promptvorlage #arbeitsorganisation #bueroalltag",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 34.8,
+    "thumb_offset_ms": 1700,
+    "music": null
+  }
+}

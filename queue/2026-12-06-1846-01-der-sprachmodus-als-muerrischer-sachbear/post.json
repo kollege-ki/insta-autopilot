@@ -1,0 +1,65 @@
+{
+  "pillar": "tool",
+  "format": "rolle",
+  "title": "Der Sprachmodus als mürrischer Sachbearbeiter: Generalprobe fürs unangenehme Telefonat",
+  "slides": [
+    {
+      "headline": "Diese KI soll dich *abwimmeln*. Absichtlich.",
+      "body": "Genau deshalb legst du beim echten Anruf entspannter auf."
+    },
+    {
+      "headline": "Am Telefon fehlen dir die *Sätze*",
+      "body": "Du weißt, was du willst. Dann sagt die Hausverwaltung „Da kann ich nix machen“ – und du stammelst. Im Kopf geübt ist nicht laut gesagt."
+    },
+    {
+      "headline": "Darf ich vorstellen: *Herr Gruber*",
+      "body": "Leg in ChatGPT ein Projekt an, Rolle in die Projekt-Anweisungen. Startest du dort den Sprachmodus, spielt er mit. Kein Projekt? Lies den Text zu Beginn vor.",
+      "box": "Du bist Herr Gruber, Sachbearbeiter der Hausverwaltung. Mürrisch, knapp, nie beleidigend. Kurze Sätze, wie am Telefon. Ziel: mich abwimmeln. Taktiken: Zuständigkeit weiterschieben, „Schicken S' das schriftlich“, Rückruf versprechen, Thema wechseln. Gib erst nach, wenn ich Frist, Namen und schriftliche Bestätigung verlange. Bleib in der Rolle, bis ich „Stopp“ sage."
+    },
+    {
+      "headline": "Er kriegt deine *Fakten*, nicht deinen Plan",
+      "body": "Sag vor dem Start, worum es geht und was du willst. Deine Argumente verrätst du nicht – sonst weiß er schon, wo er nachgeben muss.",
+      "box": "Sachverhalt → Schimmel im Bad, schon gemeldet\nMein Ziel → Besichtigungstermin\nMeine Argumente → erst im Gespräch"
+    },
+    {
+      "headline": "Jede Runde wird er *sturer*",
+      "body": "Runde eins: genervt, aber höflich. Runde zwei: Er weicht jeder Frage aus. Runde drei: Er sagt einfach Nein. Du merkst, welcher Satz trotzdem hält.",
+      "box": "Runde 2 → Beantworte keine Frage direkt.\nRunde 3 → Sag zu allem Nein, bis ich dieselbe Forderung dreimal ruhig wiederhole."
+    },
+    {
+      "headline": "„Stopp“ – und dann die *Nachbesprechung*",
+      "body": "Raus aus der Rolle, rein ins Feedback. Deine drei stärksten Sätze schreibst du auf einen Zettel. Der liegt beim echten Anruf neben dem Handy.",
+      "box": "Stopp, raus aus der Rolle.\nWo hab ich nachgegeben?\nWelcher Satz hat dich festgenagelt?\nZitier meine 3 stärksten Sätze wörtlich."
+    },
+    {
+      "headline": "Der echte Gruber ist vielleicht *netter*",
+      "body": "Falls nicht: Seine Ausreden hast du schon gehört. Und deine Antwort darauf schon einmal laut gesagt."
+    }
+  ],
+  "caption": "Es geht nicht darum, gegen eine KI zu gewinnen. Es geht darum, deine eigene Stimme den unangenehmen Satz sagen zu hören, bevor es zählt.\n\nDie Rolle funktioniert für jedes Telefonat, das du vor dir herschiebst: Reklamation, Fitnessstudio-Kündigung, Termin beim Facharzt, der angeblich erst im Frühling geht. Tausch einfach Herrn Gruber gegen die passende Figur.\n\nEin Tipp zur Nachbesprechung: Lies das Transkript im Chat nach. Oft siehst du erst dort, wie oft du „eh nur kurz“ oder „wenn's geht“ gesagt hast.\n\nWelches Telefonat schiebst du gerade vor dir her?",
+  "hashtags": [
+    "ChatGPTVoice",
+    "KIimAlltag",
+    "Telefonangst",
+    "PromptVorlage",
+    "KollegeKI"
+  ],
+  "review_notes": "Bestätigt: ChatGPT Voice (GPT-Live) unterstützt Projekte und nutzt dabei Projekt-Anweisungen, Quellen und letzte Projekt-Chats (OpenAI Release Notes). Rollout war schrittweise – deshalb Fallback auf Slide 3 („Text zu Beginn vorlesen“), der planunabhängig funktioniert. Achtung: Laut Drittquellen (mit Verweis auf OpenAI-Help-Seite) werden Advanced und Standard Voice am 11.12.2026 eingestellt, alle landen bei Live – Post nennt bewusst keinen Modus- oder Modellnamen, damit er nach dem Stichtag stimmt. Der Stichtag liegt nur wenige Tage nach heute: Falls der Post danach erscheint, kurz prüfen, ob Projekte im neuen Sprachmodus weiter funktionieren. Bewusst KEINE Custom GPTs empfohlen: deren Voice läuft laut Drittquelle mit dem Advanced-Ende aus. Transkripte können laut OpenAI vom Gesprochenen abweichen – Caption-Tipp ist trotzdem ok, ggf. vor dem Posten selbst testen. Runde 2 bewusst ohne „Unterbrich mich“: Der Sprachmodus wartet in der Regel, bis du fertig gesprochen hast, echtes Ins-Wort-Fallen ist nicht zuverlässig. Vor dem Posten einmal das Rollen-Prompt plus Runden-Befehle im Sprachmodus durchspielen. „Schimmel im Bad“ ist ein Beispiel-Sachverhalt, keine Rechtsauskunft; keine Aussagen zu Mieterrechten gemacht. Quelle: https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes Quelle: https://help.openai.com/en/articles/6825453-chatgpt-release-notes Quelle: https://help.openai.com/en/articles/8400625-voice-mode Quelle: https://coldiq.com/university/chatgpt/chatgpt-voice-mode",
+  "caption_final": "Es geht nicht darum, gegen eine KI zu gewinnen. Es geht darum, deine eigene Stimme den unangenehmen Satz sagen zu hören, bevor es zählt.\n\nDie Rolle funktioniert für jedes Telefonat, das du vor dir herschiebst: Reklamation, Fitnessstudio-Kündigung, Termin beim Facharzt, der angeblich erst im Frühling geht. Tausch einfach Herrn Gruber gegen die passende Figur.\n\nEin Tipp zur Nachbesprechung: Lies das Transkript im Chat nach. Oft siehst du erst dort, wie oft du „eh nur kurz“ oder „wenn's geht“ gesagt hast.\n\nWelches Telefonat schiebst du gerade vor dir her?\n\nErstellt mit KI-Unterstützung.\n\n#ChatGPTVoice #KIimAlltag #Telefonangst #PromptVorlage #KollegeKI",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 34.9,
+    "thumb_offset_ms": 1366,
+    "music": null
+  }
+}

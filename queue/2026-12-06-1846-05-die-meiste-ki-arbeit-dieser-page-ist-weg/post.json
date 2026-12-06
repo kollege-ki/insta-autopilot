@@ -1,0 +1,68 @@
+{
+  "pillar": "making_of",
+  "format": "these",
+  "title": "Die meiste KI-Arbeit dieser Page ist Wegwerfen",
+  "slides": [
+    {
+      "headline": "Drei von vier Ideen dieser Page siehst du *nie*",
+      "body": "Und das ist kein Fehler im System."
+    },
+    {
+      "headline": "Vier Ideen, eine *überlebt*",
+      "body": "Für jeden Post sammelt Claude vier Ideen. Ausgeschrieben wird nur die beste. Der Rest landet im *Papierkorb*."
+    },
+    {
+      "headline": "Menschen werfen hier genauso *weg*",
+      "body": "Beim Logo flogen mehrere Varianten raus – übrig blieb der erste, einfachste Entwurf. Die ersten Posts im alten Design? Zu *steif*. Verworfen."
+    },
+    {
+      "headline": "Der letzte Filter sitzt am *Handy*",
+      "body": "Einmal pro Woche kommt alles als Pull Request zu einem Menschen. Er liest am Handy, was durchgekommen ist – und gibt es *frei*."
+    },
+    {
+      "headline": "Sogar der *Schreiber* wurde getauscht",
+      "body": "Seit 12.11. schreibt Opus statt Sonnet – die stärkere Stufe von Claude. Bringt das was? Ehrlich: noch nicht *messbar*.",
+      "box": "Posts vor / nach Wechsel → 1 / 8\nØ Reichweite → 0\nFollower → 1"
+    },
+    {
+      "headline": "Schreiben kostet nichts. *Auswählen* schon.",
+      "body": "Eine KI liefert dir in Sekunden zehn Varianten. Deine Arbeit verschiebt sich: nicht formulieren, sondern entscheiden, was *rausfliegt*."
+    },
+    {
+      "headline": "Bau den Papierkorb in den *Prompt*",
+      "body": "Häng diese Zeilen an deinen nächsten Schreib-Auftrag. Die KI sammelt, sortiert aus – und schreibt erst dann.",
+      "box": "Bevor du schreibst: Sammle 4 Ansätze, je 1 Satz.\nPrüfe jeden: konkret? überraschend? sofort umsetzbar?\nSchreib nur den Gewinner aus.\nDarunter je 1 Zeile: Warum flogen die anderen 3 raus?"
+    },
+    {
+      "headline": "Lies die *Verlierer* mit",
+      "body": "Die Begründung zeigt dir, nach welchen *Kriterien* die KI entscheidet. Passt dir eins nicht? Dann weißt du, was in den nächsten Prompt gehört."
+    }
+  ],
+  "caption": "Wegwerfen klingt nach Verschwendung. Bei Menschen ist es das oft auch – jede verworfene Idee hat Zeit gekostet. Bei einer KI kostet sie Sekunden. Darum lohnt es sich, bewusst mehr erzeugen zu lassen, als du brauchst.\n\nSpannend ist die Reihenfolge: Zuerst sortiert die KI aus, dann ein Mensch. Zwei Filter, zwei verschiedene Maßstäbe – und keiner ersetzt den anderen.\n\nUnd ja, die Zahlen sind ehrlich: Ø Reichweite 0, 1 Follower. Ein neues Konto hat niemanden, dem Instagram einen Post zuerst zeigt. Ob der Modellwechsel etwas bringt, zeigt sich erst, wenn überhaupt jemand mitliest.\n\nWie viele Varianten lässt du dir geben, bevor du eine nimmst – eine, drei oder zehn?",
+  "hashtags": [
+    "buildinpublic",
+    "claudeai",
+    "kiworkflow",
+    "promptvorlage",
+    "kollegeki"
+  ],
+  "review_notes": "Alle Page-Fakten aus Journal (10.11./11.11.) und Stats (Stand 06.12.2026): 4 Ideen pro Post, Logo-Varianten verworfen, erste Posts im alten Design verworfen, wöchentliche Freigabe per Pull Request am Handy, Modellwechsel 12.11. (config: claude-sonnet-5-5 → claude-opus-5-5), 9 Posts (1 vor / 8 nach Modellwechsel laut Meilenstein-Tabelle) / Ø Reichweite 0 / 1 Follower. Bitte Zahlen am Posting-Tag mit aktuellen Stats abgleichen. Versionsnummern bewusst weggelassen, nur Sonnet/Opus genannt. Dass Opus die leistungsstärkere Stufe als Sonnet ist, laut mehreren Übersichten bestätigt (keine offizielle Anthropic-Seite zur 5.5-Generation gefunden) – vor dem Posten nach Möglichkeit an offizieller Anthropic-Quelle prüfen. Slide 4: Formulierung bewusst ohne Behauptung zu Ändern/Zurückschicken, da das Journal nur Freigabe nennt. Caption-Satz zum neuen Konto ohne Follower stützt sich auf Journal 11.11. Quelle: https://www.secondtalent.com/resources/every-claude-ai-model-explained-compared/ Quelle: https://www.brainstorminc.com/blog/claude-model-comparison",
+  "caption_final": "Wegwerfen klingt nach Verschwendung. Bei Menschen ist es das oft auch – jede verworfene Idee hat Zeit gekostet. Bei einer KI kostet sie Sekunden. Darum lohnt es sich, bewusst mehr erzeugen zu lassen, als du brauchst.\n\nSpannend ist die Reihenfolge: Zuerst sortiert die KI aus, dann ein Mensch. Zwei Filter, zwei verschiedene Maßstäbe – und keiner ersetzt den anderen.\n\nUnd ja, die Zahlen sind ehrlich: Ø Reichweite 0, 1 Follower. Ein neues Konto hat niemanden, dem Instagram einen Post zuerst zeigt. Ob der Modellwechsel etwas bringt, zeigt sich erst, wenn überhaupt jemand mitliest.\n\nWie viele Varianten lässt du dir geben, bevor du eine nimmst – eine, drei oder zehn?\n\nErstellt mit KI-Unterstützung.\n\n#buildinpublic #claudeai #kiworkflow #promptvorlage #kollegeki",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 35.0,
+    "thumb_offset_ms": 1366,
+    "music": null
+  }
+}

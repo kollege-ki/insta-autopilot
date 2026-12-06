@@ -1,0 +1,67 @@
+{
+  "pillar": "tool",
+  "format": "mythos",
+  "title": "Mythos: Mit Quellenangabe ist es belegt – der Drei-Fußnoten-Test",
+  "slides": [
+    {
+      "headline": "Die *Fußnote* ist da. Aber steht der Satz auch dort?",
+      "body": "Drei Klicks reichen, um es herauszufinden."
+    },
+    {
+      "headline": "Ein Link beweist nur eine *Seite*",
+      "body": "Die kleine Nummer hinter dem Satz sagt: Diese Seite gibt es. Sie sagt nicht: Dort steht genau das. Prüfen musst *du*."
+    },
+    {
+      "headline": "Sogar beim Quellen-Nennen liegen KI-Suchen *daneben*",
+      "body": "Columbia Journalism Review, März 2025: Acht KI-Suchen sollten zu Artikelauszügen die Quelle nennen. Bei über *60 %* von 1.600 Anfragen lagen sie falsch."
+    },
+    {
+      "headline": "Such dir drei Sätze aus",
+      "body": "Frag eine KI-Suche mit Quellenangaben etwas, das dir wichtig ist. Nimm drei Sätze mit Fußnote – am besten die mit *Zahlen* oder Jahreszahlen."
+    },
+    {
+      "headline": "Öffne die Quelle und *such*",
+      "body": "Am Rechner Strg+F (Mac: Cmd+F), am Handy im Browser-Menü „Auf Seite suchen“. Such nach der Zahl oder dem *Schlüsselwort*, nicht nach dem ganzen Satz."
+    },
+    {
+      "headline": "Vier *Schubladen* für jede Fußnote",
+      "box": "Steht drin → belegt\nSteht drin, aber vorsichtiger → überdehnt\nThema passt, Aussage fehlt → Deko-Link\nSeite tot oder Paywall → unbelegt"
+    },
+    {
+      "headline": "Am gefährlichsten: *passt fast*",
+      "body": "Die Seite redet über dein Thema, du nickst. Aber die Zahl, das Jahr oder das „immer“ steht nirgends. Genau das übersiehst du beim *Überfliegen*."
+    },
+    {
+      "headline": "Lass die KI das *Zitat* liefern",
+      "body": "So suchst du nach einem konkreten Satz statt nach einer Ahnung. Aber auch Zitate kann sie erfinden – nachsuchen bleibt *Pflicht*.",
+      "box": "Zitiere zu jeder Aussage mit Fußnote den passenden Satz aus der Quelle, wörtlich, in Anführungszeichen. Findest du keinen wörtlichen Satz, schreib „nicht wörtlich belegt“."
+    }
+  ],
+  "caption": "Fußnoten sehen nach Sorgfalt aus. Nach Uni, nach Recherche, nach „hat schon wer geprüft“. Genau deshalb klickt man sie so selten an.\n\nUnd es geht weiter: Wenn du eine KI-Antwort samt Links weiterleitest, glauben die anderen ihr noch mehr – weil ja Quellen dabei sind. Du gibst die Prüfung weiter, ohne sie gemacht zu haben.\n\nFaustregel für alles, was du zitierst, weiterschickst oder worauf du eine Entscheidung baust: eine Fußnote öffnen, einmal suchen. Kostet eine Minute.\n\nHast du schon mal eine Fußnote angeklickt und dort etwas ganz anderes gefunden?",
+  "hashtags": [
+    "kisuche",
+    "faktencheck",
+    "quellenpruefen",
+    "perplexity",
+    "medienkompetenz"
+  ],
+  "review_notes": "Slide 3: Zahlen aus der Tow-Center-Studie „AI Search Has a Citation Problem“ (Jaźwińska/Chandrasekar, CJR, 6. März 2025): 8 KI-Suchtools, 1.600 Anfragen, kollektiv über 60 % falsche Antworten. Achtung: Die Studie hat gemessen, ob die Tools zu einem Artikelauszug den richtigen Artikel/Verlag/URL nennen – nicht direkt, ob eine Fußnote eine Aussage stützt. Slide ist entsprechend formuliert („sollten die Quelle nennen“), bitte so lassen und nicht zuspitzen. Die Studie ist von März 2025 – die Tools können sich seither verändert haben; das Datum muss deshalb auf der Slide stehen bleiben. Originalartikel bitte einmal selbst öffnen (vermutlich https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php – URL nicht per Suche bestätigt). Hashtag „perplexity“: Perplexity zeigt laut mehreren Quellen nummerierte, anklickbare Fußnoten; im Post wird bewusst allgemein „KI-Suche mit Quellenangaben“ gesagt. Menübezeichnung „Auf Seite suchen“ variiert je nach Browser (Safari über Teilen-Menü, Chrome über ⋮-Menü) – ggf. kurz am Handy prüfen. Quelle: https://briefing.center/news/ai-search-engines-fail-produce-accurate-citations-over-60-tests-according-new-tow-center-study Quelle: https://mediamorpheuspress.com/blog/how-often-do-ai-search-tools-cite-the-wrong-source Quelle: https://tech.yahoo.com/ai/articles/ai-search-engines-confidently-wrong-122456267.html Quelle: https://findaible.de/blog/perplexity-seo-zitiert-werden",
+  "caption_final": "Fußnoten sehen nach Sorgfalt aus. Nach Uni, nach Recherche, nach „hat schon wer geprüft“. Genau deshalb klickt man sie so selten an.\n\nUnd es geht weiter: Wenn du eine KI-Antwort samt Links weiterleitest, glauben die anderen ihr noch mehr – weil ja Quellen dabei sind. Du gibst die Prüfung weiter, ohne sie gemacht zu haben.\n\nFaustregel für alles, was du zitierst, weiterschickst oder worauf du eine Entscheidung baust: eine Fußnote öffnen, einmal suchen. Kostet eine Minute.\n\nHast du schon mal eine Fußnote angeklickt und dort etwas ganz anderes gefunden?\n\nErstellt mit KI-Unterstützung.\n\n#kisuche #faktencheck #quellenpruefen #perplexity #medienkompetenz",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 34.9,
+    "thumb_offset_ms": 1500,
+    "music": null
+  }
+}
