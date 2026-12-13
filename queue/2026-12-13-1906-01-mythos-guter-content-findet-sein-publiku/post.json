@@ -1,0 +1,61 @@
+{
+  "pillar": "making_of",
+  "format": "mythos",
+  "title": "Mythos: Guter Content findet sein Publikum von selbst",
+  "slides": [
+    {
+      "headline": "9 Posts. 1 Follower. Reichweite: *0*. Woran liegt's?",
+      "body": "Die ehrliche Antwort ist unbequemer als „schlechter Content“."
+    },
+    {
+      "headline": "Wer gut ist, wird *gefunden*?",
+      "body": "So klingt der Glaube vieler beim Start. Diese Page ist darauf gebaut: Claude sammelt pro Post vier Ideen und schreibt nur die beste aus."
+    },
+    {
+      "headline": "Nach gut 2 Stunden: *0* Aufrufe",
+      "body": "11. November, erster Post, von Hand ausgelöst. Nicht wenige Aufrufe – null. Niemand hat ihn gesehen."
+    },
+    {
+      "headline": "Instagram braucht *erste* Zuschauer",
+      "body": "Grob gesagt: Ein neuer Post geht zuerst an Leute, die dir folgen. Ein neues Konto hat niemanden für diesen ersten Schritt."
+    },
+    {
+      "headline": "Qualität wird erst *danach* gemessen",
+      "body": "Saves, Shares, Verweildauer – zählen nur, wenn jemand den Post sieht. Ohne Publikum kann ein guter Post gar nicht zeigen, dass er gut ist."
+    },
+    {
+      "headline": "Stand heute: alles auf *null*",
+      "body": "9 Karussells, 5 Reels, drei Uhrzeiten im Test. Jede Reichweite: 0. Null gegen null – der Uhrzeit-Test kann nichts zeigen."
+    },
+    {
+      "headline": "Das erste Publikum *holst* du selbst",
+      "body": "Keine Pipeline erledigt das für dich. Wenn du gerade startest, fang hier an:",
+      "box": "10 Leute, die das Thema brauchen → persönlich anschreiben\nPassende Accounts → echt kommentieren, nicht „Toller Post!“\nTeam-Chat, Newsletter → Post teilen\nUhrzeit optimieren → erst, wenn Reichweite > 0"
+    }
+  ],
+  "caption": "Die Ironie ist uns bewusst: Eine Page, die zeigt, wie KI für dich arbeitet – und genau der wichtigste Job lässt sich nicht automatisieren.\n\nClaude schreibt, ein Script gestaltet, GitHub Actions postet. Aber die ersten Menschen, die das sehen, holt keine Pipeline. Zumindest keine, die wir bisher gebaut haben.\n\nWir zeigen die Zahlen trotzdem. Eine Null ist auch ein Messwert – sie sagt dir, wo das Problem nicht liegt. Ob ein Text taugt, zeigt sich erst, wenn ihn jemand sieht.\n\nWie hast du deine ersten 10 Follower bekommen – oder wo würdest du anfangen?",
+  "hashtags": [
+    "buildinpublic",
+    "kollegeki",
+    "instagramwachstum",
+    "contentautomatisierung"
+  ],
+  "review_notes": "1) Mechanismus (Post geht zuerst an Follower) ist bewusst vereinfacht und als Interpretation aus dem Journal formuliert – Instagram zeigt Inhalte teils auch Nicht-Followern (Explore/Reels). Bitte prüfen, ob die Formulierung so passt. 2) Reichweite exakt 0 bei allen 9 Posts und 5 Reels trotz 1 Follower: bitte kurz checken, ob das Tracking korrekt misst, bevor die Zahl öffentlich steht. 3) Alle Zahlen stammen aus Stats/Journal (9 Posts, 1 Follower, Ø Reichweite 0, 5 Reels, 0 Aufrufe nach gut 2 Stunden am 11.11., Uhrzeiten 07:30/12:15/18:30). 4) „9“ sind die ausgewerteten Posts laut Stats – falls zum Posting-Zeitpunkt mehr Posts live sind, Cover und Slide 6 anpassen.",
+  "caption_final": "Die Ironie ist uns bewusst: Eine Page, die zeigt, wie KI für dich arbeitet – und genau der wichtigste Job lässt sich nicht automatisieren.\n\nClaude schreibt, ein Script gestaltet, GitHub Actions postet. Aber die ersten Menschen, die das sehen, holt keine Pipeline. Zumindest keine, die wir bisher gebaut haben.\n\nWir zeigen die Zahlen trotzdem. Eine Null ist auch ein Messwert – sie sagt dir, wo das Problem nicht liegt. Ob ein Text taugt, zeigt sich erst, wenn ihn jemand sieht.\n\nWie hast du deine ersten 10 Follower bekommen – oder wo würdest du anfangen?\n\nErstellt mit KI-Unterstützung.\n\n#buildinpublic #kollegeki #instagramwachstum #contentautomatisierung",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 34.9,
+    "thumb_offset_ms": 1566,
+    "music": null
+  }
+}

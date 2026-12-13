@@ -1,0 +1,71 @@
+{
+  "pillar": "skill",
+  "format": "rezept",
+  "title": "Der Küchen-Dolmetscher: ein Skill, der Rezepte auf deine Küche umrechnet",
+  "slides": [
+    {
+      "headline": "Was machst du in Wien mit „1 cup *heavy cream*“?",
+      "body": "Dein Ofen, deine Form, deine Wörter – die KI kennt sie noch nicht."
+    },
+    {
+      "headline": "Zutaten für 1 *Küchen-Dolmetscher*",
+      "body": "Kein Fachwissen. Nur das, was in deiner Küche steht – und wie du es nennst.",
+      "box": "1 Backform, rund, 26 cm\n1 Ofen, Umluft, heizt etwas zu heiß\n1 Handvoll Wörter: Obers, Topfen, Germ, Staubzucker\n1 Mehl: W 480 glatt\n1 Prise Ehrlichkeit: Schätzungen markieren"
+    },
+    {
+      "headline": "Die Wörter zuerst *einweichen*",
+      "body": "Schreib nur auf, was bei dir anders heißt. Dann rät die KI nicht mehr – sie *übersetzt*.",
+      "box": "Sahne → Schlagobers\nQuark → Topfen\nHefe → Germ\nPuderzucker → Staubzucker\nAprikosen → Marillen\nJohannisbeeren → Ribisel\nType 405 → W 480 glatt"
+    },
+    {
+      "headline": "Die Form ausmessen – in *Fläche*",
+      "body": "Von 24 auf 28 cm klingt nach wenig. Die Fläche wächst aber um gut ein Drittel. Der Skill rechnet jede Menge mit.",
+      "box": "9 Zoll → knapp 23 cm\n23 → 26 cm → Mengen × 1,3\n24 → 28 cm → Mengen × 1,36\n2,6 Eier → 3 kleine Eier"
+    },
+    {
+      "headline": "Den Ofen vorheizen – mit seinem *Tick*",
+      "body": "350 °F sind rund 175 °C Ober-/Unterhitze, mit Umluft meist 20 Grad weniger. Heizt deiner zu heiß? Das gehört in den Skill."
+    },
+    {
+      "headline": "Cups *abwiegen*, nicht abschätzen",
+      "body": "Ein Cup Mehl wiegt viel weniger als ein Cup Zucker. Der Skill rechnet pro Zutat – und setzt ein ~, wo er schätzt.",
+      "box": "1 cup heavy cream → ~¼ l Schlagobers\n1 stick butter → ~113 g Butter\nbaking soda → Natron\nbaking powder → Backpulver"
+    },
+    {
+      "headline": "Alles zum fertigen Skill *verrühren*",
+      "body": "Wörterliste in den Chat kopieren, diesen Text drunter. Claude baut den Skill. Oder selbst anlegen unter Anpassen → Skills.",
+      "box": "Mach daraus einen Skill namens kuechen-dolmetscher.\nAuslöser: Ich füge eine Back- oder Kochanleitung ein.\nWörter: meine Liste oben\nForm: 26 cm rund → Mengen per Fläche umrechnen, Eier sinnvoll runden\nOfen: Umluft, −20 °C, läuft heiß\nCups/°F → Gramm/°C, Schätzungen mit ~\nZum Schluss: Liste aller Änderungen"
+    },
+    {
+      "headline": "Die *Garprobe* ist die Änderungsliste",
+      "body": "Still umrechnen ist riskant. Die Liste zeigt in Sekunden, ob Natron und Backpulver vertauscht sind. Kuchen zu dunkel? Notiz in den Skill."
+    }
+  ],
+  "caption": "Umrechnen kann jeder Chatbot. Der Unterschied: Ohne Skill fragst du jedes Mal von vorn – welche Form, welcher Ofen, Sahne oder Obers. Mit Skill steht das einmal drin, und jede Anleitung kommt fertig für deine Küche zurück.\n\nDas Beste daran: Der Skill lernt mit, aber nur, wenn du ihn fütterst. War der Gugelhupf zu trocken oder der Boden zu dunkel? Schreib eine Zeile dazu. Nach ein paar Kuchen kennt er deinen Ofen besser als die Bedienungsanleitung.\n\nUnd es geht auch umgekehrt: Dreh die Wörterliste um, und deine Freunde in Hamburg bekommen Omas Topfenstrudel endlich mit Quark und Type 405.\n\nWelches Wort aus einem deutschen oder amerikanischen Kochbuch hat dich zuletzt ratlos am Herd stehen lassen?",
+  "hashtags": [
+    "ClaudeSkills",
+    "KIimAlltag",
+    "backenmitki",
+    "backtipps",
+    "österreichischeküche"
+  ],
+  "review_notes": "Claude-Skills: Anlegen in claude.ai unter Customize/Anpassen > Skills (Upload als ZIP/SKILL.md oder im Gespräch mit Claude erstellen) – per Websuche bestätigt, aber nur über Drittseiten, nicht über die offizielle Anthropic-Hilfe. Bitte vor dem Posten prüfen, wie der Menüpunkt in der deutschen Oberfläche genau heißt (Quellen schreiben teils „Anpassen“, teils „Anpassungen“, eine neuere Quelle erwähnt einen Plugins-Bereich mit „Mit Claude erstellen“).\nType 405 ≈ W 480 glatt: per Websuche bestätigt.\nNICHT per Websuche geprüft, aus Allgemeinwissen (bitte gegenchecken): 350 °F ≈ 177 °C (auf „rund 175 °C“ gerundet); Faustregel Umluft ca. 20 °C weniger; 1 US-cup ≈ 237 ml (≈ ¼ l); 1 stick butter ≈ 113 g; baking soda = Natron, baking powder = Backpulver. Flächenrechnungen selbst ausgerechnet: (28/24)² ≈ 1,36, (26/22,86)² ≈ 1,29, 9 Zoll = 22,86 cm.\nInhaltlicher Hinweis: Schlagobers und deutsche Schlagsahne haben oft unterschiedlichen Fettgehalt, und Topfen ist nicht in jeder Variante gleich wie Quark. Die Wörterliste ist also eine Begriffs-Übersetzung, keine 1:1-Produktgleichheit. Das könnte man in den Kommentaren ergänzen.\nVor dem Posten einmal testen: Wörterliste aus Slide 3 plus Box aus Slide 7 in Claude einfügen und prüfen, ob daraus wirklich ein brauchbarer Skill entsteht.\nQuelle: https://www.ravnmedia.de/ratgeber/claude-skill-erstellen\nQuelle: https://ai-compact.com/claude-skill-erstellen\nQuelle: https://web-einfach-machen.de/Blog/ki/skills-in-claude-nutzen/\nQuelle: https://fitmitgenuss.de/mehltypen-erklaert-405-550-und-1050-welches-mehl-wofuer/\nQuelle: https://komo.bio/mehltype/",
+  "caption_final": "Umrechnen kann jeder Chatbot. Der Unterschied: Ohne Skill fragst du jedes Mal von vorn – welche Form, welcher Ofen, Sahne oder Obers. Mit Skill steht das einmal drin, und jede Anleitung kommt fertig für deine Küche zurück.\n\nDas Beste daran: Der Skill lernt mit, aber nur, wenn du ihn fütterst. War der Gugelhupf zu trocken oder der Boden zu dunkel? Schreib eine Zeile dazu. Nach ein paar Kuchen kennt er deinen Ofen besser als die Bedienungsanleitung.\n\nUnd es geht auch umgekehrt: Dreh die Wörterliste um, und deine Freunde in Hamburg bekommen Omas Topfenstrudel endlich mit Quark und Type 405.\n\nWelches Wort aus einem deutschen oder amerikanischen Kochbuch hat dich zuletzt ratlos am Herd stehen lassen?\n\nErstellt mit KI-Unterstützung.\n\n#ClaudeSkills #KIimAlltag #backenmitki #backtipps #österreichischeküche",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 35.0,
+    "thumb_offset_ms": 1366,
+    "music": null
+  }
+}

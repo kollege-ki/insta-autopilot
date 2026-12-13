@@ -1,0 +1,63 @@
+{
+  "pillar": "prompt",
+  "format": "experiment",
+  "title": "Stille Post mit der KI: Was nach fünf Kürzungen übrig bleibt",
+  "slides": [
+    {
+      "headline": "Was bleibt von deinem Text nach fünf Runden *Stille Post*?",
+      "body": "Die Antwort verrät mehr über deinen Text als jedes Feedback."
+    },
+    {
+      "headline": "Zuerst ein *Zettel*, dann die KI",
+      "body": "Nimm einen Text, der dir wichtig ist – Konzept, Team-Mail, Über-mich-Seite. Schreib vorher deine Kernbotschaft in einem Satz auf Papier."
+    },
+    {
+      "headline": "Ein Prompt, fünf *Runden*",
+      "body": "Jede Runde kürzt nur die vorige Version, nie das Original. Aus 400 Wörtern werden rechnerisch rund *12*. Ein Satz.",
+      "box": "Kürze diesen Text auf die Hälfte seiner Länge. Behalte, was du für das Wichtigste hältst. Füge nichts Neues hinzu. Gib nur den gekürzten Text aus, keine Erklärung.\n\n[Text]"
+    },
+    {
+      "headline": "Jede Runde in einem *neuen* Chat",
+      "body": "Sonst sieht die KI das Original noch im Verlauf und schummelt. Stille Post funktioniert nur, wenn jeder nur den *Vorgänger* hört."
+    },
+    {
+      "headline": "Leg Runde 5 neben deinen *Zettel*",
+      "body": "Jetzt zeigt sich, was dein Text wirklich sagt – nicht, was du gemeint hast.",
+      "box": "Deckt sich → Text trägt\nAnderes Thema → Nebensache ist zu laut\nNur Floskel übrig → Kern fehlt\nKern verdreht → Formulierung ist mehrdeutig"
+    },
+    {
+      "headline": "Die Runden dazwischen zeigen den *Bruch*",
+      "body": "Lies die Versionen von hinten nach vorn. In welcher Runde verschwindet dein Kernsatz? Was ihn dort verdrängt hat, *überarbeitest* du."
+    },
+    {
+      "headline": "Umschreiben, bis Runde 5 *stimmt*",
+      "body": "Deine Leser kürzen auch – im Kopf, beim Überfliegen. Hält dein Kern fünf KI-Runden durch, hat er gute Chancen bei Menschen."
+    }
+  ],
+  "caption": "Die KI kürzt nicht nach dem, was du gemeint hast. Sie hält fest, was im Text Gewicht hat: was oft vorkommt, viel Platz bekommt, auffällt. Genau deshalb taugt sie als Spiegel.\n\nMach den Durchlauf zweimal. Landen die beiden Runde-5-Sätze bei verschiedenen Aussagen, ist dein Text unentschieden – er will zwei Dinge gleichzeitig.\n\nUnd ja, das ist mühsam: fünf Chats, fünfmal kopieren. Aber du siehst danach schwarz auf weiß, welcher Absatz deine Kernbotschaft übertönt.\n\nWelchen Text würdest du als Erstes durch die Stille Post schicken?",
+  "hashtags": [
+    "promptvorlage",
+    "schreibenmitki",
+    "textcheck",
+    "kipraxis",
+    "kollegeki"
+  ],
+  "review_notes": "Keine tool-spezifischen Angaben, daher keine Websuche nötig.\n„Rechnerisch rund 12 Wörter“ = 400 / 2^5 = 12,5 – reine Rechnung, kein Messergebnis. KI-Modelle halten Längenvorgaben nicht exakt ein, daher bewusst „rechnerisch“.\n„Neuer Chat“: Falls Chatbots eine Gedächtnis-/Verlaufsfunktion über Chats hinweg aktiv haben, kann Kontext durchsickern – ggf. in den Kommentaren ergänzen, dass ein temporärer Chat bzw. ausgeschaltetes Gedächtnis am saubersten ist (Funktionsnamen je Anbieter wurden nicht geprüft und deshalb nicht genannt).\nDie Aussage in der Caption, was die KI beim Kürzen festhält, ist eine allgemeine Beobachtung, kein gemessenes Ergebnis – bei Bedarf weicher formulieren.\nDer ursprüngliche Dreh („ist oft eine andere als gemeint“) wurde ohne Häufigkeitsbehauptung umgesetzt, weil keine eigenen Testdaten vorliegen.\nVor dem Posten den Prompt einmal selbst durch alle fünf Runden laufen lassen, damit klar ist, dass er wie beschrieben funktioniert.",
+  "caption_final": "Die KI kürzt nicht nach dem, was du gemeint hast. Sie hält fest, was im Text Gewicht hat: was oft vorkommt, viel Platz bekommt, auffällt. Genau deshalb taugt sie als Spiegel.\n\nMach den Durchlauf zweimal. Landen die beiden Runde-5-Sätze bei verschiedenen Aussagen, ist dein Text unentschieden – er will zwei Dinge gleichzeitig.\n\nUnd ja, das ist mühsam: fünf Chats, fünfmal kopieren. Aber du siehst danach schwarz auf weiß, welcher Absatz deine Kernbotschaft übertönt.\n\nWelchen Text würdest du als Erstes durch die Stille Post schicken?\n\nErstellt mit KI-Unterstützung.\n\n#promptvorlage #schreibenmitki #textcheck #kipraxis #kollegeki",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 35.0,
+    "thumb_offset_ms": 1700,
+    "music": null
+  }
+}

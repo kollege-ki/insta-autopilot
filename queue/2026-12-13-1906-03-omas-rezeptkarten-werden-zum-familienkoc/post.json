@@ -1,0 +1,70 @@
+{
+  "pillar": "workflow",
+  "format": "rueckwaerts",
+  "title": "Omas Rezeptkarten werden zum Familienkochbuch – die KI fragt, statt zu raten",
+  "slides": [
+    {
+      "headline": "Omas Kochbuch steht und fällt mit einem *Fragezettel*",
+      "body": "Den schreibt die KI. Die Antworten nicht."
+    },
+    {
+      "headline": "Am Ende steht ein Buch mit einem *Layout*",
+      "body": "Jede Karte gleich aufgebaut. Omas Notizen stehen wörtlich drin. Und keine Menge stammt von der KI.",
+      "box": "Titel → Gericht, von wem, Jahr (falls bekannt)\nZutaten → Menge · Zutat\nZubereitung → nummerierte Schritte\nOmas Notiz → wörtlich, mit Abkürzungen\nHerkunft → wer hat's ergänzt?"
+    },
+    {
+      "headline": "Davor *formatiert* die KI nur noch",
+      "body": "Inhalt und Form trennst du strikt. Die KI ordnet ein, aber sie ändert kein Wort und keine Zahl.",
+      "box": "Bring diese Abschrift samt Antworten der Familie in diese Vorlage: [Vorlage einfügen]. Ändere keine Mengen und keine Wörter in Omas Notizen. Was fehlt, bleibt leer – nicht ergänzen. Liste am Ende auf, was du verschoben hast."
+    },
+    {
+      "headline": "Davor füllt die *Familie* die Lücken",
+      "body": "Der Fragezettel geht in die Familiengruppe. Vielleicht weiß deine Tante, welche Tasse „1 Tasse“ war. Das weiß keine KI."
+    },
+    {
+      "headline": "Davor *fragt* die KI, statt zu raten",
+      "body": "Das ist der Kern. Sie markiert Unleserliches, statt es zu glätten. Aus jeder Lücke macht sie eine Frage, die auch Onkel Franz versteht.",
+      "box": "„2 [? 3] Eier“ → 2 oder 3 Eier?\n„Msp.“ → Messerspitze – wovon?\n„1 Tasse Mehl“ → welche Tasse?\nBackzeit fehlt → weiß wer, wie lange?\nRandnotiz halb weg → was stand da?"
+    },
+    {
+      "headline": "Davor schreibt sie Wort für Wort *ab*",
+      "body": "Foto rein, wörtliche Abschrift raus. Mit Omas Abkürzungen, ohne Verbesserungen. Unsicheres kommt in eckige Klammern.",
+      "box": "Transkribiere diese handgeschriebene Karte wörtlich, inkl. Abkürzungen und Randnotizen. Korrigiere nichts. Unsichere Wörter: [? Vorschlag]. Unleserlich: [unleserlich]. Danach: pro Lücke eine Frage an die Familie, in einfacher Sprache."
+    },
+    {
+      "headline": "Ganz am Anfang steht ein gutes *Foto*",
+      "body": "Tageslicht, gerade von oben, kein Blitz. Fotografier auch die Rückseite. Ein Foto pro Karte – sonst kann die KI Gerichte vermischen."
+    },
+    {
+      "headline": "Warum nicht einfach *raten* lassen?",
+      "body": "Eine geratene Menge sieht genauso aus wie Omas. Du merkst es erst beim Teig. Eine Frage kostet dich eine Nachricht."
+    }
+  ],
+  "caption": "Der Fragezettel ist mehr als Fehlervermeidung. Wer fragt „Wie lang hat Oma die Knödel gekocht?“, bekommt selten nur eine Zahl zurück – sondern eine Geschichte.\n\nGenau die gehören ins Buch. Schreib sie ins Feld „Herkunft“: Wer hat welche Lücke gefüllt, und was hat er dazu erzählt?\n\nUnd heb die Originalfotos auf. Druck sie neben die Abschrift. Die Handschrift ist der Teil, den keine KI ersetzt.\n\nWelches Gericht gibt's in deiner Familie nur noch auf einem einzigen Zettel?",
+  "hashtags": [
+    "familienkochbuch",
+    "omaskueche",
+    "handschrifterkennung",
+    "kiworkflow",
+    "kochbuchselbermachen"
+  ],
+  "review_notes": "Bewusst kein konkretes Tool genannt – der Workflow funktioniert mit jedem Chatbot, der Fotos lesen kann. Handschrifterkennung schwankt stark je nach Schrift und Fotoqualität; bei alter Kurrent-/Sütterlinschrift ist mit vielen Lücken zu rechnen – keine Leistungsversprechen gemacht. Die Beispiele (Eier, Tasse, Knödel, Onkel Franz, Tante) sind ausdrücklich illustrativ, keine Erlebnisse der Page. Kurz prüfen, ob die Vorlage in der Box gut lesbar umbricht. Der Titel enthält weiterhin „Rezeptkarten“ (Titel unverändert übernommen) – falls die automatische Prüfung auch den Titel scannt, dort anpassen.",
+  "caption_final": "Der Fragezettel ist mehr als Fehlervermeidung. Wer fragt „Wie lang hat Oma die Knödel gekocht?“, bekommt selten nur eine Zahl zurück – sondern eine Geschichte.\n\nGenau die gehören ins Buch. Schreib sie ins Feld „Herkunft“: Wer hat welche Lücke gefüllt, und was hat er dazu erzählt?\n\nUnd heb die Originalfotos auf. Druck sie neben die Abschrift. Die Handschrift ist der Teil, den keine KI ersetzt.\n\nWelches Gericht gibt's in deiner Familie nur noch auf einem einzigen Zettel?\n\nErstellt mit KI-Unterstützung.\n\n#familienkochbuch #omaskueche #handschrifterkennung #kiworkflow #kochbuchselbermachen",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 35.0,
+    "thumb_offset_ms": 1600,
+    "music": null
+  }
+}
