@@ -1,0 +1,67 @@
+{
+  "pillar": "skill",
+  "format": "stufen",
+  "title": "Der Floskel-Filter, der mit jedem Ärger wächst",
+  "slides": [
+    {
+      "headline": "Dein Augenrollen über KI-Texte ist *Rohmaterial*",
+      "body": "Ab heute arbeitet dein Ärger für dich."
+    },
+    {
+      "headline": "Mitschreiben, solange es *wehtut*",
+      "body": "Verdrehst du bei einer KI-Formulierung die Augen, kommt sie *sofort* in eine Notiz. Nicht später – später hast du dich daran gewöhnt.",
+      "box": "„Gerne helfe ich dir“\n„Lass uns eintauchen“\n„spannend“\n„Nicht nur X, sondern auch Y“\n„Zusammenfassend lässt sich sagen“"
+    },
+    {
+      "headline": "Anfangs klebt die Liste unter dem *Prompt*",
+      "body": "Funktioniert in jedem Chatbot. Kostet nur *Copy-Paste* – und genau das nervt nach ein paar Tagen.",
+      "box": "Verwende keine dieser Formulierungen:\n[deine Liste]\nPasst eine trotzdem perfekt → Satz neu bauen, nicht Synonym tauschen."
+    },
+    {
+      "headline": "Reine Verbote züchten *Ersatzfloskeln*",
+      "body": "Verbietest du „spannend“, kann die KI auf „faszinierend“ ausweichen. Gib ihr deshalb zu jedem Verbot eine *Richtung* mit.",
+      "box": "„spannend“ → sagen, was genau\n„Gerne helfe ich dir“ → ersatzlos streichen\n„Lass uns eintauchen“ → direkt mit dem Inhalt starten\n„Nicht nur X, sondern auch Y“ → zwei kurze Sätze"
+    },
+    {
+      "headline": "Dann zieht die Liste in einen *Skill*",
+      "body": "Ein Ordner mit einer Datei SKILL.md. Die Beschreibung sagt Claude, wann der Skill greift. Die Liste fügst du *nie wieder* ein.",
+      "box": "---\nname: floskel-filter\ndescription: Entfernt Floskeln, die ich nicht mag. Für alle Texte zum Verschicken oder Veröffentlichen – Mails, Posts, Briefe.\n---\nVor der Ausgabe: Text gegen die Liste prüfen.\nTreffer → laut Pfeil ersetzen.\n„spannend“ → sagen, was genau\n„Gerne helfe ich dir“ → streichen\n[restliche Liste]"
+    },
+    {
+      "headline": "Zuletzt pflegt der Skill die Liste *selbst*",
+      "body": "In Claude Code wird die Liste eine eigene Datei im Skill-Ordner. Du tippst „Floskel: …“ – Claude *trägt* sie ein, samt Ersatz.",
+      "box": "description: … Auch wenn ich „Floskel: …“ schreibe.\n---\nListe: floskeln.md im Skill-Ordner.\n„Floskel: …“ → Formulierung + Ersatz-Vorschlag in floskeln.md eintragen, kurz bestätigen.\nVor jeder Textausgabe → floskeln.md lesen, Treffer umschreiben."
+    },
+    {
+      "headline": "Nach vier Wochen hast du ein *Stilprofil*",
+      "body": "Die Liste zeigt, wie du *nicht* klingen willst. Dreh sie um – dann beschreibt die KI, wie du klingen willst.",
+      "box": "Lies floskeln.md (oder: [Liste einfügen]). Das lehne ich in KI-Texten ab. Leite daraus 5 Punkte ab: Wie schreibe ich stattdessen? Formuliere sie als Abschnitt „So klinge ich“ für die SKILL.md."
+    }
+  ],
+  "caption": "Floskel-Listen aus dem Netz sind fremder Ärger. Deine Liste wirkt, weil sie aus deinen eigenen Augenrollern besteht – und die kennt niemand außer dir.\n\nDer Moment zählt: Schreib die Formulierung auf, solange sie dich stört. Ein paar Tage später liest du womöglich schon drüber – und dann rutscht sie in deine eigenen Texte.\n\nDie letzte Ausbaustufe braucht Claude Code, weil der Skill dort Dateien bearbeiten kann. In claude.ai lädst du den Skill-Ordner als ZIP hoch und ergänzt die Liste von Hand.\n\nWelche KI-Formulierung kommt bei dir als Erstes auf die Liste?",
+  "hashtags": [
+    "claudeskills",
+    "schreibenmitki",
+    "kitexte",
+    "claudecode",
+    "kollegeki"
+  ],
+  "review_notes": "Bestätigt per Websuche: Skills sind Ordner mit SKILL.md (YAML-Frontmatter mit name + description, darunter Anweisungen); description steuert, wann Claude den Skill lädt; Claude Code: ~/.claude/skills/ bzw. .claude/skills/; claude.ai: Upload als ZIP; Zusatzdateien im Skill-Ordner können aus SKILL.md referenziert werden.\nNICHT offiziell bestätigt, bitte vor dem Posten kurz testen: dass Claude Code auf die Anweisung im Skill hin floskeln.md im Skill-Ordner selbst ergänzt (plausibel, weil Claude Code Dateien bearbeitet, aber nicht als Feature dokumentiert). Deshalb Stufe 3 im Post ausdrücklich auf Claude Code beschränkt.\nBitte mittesten: Lädt Claude den Skill zuverlässig, wenn man nur „Floskel: …“ tippt? Dafür steht der Auslöser jetzt in der description (Slide 6). Die description aus Slide 5 plus Ergänzung aus Slide 6 zusammen auf unter 200 Zeichen prüfen.\nLaut Drittquelle (turbodocx) ist die description bei claude.ai-Uploads auf 200 Zeichen begrenzt – das Limit selbst wird im Post nicht genannt.\n„spannend → faszinierend“ ist ein illustratives Beispiel, kein gemessenes Ergebnis – im Post als Möglichkeit („kann ausweichen“) formuliert.\n„Nach vier Wochen“ ist ein Vorschlag für den Zeitpunkt, kein Ergebnisversprechen.\nHinweis: Die Pipeline der Page arbeitet selbst mit einer Floskel-Verbotsliste – steht nicht im Journal, deshalb nicht erwähnt. Bei Bedarf als Journal-Eintrag ergänzen, dann taugt es für einen Making-of-Post.\nQuelle: https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview\nQuelle: https://code.claude.com/docs/en/skills\nQuelle: https://claude.com/resources/articles/building-agents-with-skills-equipping-agents-for-specialized-work\nQuelle: https://www.turbodocx.com/resources/claude-skills-guide",
+  "caption_final": "Floskel-Listen aus dem Netz sind fremder Ärger. Deine Liste wirkt, weil sie aus deinen eigenen Augenrollern besteht – und die kennt niemand außer dir.\n\nDer Moment zählt: Schreib die Formulierung auf, solange sie dich stört. Ein paar Tage später liest du womöglich schon drüber – und dann rutscht sie in deine eigenen Texte.\n\nDie letzte Ausbaustufe braucht Claude Code, weil der Skill dort Dateien bearbeiten kann. In claude.ai lädst du den Skill-Ordner als ZIP hoch und ergänzt die Liste von Hand.\n\nWelche KI-Formulierung kommt bei dir als Erstes auf die Liste?\n\nErstellt mit KI-Unterstützung.\n\n#claudeskills #schreibenmitki #kitexte #claudecode #kollegeki",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 35.0,
+    "thumb_offset_ms": 1500,
+    "music": null
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "pillar": "prompt",
+  "format": "zweckfremd",
+  "title": "Der Beipackzettel-Prompt: Nebenwirkungen deiner Entscheidung",
+  "slides": [
+    {
+      "headline": "Dein nächster Plan hat *Nebenwirkungen*. Kennst du sie?",
+      "body": "Lies die Packungsbeilage, bevor du ihn einführst."
+    },
+    {
+      "headline": "Pro-und-Contra-Listen sind zu *höflich*",
+      "body": "Sie zeigen alles gleich groß. Ein Beipackzettel sortiert nach Häufigkeit – und kennt Wechselwirkungen, an die keiner denkt."
+    },
+    {
+      "headline": "Lass die KI die *Packungsbeilage* schreiben",
+      "body": "Das Format verbietet Werbesprech. Gegenanzeigen sind Pflicht – die seltenen Nebenwirkungen auch.",
+      "box": "Schreib für diesen Plan einen Beipackzettel im Stil eines Arzneimittels: [Plan + Kontext].\nAbschnitte: Anwendungsgebiete · Gegenanzeigen · Nebenwirkungen (häufig / gelegentlich / selten) · Wechselwirkungen mit [andere Vorhaben] · Dosierung (kleinster Start) · Überdosierung (Warnzeichen).\nNüchtern, konkret, nichts beschönigen."
+    },
+    {
+      "headline": "So liest sich ein *neues Projekttool*",
+      "body": "Ein möglicher Ausschnitt für den Plan „Weg vom Mail-Ping-Pong, hin zu einem gemeinsamen Tool“:",
+      "box": "Häufig: doppelte Pflege in Mail und Tool\nGelegentlich: stille Verweigerer mailen weiter\nSelten: Tool wird Ablage für alles, keiner findet was\nGegenanzeige: Team-Umbau im selben Quartal"
+    },
+    {
+      "headline": "Die beste Zeile steht bei *Wechselwirkungen*",
+      "body": "Hier listest du deine anderen Baustellen. Die KI zeigt, wo sich Pläne gegenseitig Zeit, Kraft oder Geduld wegnehmen.",
+      "box": "Büroumzug im Jänner → Einführung geht im Chaos unter\nneue Kollegin ab Februar → lernt Mail und Tool parallel\nMesse im Juni → Tool-Pflege bleibt liegen"
+    },
+    {
+      "headline": "Die *Dosierung* ist dein Probelauf",
+      "body": "Dosierung: Wie klein kannst du starten? Überdosierung: Woran merkst du, dass es zu viel wird? Beides zusammen ergibt den Test.",
+      "box": "Dosierung: ein Projekt, ein Team, vier Wochen\nÜberdosierung: Infos stehen wieder doppelt in Mail und Tool"
+    },
+    {
+      "headline": "Klappt auch bei *Jobwechsel* oder Hund",
+      "body": "Neue Stadt, Teilzeit, Weiterbildung neben dem Job. Je ehrlicher dein Kontext, desto *unbequemer* der Zettel – und desto nützlicher."
+    }
+  ],
+  "caption": "Ein Tipp für Team-Entscheidungen: Gib den fertigen Beipackzettel der skeptischsten Person im Team zum Gegenlesen. Sie findet am ehesten die Nebenwirkung, die noch fehlt – und fühlt sich gehört, bevor das Projekt startet.\n\nDer Prompt ersetzt keine Entscheidung. Er sorgt nur dafür, dass du die Risiken einmal schwarz auf weiß gesehen hast, bevor du Ja sagst.\n\nUnd ja: Das ist nur ein Format-Spiel. Für echte medizinische Fragen bleibt der echte Beipackzettel zuständig – und deine Ärztin.\n\nWelcher deiner Pläne bräuchte dringend einen Beipackzettel?",
+  "hashtags": [
+    "promptideen",
+    "entscheidungentreffen",
+    "kiimalltag",
+    "changemanagement"
+  ],
+  "review_notes": "Die Beispiel-Outputs auf Slide 4, 5 und 6 sind ausgedacht („ein möglicher Ausschnitt“), kein echtes Testergebnis. Keine Tool-Namen, Preise oder Features genannt. Vor dem Posten den Prompt von Slide 3 einmal selbst laufen lassen: Kommen die Abschnitte Dosierung/Überdosierung wirklich so raus, wie Slide 6 sie beschreibt?",
+  "caption_final": "Ein Tipp für Team-Entscheidungen: Gib den fertigen Beipackzettel der skeptischsten Person im Team zum Gegenlesen. Sie findet am ehesten die Nebenwirkung, die noch fehlt – und fühlt sich gehört, bevor das Projekt startet.\n\nDer Prompt ersetzt keine Entscheidung. Er sorgt nur dafür, dass du die Risiken einmal schwarz auf weiß gesehen hast, bevor du Ja sagst.\n\nUnd ja: Das ist nur ein Format-Spiel. Für echte medizinische Fragen bleibt der echte Beipackzettel zuständig – und deine Ärztin.\n\nWelcher deiner Pläne bräuchte dringend einen Beipackzettel?\n\nErstellt mit KI-Unterstützung.\n\n#promptideen #entscheidungentreffen #kiimalltag #changemanagement",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 35.0,
+    "thumb_offset_ms": 1666,
+    "music": null
+  }
+}

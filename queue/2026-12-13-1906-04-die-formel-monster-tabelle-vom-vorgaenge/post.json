@@ -1,0 +1,68 @@
+{
+  "pillar": "tool",
+  "format": "fehler",
+  "title": "Die Formel-Monster-Tabelle vom Vorgänger: erst erklären lassen, dann anfassen",
+  "slides": [
+    {
+      "headline": "Lass die KI die *Monster-Formel* deines Vorgängers nicht neu bauen. Noch nicht.",
+      "body": "Erst muss die Formel gestehen."
+    },
+    {
+      "headline": "Du tippst: „Mach das *einfacher*“",
+      "body": "Die KI liefert eine schlanke Formel. Sie sieht sauber aus. Aber sie rechnet, was die KI *vermutet* – nicht, was die alte tat."
+    },
+    {
+      "headline": "Geerbte Formeln verstecken *Sonderfälle*",
+      "body": "Ein WENN für einen Kunden. Ein fix eingetippter Wert von vor fünf Jahren. Die neue Formel kennt das nicht – und niemand merkt's."
+    },
+    {
+      "headline": "Hol die Formel als *Text* raus",
+      "body": "FORMELTEXT zeigt dir die Formel als kopierbaren Text. Gib der KI auch die Spalten mit – sonst rät sie, was in den *Zellen* steht.",
+      "box": "=FORMELTEXT(D2) in eine freie Zelle\nMitkopieren → Spaltenüberschriften\n+ 3 Beispielzeilen\n+ Namen der Blätter, auf die verwiesen wird\nEchte Kundendaten → vorher anonymisieren"
+    },
+    {
+      "headline": "*Übersetzen* lassen, nicht verbessern",
+      "body": "Verbiete der KI ausdrücklich, Lösungen vorzuschlagen. Sie soll nur erklären. Sonst springt sie wieder zum Neubau.",
+      "box": "Erkläre diese Excel-Formel Schritt für Schritt in Alltagssprache, von innen nach außen. Schlag nichts vor, ändere nichts. Pro Teil: Was prüft er? Was kommt raus? Welche Zahlen sind fix eingetippt – und was könnten sie bedeuten?\n\nFormel: [einfügen]\nSpalten + Beispielzeilen: [einfügen]"
+    },
+    {
+      "headline": "Jetzt die *unbequeme* Frage",
+      "body": "Wo rechnet die Formel heute schon falsch? Lass dir Fälle mit Beispielwerten nennen – die prüfst du in einer Kopie nach.",
+      "box": "Nenne Fälle, in denen diese Formel falsch oder unerwartet rechnet. Prüfe: leere Zellen, Text statt Zahl, neue Zeilen außerhalb des Bereichs, fixe Jahreszahlen, Rundung. Pro Fall: Beispielwerte zum Nachtesten."
+    },
+    {
+      "headline": "Die Erklärung ist eine *Hypothese*",
+      "body": "Excel rechnet dir jeden Schritt selbst vor: Formeln → Formelüberwachung → Formel auswerten. Sagt die KI dasselbe?"
+    },
+    {
+      "headline": "Erst jetzt neu bauen – mit *Testfällen*",
+      "body": "Die Fehlerliste wird zur Prüfliste. Die neue Formel muss jeden Fall bestehen. Und manche „Fehler“ waren Absicht – frag nach, bevor du sie reparierst."
+    }
+  ],
+  "caption": "Eine Formel, die niemand versteht, ist kein Excel-Problem. Sie ist Wissen, das mit dem Vorgänger gegangen ist. Die Übersetzung in Alltagssprache holt es zurück.\n\nSpeicher die Erklärung deshalb nicht nur im Chat. Schreib sie als Notiz in die Zelle oder auf ein eigenes Blatt „So rechnet diese Tabelle“. Sonst steht deine Nachfolgerin in ein paar Jahren vor demselben Monster.\n\nWer Copilot in Excel hat: Der kann eine markierte Formelzelle direkt erklären. Die Frage nach den Fehlerfällen stellst du aber besser trotzdem selbst.\n\nWelche Formel in deinem Büro traut sich niemand mehr anzufassen?",
+  "hashtags": [
+    "excelformeln",
+    "exceltipps",
+    "copilotexcel",
+    "kiimbuero"
+  ],
+  "review_notes": "FORMELTEXT bestätigt (gibt Formel als Zeichenfolge zurück, ab Excel 2013 / M365). Copilot in Excel kann markierte Formeln erklären („Explain this formula“ über das Copilot-Symbol neben der Zelle); setzt passende Copilot-Lizenz voraus – deutsche Menübezeichnung nicht bestätigt, daher in der Caption allgemein formuliert. Pfad „Formeln → Formelüberwachung → Formel auswerten“ aus eigenem Wissen (deutsches Excel), nicht per Websuche bestätigt – bitte in aktueller deutscher Excel-Version kurz prüfen, ob die Schaltfläche genau so heißt (vorher stand „Formelauswertung“). Hinweis auf Anonymisierung bewusst drin; ggf. Firmenrichtlinien zu KI-Tools beachten. Quelle: https://support.microsoft.com/de-de/office/formeltext-funktion-0a786771-54fd-4ae2-96ee-09cda35439c8 Quelle: https://support.microsoft.com/en-us/topic/understanding-formulas-with-copilot-7838fb47-7309-4dac-ba7a-8080cb75ee06 Quelle: https://techcommunity.microsoft.com/blog/excelblog/explain-formulas-with-copilot%E2%80%94now-on-the-grid/4424028",
+  "caption_final": "Eine Formel, die niemand versteht, ist kein Excel-Problem. Sie ist Wissen, das mit dem Vorgänger gegangen ist. Die Übersetzung in Alltagssprache holt es zurück.\n\nSpeicher die Erklärung deshalb nicht nur im Chat. Schreib sie als Notiz in die Zelle oder auf ein eigenes Blatt „So rechnet diese Tabelle“. Sonst steht deine Nachfolgerin in ein paar Jahren vor demselben Monster.\n\nWer Copilot in Excel hat: Der kann eine markierte Formelzelle direkt erklären. Die Frage nach den Fehlerfällen stellst du aber besser trotzdem selbst.\n\nWelche Formel in deinem Büro traut sich niemand mehr anzufassen?\n\nErstellt mit KI-Unterstützung.\n\n#excelformeln #exceltipps #copilotexcel #kiimbuero",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 34.8,
+    "thumb_offset_ms": 1233,
+    "music": null
+  }
+}
