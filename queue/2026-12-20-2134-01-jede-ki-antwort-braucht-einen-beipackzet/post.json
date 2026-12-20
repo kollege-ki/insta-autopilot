@@ -1,0 +1,68 @@
+{
+  "pillar": "skill",
+  "format": "these",
+  "title": "Jede KI-Antwort braucht einen Beipackzettel",
+  "slides": [
+    {
+      "headline": "Kein KI-Text sollte ohne *Beipackzettel* raus",
+      "body": "Bei Tabletten liest du die Nebenwirkungen. Bei Texten, die du unterschreibst, nicht?"
+    },
+    {
+      "headline": "Die KI klingt immer gleich *sicher*",
+      "body": "Ob sie ein Datum kennt oder rät: Der Ton bleibt derselbe. Du siehst nicht, welcher Satz wackelt."
+    },
+    {
+      "headline": "„Bist du sicher?“ kommt zu *spät*",
+      "body": "Dafür musst du schon wissen, wo du nachfragst. Die KI soll dir die wackligen Stellen zeigen, bevor du suchst."
+    },
+    {
+      "headline": "Drei Rubriken unter *jeden* Text",
+      "body": "Geraten, angenommen, prüfen. Immer am Ende, immer gleich kurz. So liest du sie auch beim zehnten Mal.",
+      "box": "— Nebenwirkungen —\nGeraten → Liefertermin „Ende Jänner“, Rabatthöhe\nAngenommen → du bist mit Frau Huber per Du\nPrüfen → Rabatt – eine falsche Zusage kostet Geld"
+    },
+    {
+      "headline": "Der Skill zum *Kopieren*",
+      "body": "In Claude als SKILL.md anlegen. In anderen Tools den Teil unter den Strichen als Dauer-Anweisung einfügen.",
+      "box": "---\nname: beipackzettel\ndescription: Immer nutzen, wenn ein Text zum Verschicken oder Veröffentlichen entsteht.\n---\nUnter jeden Text ein Block „Nebenwirkungen“:\nGeraten → Fakten, die nicht im Input standen\nAngenommen → Ton, Empfänger, Kontext\nPrüfen → die eine Stelle, die falsch am meisten schadet\nJe Rubrik eine Zeile. Leer? „nichts“ schreiben, nie auffüllen."
+    },
+    {
+      "headline": "Die letzte Zeile zählt *am meisten*",
+      "body": "„Prüfen“ zeigt auf genau eine Stelle. Eine Warnung liest du. Eine Liste mit zehn überfliegst du."
+    },
+    {
+      "headline": "Teste ihn mit einer *Falle*",
+      "body": "Bitte um eine Mail, ohne Termin und Preis zu nennen. Stehen beide im Text, müssen sie unter „Geraten“ auftauchen. Sonst nachschärfen."
+    },
+    {
+      "headline": "Leerer Zettel heißt nicht *fehlerfrei*",
+      "body": "Die KI merkt nicht jedes Raten. Der Zettel zeigt dir, wo du mit dem Prüfen anfängst – nicht, wo du aufhören darfst."
+    }
+  ],
+  "caption": "Medikamente kommen nicht ohne Beipackzettel in die Packung. KI-Texte landen täglich ohne einen in Postfächern, Angeboten und Elternchats.\n\nDer Zettel macht die KI nicht klüger. Er dreht deine Arbeit um: Statt den ganzen Text misstrauisch zu lesen, prüfst du gezielt die Stelle, die sie selbst markiert.\n\nEin Detail für Claude-Nutzer: Anthropics eigener Skill-Creator warnt, dass Claude Skills eher zu selten auslöst. Formulier die description darum deutlich – „immer nutzen, wenn …“ statt „kann helfen bei …“.\n\nWelche Stelle prüfst du bei KI-Texten heute schon immer – und welche vergisst du gern?",
+  "hashtags": [
+    "ClaudeSkills",
+    "KIimAlltag",
+    "PromptEngineering",
+    "KIKompetenz",
+    "Faktencheck"
+  ],
+  "review_notes": "Skill-Aufbau (Ordner mit SKILL.md, YAML-Frontmatter mit name + description, Anweisungen darunter) per offizieller Doku bestätigt. Hinweis in der Caption zum 'Undertriggern' stammt aus Anthropics skill-creator SKILL.md. Laut Sekundärquellen brauchen eigene Skills auf claude.ai aktivierte Code-Ausführung und die description ist dort auf 200 Zeichen begrenzt – unsere ist deutlich kürzer, nicht im Post erwähnt. Das Beispiel (Frau Huber, Liefertermin, Rabatt) ist fiktiv und als Beispiel erkennbar. Slide 3 (Nachfragen kommt zu spät) ist eine Meinungsaussage, keine Messung.\nVor dem Posten: Skill einmal selbst in Claude anlegen und mit der Falle aus Slide 7 testen – prüfen, ob er auslöst und die Rubriken wie beschrieben ausgibt. Prüfen, ob der Upload-Weg auf claude.ai (Ordner als ZIP, Einstellungen) noch aktuell ist, falls Rückfragen kommen.\nQuelle: https://code.claude.com/docs/en/skills\nQuelle: https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md\nQuelle: https://www.aiagentslibrary.com/blog/how-to-create-a-claude-skill/",
+  "caption_final": "Medikamente kommen nicht ohne Beipackzettel in die Packung. KI-Texte landen täglich ohne einen in Postfächern, Angeboten und Elternchats.\n\nDer Zettel macht die KI nicht klüger. Er dreht deine Arbeit um: Statt den ganzen Text misstrauisch zu lesen, prüfst du gezielt die Stelle, die sie selbst markiert.\n\nEin Detail für Claude-Nutzer: Anthropics eigener Skill-Creator warnt, dass Claude Skills eher zu selten auslöst. Formulier die description darum deutlich – „immer nutzen, wenn …“ statt „kann helfen bei …“.\n\nWelche Stelle prüfst du bei KI-Texten heute schon immer – und welche vergisst du gern?\n\nErstellt mit KI-Unterstützung.\n\n#ClaudeSkills #KIimAlltag #PromptEngineering #KIKompetenz #Faktencheck",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 34.8,
+    "thumb_offset_ms": 1400,
+    "music": null
+  }
+}

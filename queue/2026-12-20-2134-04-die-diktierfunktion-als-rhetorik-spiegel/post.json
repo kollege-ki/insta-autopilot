@@ -1,0 +1,68 @@
+{
+  "pillar": "tool",
+  "format": "zweckfremd",
+  "title": "Die Diktierfunktion als Rhetorik-Spiegel",
+  "slides": [
+    {
+      "headline": "Dein *Lieblingswort* kennst du nicht. Dein Handy schon.",
+      "body": "Zwei Minuten reden reichen, um es zu finden."
+    },
+    {
+      "headline": "Schluckt dein Handy das *Ähm*?",
+      "body": "Manche Spracherkennung glättet von selbst. Das verbreitete Modell Whisper lässt Füllwörter oft einfach weg. Also: zehn Sekunden testen.",
+      "box": "Testsatz laut einsprechen:\n„Also, ähm, ich wollte, äh, sagen – ähm – dass das, also, passt.“\nAlle Ähms da → du zählst mit\nÄhms fehlen → weiter zur nächsten Slide"
+    },
+    {
+      "headline": "Kein Ähm? Zähl, was *übrig* bleibt",
+      "body": "Floskeln wie „sozusagen“, „genau“, „quasi“, Wortwiederholungen und Selbstkorrekturen überleben die Glättung oft. Die sind ohnehin spannender."
+    },
+    {
+      "headline": "Zwei Minuten, *ohne* Zettel",
+      "body": "Notiz-App auf, Mikro antippen. Erklär deine Arbeit wie jemandem Neuem. Nicht ablesen. Nicht neu anfangen, wenn's holpert – genau das willst du sehen."
+    },
+    {
+      "headline": "Die KI führt die *Strichliste*",
+      "body": "Transkript rein, dieser Auftrag dazu. Kein Coaching – nur der Befund.",
+      "box": "Wörtliches Transkript von mir. Nichts glätten, nichts korrigieren. Liste:\nFüllwörter (also, halt, quasi …) → Anzahl\nSatzabbrüche → Anzahl\nWörter/Floskeln, die ich 3+ Mal sage\nZu jedem Punkt die Stellen wörtlich zitieren. Kein Lob, keine Tipps.\nTranskript: [hier einfügen]"
+    },
+    {
+      "headline": "Nachzählen mit *Strg+F*",
+      "body": "Sprachmodelle verzählen sich gern. Die Zitate zeigen dir, wo. Die genaue Zahl liefert die Suche im Dokument – am Mac mit Cmd+F."
+    },
+    {
+      "headline": "Wo du abbrichst, *denkst* du noch",
+      "body": "Wo der Satz abbricht, war der Gedanke oft nicht fertig. Genau diese Stelle bereitest du fürs nächste Meeting vor."
+    },
+    {
+      "headline": "Ein Wort pro *Woche*",
+      "body": "Nimm nur das häufigste. Eine Woche darauf achten, dann wieder zwei Minuten aufnehmen und beide Listen vergleichen."
+    }
+  ],
+  "caption": "Füllwörter sind nicht per se schlecht. Ein „also“ gibt deinem Gegenüber kurz Zeit zum Mitdenken. Es geht nicht um null – es geht darum, dass du merkst, welches Wort du gerade wiederholst.\n\nDer Spiegel zeigt auch deine starken Momente: Mach den Test ein zweites Mal mit einem Thema, bei dem du sattelfest bist, und lass die KI beide Listen vergleichen. Dann siehst du, wie du klingst, wenn du dir sicher bist.\n\nWelches Wort tippst du bei dir, bevor du den Test machst?",
+  "hashtags": [
+    "rhetorik",
+    "praesentieren",
+    "diktierfunktion",
+    "spracherkennung",
+    "kiimjob"
+  ],
+  "review_notes": "Kernaussage „manche Transkriptionen glätten Füllwörter weg“ bestätigt: Ein Paper zu Whisper schreibt, dass Whisper Füllwörter wie „uh“/„um“ häufig weglässt; ein Hugging-Face-Beitrag bestätigt, dass Whisper „um“/„uh“ von sich aus entfernt, Diskursmarker, Wiederholungen und Selbstkorrekturen aber behält (Grundlage für Slide 3). Diese Quellen beziehen sich auf Englisch – für Deutsch („ähm“, „sozusagen“) ist das plausibel, aber nicht belegt; deshalb „oft“ formuliert und der Selbsttest vorgeschaltet. Welches Modell die Diktierfunktion von iOS/Android nutzt, wurde nicht geprüft – daher keine Aussage zu konkreten Handy-Apps. Word-Transkription (Upload von Audiodateien) gibt es, braucht laut Drittquellen aber ein Microsoft-365-Abo – deshalb im Post nicht genannt.\nVor dem Posten prüfen: Läuft die Diktierfunktion in der Notiz-App (iOS/Android) zwei Minuten am Stück durch oder bricht sie bei Pausen ab? Falls sie abbricht, in Slide 4 auf eine Sprachmemo-/Aufnahme-App mit Transkript ausweichen.\nQuelle: https://arxiv.org/pdf/2505.21551\nQuelle: https://huggingface.co/blog/pradachan/fluent-whisper\nQuelle: https://support.microsoft.com/en-us/word/transcribe-your-recordings",
+  "caption_final": "Füllwörter sind nicht per se schlecht. Ein „also“ gibt deinem Gegenüber kurz Zeit zum Mitdenken. Es geht nicht um null – es geht darum, dass du merkst, welches Wort du gerade wiederholst.\n\nDer Spiegel zeigt auch deine starken Momente: Mach den Test ein zweites Mal mit einem Thema, bei dem du sattelfest bist, und lass die KI beide Listen vergleichen. Dann siehst du, wie du klingst, wenn du dir sicher bist.\n\nWelches Wort tippst du bei dir, bevor du den Test machst?\n\nErstellt mit KI-Unterstützung.\n\n#rhetorik #praesentieren #diktierfunktion #spracherkennung #kiimjob",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 34.8,
+    "thumb_offset_ms": 1666,
+    "music": null
+  }
+}

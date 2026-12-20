@@ -1,0 +1,69 @@
+{
+  "pillar": "prompt",
+  "format": "experiment",
+  "title": "Die Annahmen-Inventur am Ende jedes Chats",
+  "slides": [
+    {
+      "headline": "Was hat die KI über dich *erfunden*, ohne zu fragen?",
+      "body": "Ein Satz am Ende des Chats zeigt es dir."
+    },
+    {
+      "headline": "Jede Antwort hat *unsichtbare* Annahmen",
+      "body": "Du schreibst drei Zeilen. Den Rest ergänzt die KI selbst: Budget, Erfahrung, Zeitdruck, Publikum. Sie sagt dir nur nicht, was sie ergänzt hat."
+    },
+    {
+      "headline": "Frag *am Ende*, nicht am Anfang",
+      "body": "Nimm keinen neuen Chat. Nimm einen, der schon fertig ist – am besten einen, dessen Antwort sich komisch angefühlt hat.",
+      "box": "Liste alles, was du in diesem Chat über mich, mein Ziel und meine Lage angenommen hast, ohne dass ich es gesagt habe. Format: Thema → Annahme. Markiere mit ★ die Annahme, die deine Antwort am stärksten geprägt hat."
+    },
+    {
+      "headline": "So *könnte* die Liste aussehen",
+      "body": "Ein ausgedachtes Beispiel: ein Chat über ein Bewerbungsschreiben. Achte auf die markierte Zeile.",
+      "box": "Erfahrung → Berufseinstieg\nBranche → Agentur, wegen „kreativ“\nTon → locker, per Du\nLänge → eine Seite\n★ Berufseinstieg – hat alles geprägt"
+    },
+    {
+      "headline": "Die *markierte* Zeile ist der Hebel",
+      "body": "Ist diese Annahme falsch, kippt die ganze Antwort. Dann musst du nicht alles neu formulieren. Du korrigierst nur diese eine Zeile."
+    },
+    {
+      "headline": "Dann *neu* bauen lassen",
+      "body": "Lass dir zeigen, was sich ändert. So siehst du, wie viel diese eine Annahme ausgemacht hat.",
+      "box": "Die markierte Annahme ist falsch: Ich habe acht Jahre Berufserfahrung. Schreib die Antwort neu und liste danach auf, was sich dadurch geändert hat."
+    },
+    {
+      "headline": "Auch die Liste ist nur *geraten*",
+      "body": "Die KI rekonstruiert im Nachhinein. Sie kann Annahmen übersehen oder sich welche zurechtlegen. Nimm die Liste als Spiegel, nicht als Protokoll."
+    },
+    {
+      "headline": "Drei alte Chats, ein *Muster*",
+      "body": "Mach die Liste bei drei Chats. Taucht eine Annahme immer wieder auf? Dann ist das dein *blinder Fleck* – nicht der der KI."
+    }
+  ],
+  "caption": "Annahmen sind kein Fehler. Ohne sie müsste die KI dich ständig zurückfragen. Gefährlich sind nur die, die du nicht siehst.\n\nDie Liste lohnt sich vor allem, bevor du eine Antwort weiterverwendest: als Mail, im Konzept oder für eine Entscheidung. Vorher kostet die Prüfung einen Satz. Danach musst du erklären, warum der Text an der Lage vorbeigeht.\n\nKleiner Nebeneffekt: Nach ein paar Durchgängen merkst du, was du beim Fragen regelmäßig weglässt. Das schreibst du dann gleich in die erste Nachricht.\n\nProbier es mit einem deiner letzten Chats. Welche Annahme hat dich am meisten überrascht?",
+  "hashtags": [
+    "promptsdeutsch",
+    "kiimalltag",
+    "chatgptdeutsch",
+    "claudeai",
+    "promptengineering"
+  ],
+  "review_notes": "Das Bewerbungsbeispiel auf Slide 4 (und die „acht Jahre Berufserfahrung“ auf Slide 6) ist ausgedacht und als solches gekennzeichnet („ausgedachtes Beispiel“). Es ist kein echtes Ergebnis. Es gibt keine Tool-Details, Preise oder Zahlen. Die Aussage auf Slide 7 (die KI rekonstruiert im Nachhinein) beschreibt allgemein, wie Sprachmodelle arbeiten, und nennt kein bestimmtes Tool. Bitte prüfen, ob Slide 8 mit dem Sternchen auf „blinder Fleck“ zusammen mit „Muster“ in der Headline gut aussieht. Außerdem prüfen, ob das Zeichen ★ in den Boxen auf Slide 3 und 4 im Editor-Fenster-Design (Bricolage Grotesque) sauber dargestellt wird. Falls nicht, einheitlich durch ein anderes Zeichen ersetzen, etwa „→“ oder „!“.",
+  "caption_final": "Annahmen sind kein Fehler. Ohne sie müsste die KI dich ständig zurückfragen. Gefährlich sind nur die, die du nicht siehst.\n\nDie Liste lohnt sich vor allem, bevor du eine Antwort weiterverwendest: als Mail, im Konzept oder für eine Entscheidung. Vorher kostet die Prüfung einen Satz. Danach musst du erklären, warum der Text an der Lage vorbeigeht.\n\nKleiner Nebeneffekt: Nach ein paar Durchgängen merkst du, was du beim Fragen regelmäßig weglässt. Das schreibst du dann gleich in die erste Nachricht.\n\nProbier es mit einem deiner letzten Chats. Welche Annahme hat dich am meisten überrascht?\n\nErstellt mit KI-Unterstützung.\n\n#promptsdeutsch #kiimalltag #chatgptdeutsch #claudeai #promptengineering",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 34.9,
+    "thumb_offset_ms": 1500,
+    "music": null
+  }
+}

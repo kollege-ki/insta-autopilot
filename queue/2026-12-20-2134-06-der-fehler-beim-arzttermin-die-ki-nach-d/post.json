@@ -1,0 +1,69 @@
+{
+  "pillar": "workflow",
+  "format": "fehler",
+  "title": "Der Fehler beim Arzttermin: Die KI nach der Diagnose fragen",
+  "slides": [
+    {
+      "headline": "Vor dem Arzttermin stellst du der KI die *falsche* Frage",
+      "body": "Die bessere Frage stellt nicht du."
+    },
+    {
+      "headline": "„Was hab ich?“ bringt dich *nicht weiter*",
+      "body": "Die KI kennt nur, was du tippst. Kein Abhören, kein Blutbild. Du kommst mit einer Vermutung in die Ordination – statt mit Fakten."
+    },
+    {
+      "headline": "Dreh die Rollen um: Die KI *fragt*",
+      "body": "Du antwortest nur. Am Ende steht eine Seite, die dein Arzt schnell überfliegen kann. Die Diagnose bleibt dort, wo sie hingehört."
+    },
+    {
+      "headline": "Der Prompt fürs *Interview*",
+      "body": "Wichtig ist die letzte Zeile. Sie hält die KI vom Raten ab.",
+      "box": "Ich habe bald einen Arzttermin. Interviewe mich zu meinen Beschwerden: seit wann, wie oft, wie stark, was hilft, was es verschlimmert, welche Medikamente ich nehme. Immer nur eine Frage, dann warte auf meine Antwort. Am Ende: eine Seite Stichpunkte für den Arzt. Keine Diagnose, keine Vermutungen."
+    },
+    {
+      "headline": "Deine Notizen dürfen *chaotisch* sein",
+      "body": "Kopier deine Handy-Notizen unter den Prompt. Die KI sortiert und hakt genau dort nach, wo eine Angabe fehlt.",
+      "box": "„Kopfweh wieder, eher abends“ → seit wann?\n„war schlimmer letzte Woche“ → welcher Tag?\n„Tablette hilft halb“ → welche, wie viel?"
+    },
+    {
+      "headline": "So sieht die *eine Seite* aus",
+      "body": "Kurz, nüchtern, ohne Fachbegriffe. Dein Arzt liest Fakten, keine Selbstdiagnose.",
+      "box": "Beschwerde → ein Satz\nSeit wann → Datum\nWie oft → pro Woche\nWie stark → 1 bis 10\nBesser durch → …\nSchlechter durch → …\nMedikamente → Name, Menge\nMeine 3 Fragen → …"
+    },
+    {
+      "headline": "Leg deine *3 Fragen* vorher fest",
+      "body": "Im Termin sind sie oft weg. Lass sie dir formulieren – aber *nicht beantworten*.",
+      "box": "Hilf mir, meine 3 wichtigsten Fragen an den Arzt zu formulieren. Kurz und konkret. Beantworte sie nicht."
+    },
+    {
+      "headline": "Was nicht in den *Chat* gehört",
+      "body": "Name, Geburtsdatum, Sozialversicherungsnummer – braucht die KI nicht. Bei akuten Beschwerden: nicht tippen, *anrufen*. Österreich 1450, Deutschland 116117, Notfall 112."
+    }
+  ],
+  "caption": "Die KI nach einer Diagnose zu fragen fühlt sich hilfreich an. Du gehst aber mit einer fertigen Vermutung zum Arzt – und hörst dann vielleicht eher auf sie als auf ihn.\n\nDer Rollentausch bringt etwas, das man leicht übersieht: Schon beim Beantworten merkst du, was du selbst nicht weißt. Seit wann genau? Wie oft wirklich? Genau das fragt der Arzt sowieso.\n\nFür die Zeit bis zum Termin: Leg eine Notiz am Handy an und schreib bei jeder Beschwerde Datum und zwei Wörter dazu. Das ist das beste Futter für das Interview.\n\nWas vergisst du beim Arzt am häufigsten zu sagen?",
+  "hashtags": [
+    "arzttermin",
+    "kiimalltag",
+    "promptvorlage",
+    "gesundheitskompetenz"
+  ],
+  "review_notes": "Gesundheitsthema: Post gibt bewusst keine medizinischen Ratschläge, sondern nur Vorbereitung aufs Gespräch; Diagnose ausdrücklich beim Arzt. Notrufnummern aus eigenem Wissen, nicht per Websuche geprüft: 1450 = Gesundheitsnummer Österreich, 116117 = ärztlicher Bereitschaftsdienst Deutschland (jetzt auf Slide 8 ergänzt), 112 = Euro-Notruf. Bitte alle drei kurz bestätigen. Für die Schweiz gibt es keine eigene Nummer auf der Slide (112 funktioniert dort, Rettung direkt = 144) – entscheiden, ob ergänzt werden soll. Keine konkreten Tools genannt, daher keine Tool-Recherche nötig. Datenschutz-Hinweis (keine Identifikationsdaten in den Chat) bewusst allgemein gehalten; Gesundheitsangaben selbst bleiben sensible Daten – prüfen, ob der Hinweis so reicht.",
+  "caption_final": "Die KI nach einer Diagnose zu fragen fühlt sich hilfreich an. Du gehst aber mit einer fertigen Vermutung zum Arzt – und hörst dann vielleicht eher auf sie als auf ihn.\n\nDer Rollentausch bringt etwas, das man leicht übersieht: Schon beim Beantworten merkst du, was du selbst nicht weißt. Seit wann genau? Wie oft wirklich? Genau das fragt der Arzt sowieso.\n\nFür die Zeit bis zum Termin: Leg eine Notiz am Handy an und schreib bei jeder Beschwerde Datum und zwei Wörter dazu. Das ist das beste Futter für das Interview.\n\nWas vergisst du beim Arzt am häufigsten zu sagen?\n\nErstellt mit KI-Unterstützung.\n\n#arzttermin #kiimalltag #promptvorlage #gesundheitskompetenz",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 35.0,
+    "thumb_offset_ms": 1633,
+    "music": null
+  }
+}
