@@ -1,0 +1,69 @@
+{
+  "pillar": "workflow",
+  "format": "rolle",
+  "title": "Die KI als Interviewerin für Omas alte Fotos",
+  "slides": [
+    {
+      "headline": "Die KI stellt Oma die Fragen, die *keiner* stellt",
+      "body": "Du brauchst dein Handy und ihre Schuhschachtel mit Fotos."
+    },
+    {
+      "headline": "„Erzähl mal von früher“ *verpufft*",
+      "body": "Zu offen. Oma winkt ab oder erzählt die Geschichte, die alle kennen. Ein konkretes Detail im Bild öffnet eine andere Tür."
+    },
+    {
+      "headline": "Erst *abfotografieren*, dann fragen",
+      "body": "Am Küchentisch zehn Fotos mit dem Handy aufnehmen. Gerade von oben, ohne Blitz. Und die Rückseiten – da steht oft etwas mit Bleistift."
+    },
+    {
+      "headline": "Die KI wird zur *Interviewerin*",
+      "body": "Lade die Fotos in deinen Chatbot und gib ihr diese Rolle. Wichtig ist die letzte Zeile.",
+      "box": "Du bist eine neugierige Interviewerin für Familiengeschichten. Ich lade alte Fotos meiner Oma hoch. Formuliere pro Foto 3 Fragen, die ich ihr stellen kann. Nur zu Details, die man sieht – gerade Nebensachen im Hintergrund. Kurz, in Du-Form, eine zu einem Geräusch oder Gefühl. Keine Vermutungen über Namen, Jahre oder Beziehungen."
+    },
+    {
+      "headline": "Aus Details werden *Türöffner*",
+      "body": "So klingen gute Fragen. Sie zeigen auf etwas, statt etwas zu behaupten.",
+      "box": "Mann mit Fahrrad → Wem gehörte das Rad?\nTorte am Tisch → Wer hat die gebacken?\nFrau lacht zur Seite → Wer stand da neben der Kamera?\nSchnee vorm Fenster → Wie hat's in der Stube gerochen?"
+    },
+    {
+      "headline": "Handy auf den Tisch, *Aufnahme* an",
+      "body": "Frag vorher, ob's für sie passt. Eine Sprachmemo pro Foto – dann weißt du später, welche Antwort zu welchem Bild gehört. Und: Lass sie abschweifen."
+    },
+    {
+      "headline": "Bildunterschrift in *Omas Worten*",
+      "body": "Memo transkribieren lassen, Foto plus Text in den Chat. Die KI ordnet nur – sie erzählt nichts dazu.",
+      "box": "Hier Foto + Transkript von Omas Antwort. Schreib eine Bildunterschrift, max. 3 Sätze. Nur Fakten aus dem Transkript. Ihre Formulierungen und Dialektwörter behalten. Unsicheres → „(sagt Oma, unsicher)“. Lücken nicht füllen → als offene Frage darunter."
+    },
+    {
+      "headline": "Jede Lücke wird zur *nächsten* Frage",
+      "body": "Die KI sieht ein Rad, nicht wem es gehörte. Was offen bleibt, notierst du – für Ostern, für Tante Gerti, fürs nächste Mal."
+    }
+  ],
+  "caption": "Der größte Vorteil der KI hier: Sie ist nicht familienblind. Wir schauen über Details drüber, die wir seit Jahrzehnten kennen. Sie fragt nach genau denen – etwa wer das Foto gemacht hat.\n\nUnd heb die Sprachmemos auf, nicht nur die Bildunterschriften. In ein paar Jahren ist Omas Stimme vielleicht das Wertvollste an der ganzen Sammlung.\n\nKleiner Hinweis: Wenn du Familienfotos nicht in einen Chatbot hochladen willst, beschreib die Bilder in Stichworten. Die Fragen werden etwas weniger genau, funktionieren aber trotzdem.\n\nWelches Foto in deiner Familie hätte eine Frage verdient, die noch nie jemand gestellt hat?",
+  "hashtags": [
+    "familiengeschichte",
+    "altefotos",
+    "familienfotos",
+    "kiimalltag",
+    "erinnerungenbewahren"
+  ],
+  "review_notes": "Keine konkreten Tool-Features, Preise oder Versionen genannt – bewusst allgemein gehalten („dein Chatbot“, „transkribieren lassen“), weil Bild-Upload und Audio-Transkription je nach Tool und Abo unterschiedlich sind. Bild-Upload in gängigen Chatbots ist allgemein bekannt, aber nicht per Websuche für einzelne Tools geprüft. Datenschutz: Post weist auf Einverständnis vor der Aufnahme und auf eine Alternative ohne Foto-Upload hin – bitte prüfen, ob das so reicht (auf den Fotos sind auch andere Personen zu sehen, die nicht gefragt werden können). Timing: passt zu den Feiertagen, sollte vor bzw. um Weihnachten erscheinen.",
+  "caption_final": "Der größte Vorteil der KI hier: Sie ist nicht familienblind. Wir schauen über Details drüber, die wir seit Jahrzehnten kennen. Sie fragt nach genau denen – etwa wer das Foto gemacht hat.\n\nUnd heb die Sprachmemos auf, nicht nur die Bildunterschriften. In ein paar Jahren ist Omas Stimme vielleicht das Wertvollste an der ganzen Sammlung.\n\nKleiner Hinweis: Wenn du Familienfotos nicht in einen Chatbot hochladen willst, beschreib die Bilder in Stichworten. Die Fragen werden etwas weniger genau, funktionieren aber trotzdem.\n\nWelches Foto in deiner Familie hätte eine Frage verdient, die noch nie jemand gestellt hat?\n\nErstellt mit KI-Unterstützung.\n\n#familiengeschichte #altefotos #familienfotos #kiimalltag #erinnerungenbewahren",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 34.8,
+    "thumb_offset_ms": 1433,
+    "music": null
+  }
+}

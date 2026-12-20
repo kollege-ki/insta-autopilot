@@ -1,0 +1,65 @@
+{
+  "pillar": "making_of",
+  "format": "rueckwaerts",
+  "title": "Drei Hürden, bevor der erste Post rausging",
+  "slides": [
+    {
+      "headline": "11.11., erster Post live. Spulen wir *zurück*.",
+      "body": "Ganz am Anfang hing alles an einer E-Mail-Adresse."
+    },
+    {
+      "headline": "Ziel erreicht: *0 Aufrufe*",
+      "body": "Erster Post, von Hand ausgelöst. Nach gut 2 Stunden: 0 Aufrufe. Ein neues Konto ohne Follower hat niemanden, dem Instagram ihn zuerst zeigt."
+    },
+    {
+      "headline": "Davor: Claude schreibt *nichts*",
+      "body": "Der erste Content-Lauf scheiterte mehrmals – unter anderem an einem Claude-Key ohne Workspace.",
+      "box": "Einfacher → Key gleich für einen Workspace anlegen\nKey ohne Workspace-Bindung → Workspace-ID im Header mitschicken (anthropic-workspace-id)"
+    },
+    {
+      "headline": "Davor: Meta schickt einen *fremden* Token",
+      "body": "Neue Apps bekommen bei Meta nur noch „Unified Login“. Der Token sah anders aus als erwartet. Wir mussten die Pipeline anpassen."
+    },
+    {
+      "headline": "Lass die KI den Token *lesen*",
+      "body": "Bevor du Code umbaust: Zeig der KI, was Meta zurückgibt. Den Token selbst vorher schwärzen.",
+      "box": "Hier ist die Antwort von Metas Token-Abfrage, Token geschwärzt: [einfügen]. Welcher Token-Typ ist das? Welcher API-Host passt dazu? Was muss mein Script anders machen?"
+    },
+    {
+      "headline": "Ganz am Anfang: GitHub sagt *Nein*",
+      "body": "Neuer Account mit Outlook- oder Hotmail-Adresse? GitHub lehnt derzeit ab. Unsere Lösung: eine Gmail-Adresse.",
+      "box": "„Email domain could not be verified“ → kein Tippfehler, sondern Sperre\nLösung → andere Adresse, z. B. Gmail\nBestehende Accounts → nicht betroffen"
+    },
+    {
+      "headline": "Alle drei: *Zugänge*, nicht Inhalte",
+      "body": "Mail-Adresse, Login, API-Key. Bevor die KI ein Wort schreibt, muss jede Tür offen sein. Plan dafür Zeit ein.",
+      "box": "Mail-Adresse → nimmt die Plattform sie an?\nAPI-Key → im richtigen Workspace?\nLogin-Token → Typ geprüft, bevor du Code schreibst?"
+    }
+  ],
+  "caption": "Zurückgespult fällt es auf: Je weiter wir zurückgehen, desto banaler die Hürde. Ganz am Anfang stand eine E-Mail-Adresse zwischen uns und dem ganzen Projekt.\n\nKeine der drei Hürden war ein Prompt-Problem. Wer eine KI-Pipeline baut, verbringt den ersten Tag mit Konten, Keys und Logins.\n\nStand heute, 20.12.: 9 ausgewertete Posts, Ø Reichweite 0, 1 Follower. Die Pipeline läuft, die Reichweite ist die nächste Hürde. Auch die dokumentieren wir hier.\n\nWoran ist dein letztes Projekt hängen geblieben, bevor es richtig losging?",
+  "hashtags": [
+    "BuildInPublic",
+    "KIAutomatisierung",
+    "GitHubActions",
+    "InstagramAPI",
+    "ClaudeAPI"
+  ],
+  "review_notes": "Erlebnisse (erster Post 11.11., 0 Aufrufe nach gut 2 Stunden, Claude-Key ohne Workspace, Unified Login mit unerwartetem Token, GitHub/Gmail) stammen aus dem Journal; 1 Follower, 9 ausgewertete Posts und Ø Reichweite 0 aus den Stats. Bitte prüfen: Die Box auf Slide 3 ist allgemeine Doku-Info (nicht an Workspace gebundene Keys brauchen den Header anthropic-workspace-id; Keys können auf einen Workspace beschränkt werden) – das Journal sagt nicht, wie das Problem bei uns konkret gelöst wurde, daher nicht als 'so haben wir es gelöst' formuliert. Den Header-Namen unbedingt in der aktuellen Anthropic-Doku gegenprüfen – falls er nicht existiert oder anders heißt, die zweite Zeile der Box streichen. 'Unified Login' ist der Begriff aus dem Journal; laut Sekundärquellen ist das Metas für neue Integrationen empfohlenes Setup – den Token-Typ habe ich bewusst nicht genannt, weil keine offizielle Meta-Quelle gefunden. GitHub-Sperre für neue Outlook-/Hotmail-Accounts laut Bericht mit Update vom 9.12.2026 weiterhin aktiv, Fehlermeldung 'Email domain could not be verified' – vor dem Posten kurz prüfen, ob die Sperre noch gilt.\nQuelle: https://securityonline.info/github-blocks-outlook-hotmail-registration/\nQuelle: https://pbxscience.com/why-cant-new-users-sign-up-for-github-with-outlook-or-hotmail-emails/\nQuelle: https://support.claude.com/en/articles/9796807-create-and-manage-workspaces-in-the-claude-console\nQuelle: https://www.lilachbullock.com/claude-console/\nQuelle: https://postgate.studio/blog/instagram-access-token",
+  "caption_final": "Zurückgespult fällt es auf: Je weiter wir zurückgehen, desto banaler die Hürde. Ganz am Anfang stand eine E-Mail-Adresse zwischen uns und dem ganzen Projekt.\n\nKeine der drei Hürden war ein Prompt-Problem. Wer eine KI-Pipeline baut, verbringt den ersten Tag mit Konten, Keys und Logins.\n\nStand heute, 20.12.: 9 ausgewertete Posts, Ø Reichweite 0, 1 Follower. Die Pipeline läuft, die Reichweite ist die nächste Hürde. Auch die dokumentieren wir hier.\n\nWoran ist dein letztes Projekt hängen geblieben, bevor es richtig losging?\n\nErstellt mit KI-Unterstützung.\n\n#BuildInPublic #KIAutomatisierung #GitHubActions #InstagramAPI #ClaudeAPI",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 34.9,
+    "thumb_offset_ms": 1400,
+    "music": null
+  }
+}

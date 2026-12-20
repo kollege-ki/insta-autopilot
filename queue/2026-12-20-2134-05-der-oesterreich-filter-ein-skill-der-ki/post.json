@@ -1,0 +1,65 @@
+{
+  "pillar": "skill",
+  "format": "stufen",
+  "title": "Der Österreich-Filter: Ein Skill, der KI-Texte auf Österreichisch umstellt",
+  "slides": [
+    {
+      "headline": "Die KI sagt *Tomate*. Wie wird daraus Paradeiser?",
+      "body": "Der naheliegende Weg endet auf der Kabarettbühne."
+    },
+    {
+      "headline": "Ab Werk schreibt sie *Bundesdeutsch*",
+      "body": "Januar, Tüte, Abitur, dieses Jahr. Für Leser in Wien oder Graz klingt das sofort nach Deutschland. Drei Anläufe, das zu ändern."
+    },
+    {
+      "headline": "„Schreib österreichisch“ – und es wird *Kabarett*",
+      "body": "Ohne Vorgaben greift die KI gern zum Klischee. Teste es selbst: Oft klingt das nach Sketch, nicht nach Büro.",
+      "box": "„Schreib das auf Österreichisch.“\nRisiko → Dialekt\nRisiko → Servus, gell, oida\nRisiko → Schmäh als Deko"
+    },
+    {
+      "headline": "Mit *Wortliste* trifft sie die Wörter",
+      "body": "Jetzt weiß sie, was sie ersetzen soll. Schau trotzdem genau hin: Manche Modelle streuen die Begriffe dann überall ein.",
+      "box": "Januar → Jänner\ndieses Jahr → heuer\nTomate → Paradeiser\nTüte → Sackerl\nAbitur → Matura\nQuark → Topfen\nKrankenhaus → Spital"
+    },
+    {
+      "headline": "Jetzt sagst du, was sie *lassen* soll",
+      "body": "Erst die Verbote machen es glaubwürdig. Österreichisches Standarddeutsch, kein Dialekt. Sie ersetzt nur, was schon im Text steht.",
+      "box": "Standarddeutsch → ja\nDialekt → nein\nServus, gell, oida → nie\nNeue Begriffe dazuerfinden → nein\nPerfekt → ich bin gesessen, gestanden, gelegen"
+    },
+    {
+      "headline": "Der fertige *Skill* zum Kopieren",
+      "body": "Als SKILL.md in einen Ordner namens oesterreich-filter legen. Die description sagt Claude, wann der Skill greift.",
+      "box": "---\nname: oesterreich-filter\ndescription: Stellt Texte auf österreichisches Standarddeutsch um. Nutzen, wenn der Text für Leser in Österreich ist.\n---\nErsetze nur, was vorkommt:\nJanuar → Jänner, dieses Jahr → heuer, Tomate → Paradeiser, Tüte → Sackerl, Abitur → Matura, Quark → Topfen\nPerfekt: ich bin gesessen/gestanden/gelegen\nVerboten: Dialekt, Grußfloskeln, Begriffe dazuerfinden."
+    },
+    {
+      "headline": "Einmal anlegen, *dauerhaft* österreichisch",
+      "body": "In claude.ai: Ordner zippen und in den Einstellungen unter Skills hochladen. Andere Chatbots: Text in die dauerhaften Anweisungen kopieren. Dann *testen*.",
+      "box": "„Im Januar kaufe ich Tomaten in der Tüte.“ → „Im Jänner kaufe ich Paradeiser im Sackerl.“\n„Ich habe lange gesessen.“ → „Ich bin lange gesessen.“\nKein Servus drin → bestanden"
+    }
+  ],
+  "caption": "Die meisten KI-Texte klingen nach Hamburg, auch wenn sie in Linz gelesen werden. Ein Satz im Prompt reicht nicht – dann wird’s schnell Kabarett. Eine kurze Wortliste plus klare Verbote schon.\n\nDer Trick steckt im dritten Anlauf: Du sagst der KI nicht nur, was sie tun soll, sondern auch, was sie lassen soll. Kein Dialekt, keine Floskeln, nichts dazuerfinden.\n\nUnd: Österreich ist nicht einheitlich. Paradeiser sagt man eher im Osten, im Westen oft Tomate. Die Liste ist deine Entscheidung – pass sie an dein Publikum an und erweitere sie jedes Mal, wenn dir ein deutsches Wort durchrutscht.\n\nWelches Wort verrät dir sofort, dass ein Text aus Deutschland kommt?",
+  "hashtags": [
+    "oesterreichischesdeutsch",
+    "claudeskills",
+    "kitexte",
+    "promptdesign"
+  ],
+  "review_notes": "Skill-Aufbau per Websuche bestätigt: Ordner mit SKILL.md, YAML-Frontmatter mit name (Kleinbuchstaben, Zahlen, Bindestriche) und description; in claude.ai als ZIP hochladbar. Genauen Menüpfad in claude.ai (Einstellungen → Skills / „Customize“) und ob Skills im jeweiligen Plan bzw. mit aktivierter Code-Ausführung verfügbar sind, vor dem Posten kurz prüfen. Laut Drittquelle ist die description in claude.ai-Uploads auf 200 Zeichen begrenzt – die Beispiel-description ist kürzer (ca. 110 Zeichen). Ordnername gleich dem name-Feld ist Konvention; prüfen, ob claude.ai das beim Upload voraussetzt. Slide 3/4 bewusst als Risiko/Tendenz formuliert („teste es selbst“), nicht als gemessenes Ergebnis. Wortliste sprachlich prüfen (Paradeiser regional v. a. Ostösterreich; Perfekt mit „sein“ bei sitzen/stehen/liegen ist österreichische Standardsprache). Skill vor dem Posten einmal mit den beiden Testsätzen aus Slide 7 laufen lassen. Quelle: https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview Quelle: https://claude.com/resources/articles/building-agents-with-skills-equipping-agents-for-specialized-work Quelle: https://www.turbodocx.com/resources/claude-skills-guide",
+  "caption_final": "Die meisten KI-Texte klingen nach Hamburg, auch wenn sie in Linz gelesen werden. Ein Satz im Prompt reicht nicht – dann wird’s schnell Kabarett. Eine kurze Wortliste plus klare Verbote schon.\n\nDer Trick steckt im dritten Anlauf: Du sagst der KI nicht nur, was sie tun soll, sondern auch, was sie lassen soll. Kein Dialekt, keine Floskeln, nichts dazuerfinden.\n\nUnd: Österreich ist nicht einheitlich. Paradeiser sagt man eher im Osten, im Westen oft Tomate. Die Liste ist deine Entscheidung – pass sie an dein Publikum an und erweitere sie jedes Mal, wenn dir ein deutsches Wort durchrutscht.\n\nWelches Wort verrät dir sofort, dass ein Text aus Deutschland kommt?\n\nErstellt mit KI-Unterstützung.\n\n#oesterreichischesdeutsch #claudeskills #kitexte #promptdesign",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 35.0,
+    "thumb_offset_ms": 1466,
+    "music": null
+  }
+}
