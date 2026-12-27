@@ -1,0 +1,70 @@
+{
+  "pillar": "tool",
+  "format": "experiment",
+  "title": "Omas Rezeptkarten: Schafft die KI Kurrentschrift?",
+  "slides": [
+    {
+      "headline": "Omas Kochkarte in *Kurrent*: Liest die KI – oder rät sie?",
+      "body": "Zwischen den Feiertagen steht die Schachtel eh am Tisch."
+    },
+    {
+      "headline": "Fang mit dem *bekannten* Gericht an",
+      "body": "Nimm zuerst eine Karte, die jemand in der Familie auswendig kennt. Nur so merkst du, ob die KI *liest* oder rät.",
+      "box": "Karte 1 → Gericht, das jemand auswendig kocht\nKarte 2 → gut erhalten, Tinte\nKarte 3 → verblasst, Bleistift, Fettfleck\nFoto → Tageslicht, gerade von oben, kein Blitz"
+    },
+    {
+      "headline": "Verbiete ihr das *Verbessern*",
+      "body": "Ohne Ansage schreibt die KI sofort eine moderne Fassung. Dann siehst du nicht mehr, was wirklich auf der Karte steht.",
+      "box": "Transkribiere diese handgeschriebene Kochkarte buchstabengetreu. Alte Schreibweisen, Abkürzungen und Einheiten bleiben. Nichts ergänzen, nichts modernisieren. Unsichere Stellen: [?] plus deine Vermutung. Unlesbares: [unleserlich]. Erst danach, getrennt: eine moderne Fassung."
+    },
+    {
+      "headline": "Hier *stolpert* die KI gern",
+      "body": "Kurrent hat mit heutiger Schreibschrift wenig gemeinsam. Schau beim Vergleich genau auf diese Stellen.",
+      "box": "e → sieht aus wie n\nu → nur durch den Bogen von n unterscheidbar\nlanges ſ → leicht mit f verwechselt\nAbkürzungen → Pfd., dkg\nalte Einheiten → Lot, Seidel"
+    },
+    {
+      "headline": "Ihr *Vorteil* ist auch ihre Falle",
+      "body": "Kochkarten sind vorhersehbar: Mehl, Butter, Eier. Die KI rät aus dem Zusammenhang – auch dort, wo sie gar nichts *lesen* kann."
+    },
+    {
+      "headline": "Prüf *Mengen* vor Wörtern",
+      "body": "Ein falsches Wort fällt dir sofort auf. Eine falsche Zahl erst, wenn der Germteig nicht aufgeht.",
+      "box": "Zahl auf Karte = Zahl im Text?\nEinheit still umgerechnet → zurück aufs Original\nZutat dazugekommen → erfunden\n[?] gesetzt → gut, ehrlich"
+    },
+    {
+      "headline": "Hol dir einen *Spezialisten* dazu",
+      "body": "Transkribus ist auf historische Handschrift trainiert und nimmt Handyfotos. Lass dieselbe Karte durchlaufen. Wo beide Texte abweichen, schaust du selbst hin."
+    },
+    {
+      "headline": "Die beste Gegenprobe sitzt am *Tisch*",
+      "body": "Zeig die [?]-Stellen der Person, die das Gericht noch kennt. Vielleicht sitzt sie gerade neben dir."
+    }
+  ],
+  "caption": "Der wahre Test ist nicht, wie viel die KI richtig liest. Sondern ob sie zugibt, was sie nicht lesen kann. Eine Abschrift voller ehrlicher [?] ist mehr wert als eine perfekt aussehende, die an drei Stellen geraten ist.\n\nKleiner Haken: Manche Karte, die nach Kurrent aussieht, ist in Sütterlin geschrieben – runder und jünger. Für den Test ist das egal, der Prompt bleibt gleich.\n\nUnd wenn es klappt: Leg die Abschrift gleich neben das Foto in einen gemeinsamen Familienordner. Dann hat sie das nächste Mal jeder – auch die Enkel, die keine der beiden Schriften mehr lesen.\n\nWelche Karte aus Omas Schachtel fotografierst du als Erstes?",
+  "hashtags": [
+    "Kurrentschrift",
+    "Familienkochbuch",
+    "Handschrifterkennung",
+    "Transkribus",
+    "Suetterlin"
+  ],
+  "review_notes": "Post ist als Anleitung/Experiment zum Selbermachen formuliert – keine eigenen Testergebnisse behauptet. Bitte so lassen, außer es gibt einen echten Test im Journal.\n\nTranskribus bestätigt: auf historische Handschrift trainiert (u. a. Kurrent, Sütterlin), funktioniert laut Anbieter mit Handyfotos, auf der deutschen Seite wird kostenloses Testen ohne Anmeldung beworben. Keine Preise oder Genauigkeitswerte genannt, weil die sich ändern können.\nQuelle: https://www.transkribus.org/\nQuelle: https://www.transkribus.org/de/alte-briefe-entziffern\nQuelle: https://presse.uibk.ac.at/news-kurrent-lesen-mit-transkribus?id=163551&menueid=24035&l=deutsch\n\nNicht per Websuche geprüft, stammt aus meinem eigenen Wissen: die Kurrent-Merkmale (e sieht aus wie n, u-Bogen, langes s vs. f) und die alten Einheiten Lot/Seidel. Kurz gegenchecken. Sütterlin als jüngere, rundere Schrift ist auf der Transkribus-Seite bestätigt (1915–1941).\n\nHinweis: Familienfotos werden bei der Chat-KI bzw. bei Transkribus hochgeladen. Eventuell einen Satz zum Datenschutz in die Caption, falls gewünscht.\n\nDer Titel enthält noch „Rezeptkarten“. Falls der Titel irgendwo sichtbar ausgespielt wird, bitte prüfen, ob die automatische Prüfung erneut anschlägt.\n\n„Oma“ ist als Bild gemeint: Kurrent und Sütterlin wurden bis 1941 unterrichtet. Viele solcher Karten stammen eher von Uroma. Falls das stört, im Hook auf „Uromas“ ändern.",
+  "caption_final": "Der wahre Test ist nicht, wie viel die KI richtig liest. Sondern ob sie zugibt, was sie nicht lesen kann. Eine Abschrift voller ehrlicher [?] ist mehr wert als eine perfekt aussehende, die an drei Stellen geraten ist.\n\nKleiner Haken: Manche Karte, die nach Kurrent aussieht, ist in Sütterlin geschrieben – runder und jünger. Für den Test ist das egal, der Prompt bleibt gleich.\n\nUnd wenn es klappt: Leg die Abschrift gleich neben das Foto in einen gemeinsamen Familienordner. Dann hat sie das nächste Mal jeder – auch die Enkel, die keine der beiden Schriften mehr lesen.\n\nWelche Karte aus Omas Schachtel fotografierst du als Erstes?\n\nErstellt mit KI-Unterstützung.\n\n#Kurrentschrift #Familienkochbuch #Handschrifterkennung #Transkribus #Suetterlin",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 35.0,
+    "thumb_offset_ms": 1633,
+    "music": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "pillar": "workflow",
+  "format": "rezept",
+  "title": "Vereins-Newsletter aus dem WhatsApp-Chaos",
+  "slides": [
+    {
+      "headline": "Euer *Newsletter* steht schon in der WhatsApp-Gruppe",
+      "body": "Versteckt zwischen Daumen-Emojis und „Wer bringt den Kuchen?“."
+    },
+    {
+      "headline": "Ein ganzer Abend *Scrollen* pro Ausgabe",
+      "body": "Wer schreibt, sucht sich durch Wochen voller Chat: Was ist fix? Was war nur eine Idee? Und irgendwo geht der Grillfest-Termin unter."
+    },
+    {
+      "headline": "Chat exportieren, *ohne Medien*",
+      "body": "Am iPhone kommt eine ZIP-Datei – entpacken, die *.txt* hochladen.",
+      "box": "iPhone: Gruppenname antippen → Chat exportieren → Ohne Medien\nAndroid: ⋮ → Mehr → Chat exportieren → Ohne Medien\nWhatsApp Web: Datumsbereich wählen → nur seit der letzten Ausgabe"
+    },
+    {
+      "headline": "Kurz *aufräumen*, bevor die KI liest",
+      "body": "Telefonnummern und Privates raus. Und sag der Gruppe, dass ein KI-Tool den Chat liest. Kostet eine Nachricht, spart *Ärger*."
+    },
+    {
+      "headline": "Erst *sortieren*, noch nicht schreiben",
+      "body": "Textdatei hochladen, diesen Prompt dazu:",
+      "box": "Das ist unser Vereinschat seit [Datum]. Zieh heraus: Termine (Datum, Ort, wer zuständig), Beschlüsse, offene Fragen. Nur was im Chat steht. Zu jedem Punkt der Zeitstempel der Nachricht. Unklar → als „offen“ markieren, nicht raten."
+    },
+    {
+      "headline": "Ein *Vorschlag* ist kein Beschluss",
+      "body": "Die heikelste Stelle. Häng diese Regel an den Prompt – sonst wird aus jedem „Wie wär's?“ ein *Termin*.",
+      "box": "„Machen wir's am 14.?“ → Vorschlag\n„Passt, fix am 14.“ → Beschluss\nDrei Daumen, keine Antwort → offen"
+    },
+    {
+      "headline": "Aus der Liste wird der *Entwurf*",
+      "body": "Zweiter Prompt im selben Chat:",
+      "box": "Schreib aus dieser Liste einen Newsletter für Mitglieder ohne WhatsApp. Oben: nächste Termine. Dann: was beschlossen wurde. Unten: wo wir Hilfe brauchen. Freundlich, max. 250 Wörter. Zeitstempel nicht in den Text, aber als Liste darunter."
+    },
+    {
+      "headline": "Die *Obfrau* prüft per Zeitstempel",
+      "body": "Sie liest nicht den ganzen Chat. Sie springt zu den markierten Stellen, streicht, ergänzt, gibt frei. Kurz prüfen statt *Abendprogramm*."
+    }
+  ],
+  "caption": "Das Wertvollste an diesem Ablauf ist gar nicht der Newsletter. Es ist die Liste mit den offenen Punkten.\n\nAlles, was die KI mit „offen“ markiert, wurde im Chat angerissen und nie entschieden. Das ist die fertige Tagesordnung für die nächste Vorstandssitzung.\n\nUnd wer nicht in der WhatsApp-Gruppe ist – ältere Mitglieder, Neue, Eltern ohne Smartphone-Lust – bekommt endlich dieselben Infos wie alle anderen.\n\nWie erfahren bei euch im Verein die Mitglieder ohne WhatsApp, was beschlossen wurde?",
+  "hashtags": [
+    "Vereinsarbeit",
+    "Ehrenamt",
+    "VereinsNewsletter",
+    "WhatsAppGruppe",
+    "KIimAlltag"
+  ],
+  "review_notes": "Bestätigt: Export-Wege laut offizieller WhatsApp-FAQ. iPhone: Kontakt-/Gruppenname antippen > Chat exportieren, dann Medien-Auswahl, Export als ZIP. Quelle: https://faq.whatsapp.com/1180414079177245/?cms_platform=iphone&lang=de\nAndroid: Weitere Optionen (⋮) > Mehr > Chat exportieren > Ohne Medien/Einschließlich Medien. Quelle: https://faq.whatsapp.com/1180414079177245/?locale=de_DE&cms_platform=android\nWhatsApp Web: „Alle Nachrichten“ oder „Benutzerdefinierter Datumsbereich“, Export als ZIP, keine Medien. Quelle: https://faq.whatsapp.com/1180414079177245/?locale=de_DE&cms_platform=web\nBitte vor dem Posten kurz in der App gegenprüfen, ob die Menüpfade (v. a. der Datumsbereich in WhatsApp Web) noch so heißen – Menüs ändern sich oft.\nHinweis ZIP/.txt steht jetzt auf Slide 3. Laut FAQ kommt auch bei Web eine ZIP – der Hinweis gilt dort genauso.\nDatenschutz: Im Chat stehen Namen und Nachrichten von Mitgliedern. Der Post sagt bewusst nur „Bescheid geben, Nummern und Privates raus“ und gibt keine Rechtsberatung. Bitte prüfen, ob der Ton passt.\nThema bitte gegen den schon gelaufenen Post über die Protokollführerin und die Zombie-Beschlüsse abgrenzen: Hier geht es um den Newsletter-Ablauf und den Unterschied zwischen Vorschlag und Beschluss, nicht um liegengebliebene Beschlüsse. Aus meiner Sicht unterscheidet sich das genug, bitte trotzdem kurz gegenlesen.\nKeine Erfahrungswerte oder Zahlen der Page verwendet. „Abend Scrollen“ ist als typisches Szenario formuliert.",
+  "caption_final": "Das Wertvollste an diesem Ablauf ist gar nicht der Newsletter. Es ist die Liste mit den offenen Punkten.\n\nAlles, was die KI mit „offen“ markiert, wurde im Chat angerissen und nie entschieden. Das ist die fertige Tagesordnung für die nächste Vorstandssitzung.\n\nUnd wer nicht in der WhatsApp-Gruppe ist – ältere Mitglieder, Neue, Eltern ohne Smartphone-Lust – bekommt endlich dieselben Infos wie alle anderen.\n\nWie erfahren bei euch im Verein die Mitglieder ohne WhatsApp, was beschlossen wurde?\n\nErstellt mit KI-Unterstützung.\n\n#Vereinsarbeit #Ehrenamt #VereinsNewsletter #WhatsAppGruppe #KIimAlltag",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 35.0,
+    "thumb_offset_ms": 1600,
+    "music": null
+  }
+}
