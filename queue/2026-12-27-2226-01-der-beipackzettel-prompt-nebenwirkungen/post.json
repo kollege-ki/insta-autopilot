@@ -1,0 +1,65 @@
+{
+  "pillar": "prompt",
+  "format": "zweckfremd",
+  "title": "Der Beipackzettel-Prompt: Nebenwirkungen deiner Texte vor dem Abschicken",
+  "slides": [
+    {
+      "headline": "Deine Mail hat Nebenwirkungen. Wo ist der *Beipackzettel*?",
+      "body": "Jede Tablette bekommt einen. Deine heikelsten Texte gehen ohne raus."
+    },
+    {
+      "headline": "Starke Wirkung, *kein* Warnhinweis",
+      "body": "Die Absage an den Kunden. Die Kritik am Kollegen. Die WhatsApp an die Schwiegermutter. Alles geht *ungeprüft* raus – und wirkt dann."
+    },
+    {
+      "headline": "Der Prompt zum *Kopieren*",
+      "body": "Empfänger eintragen, Text unten einfügen, abschicken. Geht schneller als jedes *Nachtelefonieren*.",
+      "box": "Schreib einen Beipackzettel für meinen Text unten, bevor ich ihn abschicke. Empfänger: [wer, welche Beziehung, Vorgeschichte].\nNebenwirkungen: Welche Sätze kommen anders an als gemeint?\nWechselwirkungen: Wen trifft er noch – CC, Mitleser, Weiterleitung?\nDosierung: Wer soll ihn bekommen, über welchen Kanal, wann?\nZu jedem Punkt das konkrete Zitat. Nicht umschreiben.\nText: [einfügen]"
+    },
+    {
+      "headline": "Nebenwirkungen zeigen den Satz, der *kippt*",
+      "body": "Die KI zeigt dir, welche Formulierung anders ankommt als gemeint. Mit *Zitat* – du siehst sofort, wo es hakt.",
+      "box": "„Wie besprochen“ → klingt nach Vorwurf, falls nie besprochen\n„Kurze Frage“ → vor vier Absätzen\n„Gerne auch bis Freitag“ → liest sich wie Frist"
+    },
+    {
+      "headline": "Wechselwirkungen treffen die Leute in *CC*",
+      "body": "Ein Text trifft nie nur den Empfänger. Die Chefin liest mit, das Team im Verteiler auch – und wer ihn *weitergeleitet* bekommt.",
+      "box": "Lob für Anna → Ben fühlt sich übergangen\n„Wie immer knapp dran“ → Teamleiter in CC\nInsider-Witz → die Neue versteht ihn nicht"
+    },
+    {
+      "headline": "Nicht jeder *verträgt* die volle Dosis",
+      "body": "Manche Texte stimmen – nur nicht für diesen Kanal oder diesen Moment. Die Dosierung sagt dir: wem, wann, *wie viel*.",
+      "box": "Ganze Mail → nur ans Projektteam\nKritik-Absatz → besser persönlich\nFreitag 17 Uhr → Montag früh"
+    },
+    {
+      "headline": "Warnen ja, *umschreiben* nein",
+      "body": "Der Zettel warnt nur. Entscheiden musst du. Lässt du die KI glätten, klingt dein Text am Ende nach *niemandem* mehr."
+    }
+  ],
+  "caption": "Ein Beipackzettel macht kein Medikament schlechter. Er sagt dir nur, worauf du achten sollst. Genau das fehlt den meisten Texten, bevor sie rausgehen.\n\nDer Trick steckt in den drei Rubriken: Nebenwirkungen, Wechselwirkungen, Dosierung zwingen die KI, an verschiedene Menschen zu denken – nicht nur an den einen Empfänger. So fällt dir eher der Mitleser auf, den du gar nicht im Kopf hattest.\n\nEine Grenze hat das Ganze: Die KI kennt eure Vorgeschichte nicht. Je genauer du die Beziehung beschreibst („Kollege, mit dem es letzte Woche gekracht hat“), desto treffsicherer wird der Zettel. Den Rest weißt nur du.\n\nWelcher Text hätte bei dir mal dringend einen Beipackzettel gebraucht?",
+  "hashtags": [
+    "promptdeutsch",
+    "kikommunikation",
+    "emailschreiben",
+    "kialltag",
+    "kollegeki"
+  ],
+  "review_notes": "Keine Tool-, Preis- oder Feature-Angaben enthalten – funktioniert in jedem Chatbot. Beispiele in den Boxen sind erfundene Illustrationen (keine Erlebnisse der Page), als solche erkennbar. Kurz prüfen, ob „Schwiegermutter“-Beispiel zum gewünschten Ton passt. Den Prompt vor dem Posten einmal mit einer echten Beispiel-Mail testen: Liefert die KI wirklich Zitate pro Rubrik und schreibt den Text nicht um? Die Box auf Slide 3 hat knapp über 50 Wörter – prüfen, ob sie im Editor-Fenster-Design gut lesbar bleibt. In Österreich sagt man eher „Beipacktext“ oder „Packungsbeilage“ – „Beipackzettel“ wird aber verstanden; bei Bedarf anpassen.",
+  "caption_final": "Ein Beipackzettel macht kein Medikament schlechter. Er sagt dir nur, worauf du achten sollst. Genau das fehlt den meisten Texten, bevor sie rausgehen.\n\nDer Trick steckt in den drei Rubriken: Nebenwirkungen, Wechselwirkungen, Dosierung zwingen die KI, an verschiedene Menschen zu denken – nicht nur an den einen Empfänger. So fällt dir eher der Mitleser auf, den du gar nicht im Kopf hattest.\n\nEine Grenze hat das Ganze: Die KI kennt eure Vorgeschichte nicht. Je genauer du die Beziehung beschreibst („Kollege, mit dem es letzte Woche gekracht hat“), desto treffsicherer wird der Zettel. Den Rest weißt nur du.\n\nWelcher Text hätte bei dir mal dringend einen Beipackzettel gebraucht?\n\nErstellt mit KI-Unterstützung.\n\n#promptdeutsch #kikommunikation #emailschreiben #kialltag #kollegeki",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 34.9,
+    "thumb_offset_ms": 966,
+    "music": null
+  }
+}

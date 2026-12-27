@@ -1,0 +1,72 @@
+{
+  "pillar": "skill",
+  "format": "fehler",
+  "title": "Der Österreich-Filter: Wenn die KI für Wiener Kunden Bundesdeutsch schreibt",
+  "slides": [
+    {
+      "headline": "Warum dein Angebot in *Wien* nach Hamburg klingt",
+      "body": "Die KI schreibt fehlerfrei. Nur halt fürs falsche Land."
+    },
+    {
+      "headline": "Sie kennt *Jänner* – und nimmt Januar",
+      "body": "Ohne Ansage greift die KI meist zum bundesdeutschen Standard. Jedes Wort korrekt – und für Wiener Ohren trotzdem fremd."
+    },
+    {
+      "headline": "Ein Skill mit *Zielregion*",
+      "body": "Einmal anlegen, nie mehr dran erinnern. Claude lädt ihn, sobald Österreich oder die Schweiz im Auftrag stehen. Die Regeln der nächsten Slides kommen darunter.",
+      "box": "---\nname: regional-deutsch\ndescription: Passt deutsche Texte an die Zielregion an (AT, CH, DE). Verwenden, wenn Kunde oder Publikum in Österreich oder der Schweiz sitzt.\n---\nZielregion zuerst klären: Land, bei Bedarf Bundesland. Unklar → nachfragen statt raten."
+    },
+    {
+      "headline": "Tausch nur, was in Österreich *auffällt*",
+      "body": "Nicht jedes Wort umbauen. Nur die, bei denen ein österreichischer Leser stolpert, wenn die deutsche Variante dasteht.",
+      "box": "Januar → Jänner\nSahne → Obers (Westen: Rahm)\nQuark → Topfen\nAprikose → Marille\nKartoffel → Erdapfel (je nach Textsorte)\nhabe gesessen → bin gesessen"
+    },
+    {
+      "headline": "*Paradeiser* nur, wenn's passt",
+      "body": "Paradeiser ist vor allem Ostösterreich. Im Westen sagt man eher Tomate. Darum fragt der Skill nach der Region – nicht nur nach dem Land.",
+      "box": "Wien, NÖ, Burgenland → Paradeiser\nWestösterreich → Tomate\nganz Österreich → Tomate oder beide"
+    },
+    {
+      "headline": "Die Schweiz streicht das *ß*",
+      "body": "In der Schweiz gibt's kein ß. Anführungszeichen sind meist Guillemets. Und Januar bleibt dort Januar.",
+      "box": "ß → ss (Strasse, Grüsse)\n„…“ → «…»\nparken → parkieren\nJanuar → bleibt"
+    },
+    {
+      "headline": "Hier lässt der Skill die *Finger* weg",
+      "body": "Diese Liste ist genauso wichtig wie die Regeln. Sonst wird aus dem Filter ein Zwangsübersetzer.",
+      "box": "Zitate → wortgetreu\nNamen, Marken, Produkte → bleiben\nGesetzes- und Vertragstexte → Original\nFachbegriffe mit fixer Bedeutung → bleiben\nLeser in Deutschland → kein Filter\nDialekt → nie"
+    },
+    {
+      "headline": "Ein Satz zeigt, ob er *greift*",
+      "body": "Gib denselben Satz dreimal rein, jedes Mal mit anderer Zielregion. Kommt „Servus, Oida“ raus, fehlt die *Dialekt*-Regel.",
+      "box": "„Im Januar gibt's Kartoffelsalat mit Sahne. Liebe Grüße aus der Hauptstraße!“\nAT → Jänner, Erdäpfelsalat, Obers\nCH → Grüsse, Hauptstrasse\nDE → bleibt"
+    }
+  ],
+  "caption": "Österreichisches Deutsch ist kein Fehler, den man wegkorrigiert. Es ist eine eigene Standardvarietät. Je nach Definition gibt es einige Tausend Austriazismen – geredet wird trotzdem fast nur über eine Handvoll wie Paradeiser oder Erdapfel.\n\nEine große Auswertung österreichischer Presseartikel von 2001 bis 2023 zeigt: Jänner, Sackerl und Paradeiser sterben nicht aus. Wer für Österreich schreibt und Januar tippt, ist also nicht modern, sondern einfach woanders.\n\nDu arbeitest nicht mit Claude-Skills? Dieselben Regeln samt der Liste, wo nichts angepasst wird, passen auch in die Projekt- oder Custom-Anweisungen deines Chatbots.\n\nWelches Wort verrät dir sofort, dass ein Text nicht aus Österreich kommt?",
+  "hashtags": [
+    "OesterreichischesDeutsch",
+    "Austriazismen",
+    "ClaudeSkills",
+    "Texten",
+    "KISkills"
+  ],
+  "review_notes": "Skill-Format bestätigt: SKILL.md mit YAML-Frontmatter (name, description). Die description entscheidet, wann Claude den Skill lädt. name nur Kleinbuchstaben, Ziffern, Bindestriche, max. 64 Zeichen – „regional-deutsch“ passt.\nQuelle: https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview\nQuelle: https://code.claude.com/docs/en/skills\nQuelle: https://agentskills.io/specification\n\nParadeiser regional: laut Atlas zur deutschen Alltagssprache heute vor allem in Wien, NÖ, Burgenland und Teilen der Steiermark gebräuchlich, Westösterreich eher Tomate.\nQuelle: https://www.atlas-alltagssprache.de/r12-f1d/?child=runde\nQuelle: https://konsument.at/essen-trinken/tomate-oder-paradeiser\n\nCaption-Zahlen (7.000–8.000 Austriazismen je nach Definition, Studie mit Presseartikeln 2001–2023 zu Jänner/Sackerl/Paradeiser) stammen aus Berichten zur Studie von Alexandra N. Lenz (Uni Wien/ÖAW). In der Caption bewusst allgemein formuliert („einige Tausend“).\nQuelle: https://science.orf.at/stories/3236992/\n\nNicht per Websuche geprüft, aber gefestigtes Wissen: kein ß in der Schweiz, Guillemets «» in der Schweiz, „parkieren“ als Helvetismus, „bin gesessen“ im österreichischen Standard. Kurz gegenchecken. Die Behauptung „ohne Ansage meist bundesdeutscher Standard“ beruht auf Beobachtung, nicht auf einer Studie – deshalb „meist“ formuliert.\n\nNeu, nicht per Websuche geprüft: „Obers“ vor allem Ost- und Mittelösterreich, im Westen (Tirol, Vorarlberg) eher „Rahm“ – kurz gegenchecken (z. B. Variantenwörterbuch oder Atlas zur deutschen Alltagssprache). Testsatz einmal echt mit dem Skill durchlaufen lassen, ob Claude die erwarteten Ersetzungen liefert.",
+  "caption_final": "Österreichisches Deutsch ist kein Fehler, den man wegkorrigiert. Es ist eine eigene Standardvarietät. Je nach Definition gibt es einige Tausend Austriazismen – geredet wird trotzdem fast nur über eine Handvoll wie Paradeiser oder Erdapfel.\n\nEine große Auswertung österreichischer Presseartikel von 2001 bis 2023 zeigt: Jänner, Sackerl und Paradeiser sterben nicht aus. Wer für Österreich schreibt und Januar tippt, ist also nicht modern, sondern einfach woanders.\n\nDu arbeitest nicht mit Claude-Skills? Dieselben Regeln samt der Liste, wo nichts angepasst wird, passen auch in die Projekt- oder Custom-Anweisungen deines Chatbots.\n\nWelches Wort verrät dir sofort, dass ein Text nicht aus Österreich kommt?\n\nErstellt mit KI-Unterstützung.\n\n#OesterreichischesDeutsch #Austriazismen #ClaudeSkills #Texten #KISkills",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 34.8,
+    "thumb_offset_ms": 1433,
+    "music": null
+  }
+}

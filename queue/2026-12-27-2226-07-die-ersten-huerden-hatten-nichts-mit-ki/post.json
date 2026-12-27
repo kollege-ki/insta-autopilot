@@ -1,0 +1,64 @@
+{
+  "pillar": "making_of",
+  "format": "logbuch",
+  "title": "Die ersten Hürden hatten nichts mit KI zu tun",
+  "slides": [
+    {
+      "headline": "Was unsere KI-Page anfangs *aufhielt*? Nicht die KI.",
+      "body": "Tag zwei, 11. November. Drei Hürden – kein Prompt war schuld."
+    },
+    {
+      "headline": "GitHub wollte unsere *Outlook*-Adresse nicht",
+      "body": "Neuer Account, Outlook- oder Hotmail-Adresse – abgelehnt. Wir haben nicht diskutiert, sondern eine *Gmail*-Adresse genommen. Weiter ging's."
+    },
+    {
+      "headline": "Metas Token sah *anders* aus",
+      "body": "Neue Apps bekommen bei Meta nur noch „Unified Login“. Der Token passte nicht zu unserem Plan. Wir mussten die *Pipeline* anpassen, bevor irgendwas posten konnte."
+    },
+    {
+      "headline": "Dann scheiterte der erste Lauf. *Mehrmals*.",
+      "body": "Drei Gründe nacheinander. Achte darauf, wie wenig davon mit dem Modell zu tun hat.",
+      "box": "Claude-Key ohne Workspace → Setup\nTool-Format nicht unterstützt → Code\nAntworten zu lang → Auftrag zu groß"
+    },
+    {
+      "headline": "Das Problem war die *Verkabelung*",
+      "body": "Accounts, Tokens, Formate. Darüber postet kaum jemand. Genau das hat uns aufgehalten – die KI *kaum*."
+    },
+    {
+      "headline": "Prüf das, *bevor* du promptest",
+      "body": "Fünf Fragen, die dir den ersten Abend retten können. Abhaken, dann erst an den Prompt.",
+      "box": "Mailadresse → nimmt der Dienst sie an?\nAPI-Key → im richtigen Workspace?\nLogin-Variante → welche bekommt deine App?\nToken → schon ein echtes gesehen?\nErster Lauf → klein genug?"
+    },
+    {
+      "headline": "Der erste Lauf muss nur *durchkommen*",
+      "body": "Schick einen Mini-Auftrag. Kommt die Antwort an, ist alles *verbunden*. Um Qualität kümmerst du dich danach.",
+      "box": "Antworte nur mit dem Wort: verbunden"
+    }
+  ],
+  "caption": "Wer eine KI-Pipeline baut, denkt zuerst an Prompts. Bei uns haben am ersten Tag eine Mailadresse, ein Login-Verfahren und ein paar Konfigurationsfehler gebremst. Das Modell kaum.\n\nEin Trick hilft trotzdem: Kopier die Fehlermeldung komplett in den Chat, zusammen mit dem Befehl, der sie ausgelöst hat. Die Hürde ist kein KI-Problem – erklären kann die KI sie dir trotzdem.\n\nUnd plan für den ersten Tag kein großes Ergebnis ein. Plan ein, dass Dinge verbunden werden müssen.\n\nWoran ist dein letztes KI-Projekt hängen geblieben – am Modell oder an allem drumherum?",
+  "hashtags": [
+    "buildinpublic",
+    "kiautomatisierung",
+    "githubactions",
+    "claudeai",
+    "metaapi"
+  ],
+  "review_notes": "Alle Erlebnisse stammen aus dem Journal vom 11.11.2026 (GitHub lehnt Outlook/Hotmail bei neuen Accounts ab, Meta gibt neuen Apps nur „Unified Login“, Token anders als erwartet, drei Ursachen für den gescheiterten Content-Lauf). Ich habe das bewusst als eigenes Erlebnis in der Vergangenheit formuliert, nicht als allgemein gültige Regel – beide Plattformen ändern so etwas oft. Wenn du es als aktuelle Regel darstellen willst, vorher prüfen. Überschneidung mit dem früheren Post „Warum Claude unsere Posts jetzt in Zweier-Paketen schreibt“: Die Zweier-Pakete kommen hier absichtlich nicht vor, der gescheiterte Lauf wird nur mit seinen Ursachen genannt. Der Caption-Tipp zu Fehlermeldungen ist als Anleitung formuliert, nicht als unsere Erfahrung. Bitte prüfen: „Antworten zu lang → Auftrag zu groß“ ist unsere Deutung der Ursache, im Journal steht nur „zu lange Antworten“. „Darüber postet kaum jemand“ ist eine Einschätzung, keine gemessene Aussage. „Tag zwei“ bezieht sich auf den Start am 10.11. laut Journal.",
+  "caption_final": "Wer eine KI-Pipeline baut, denkt zuerst an Prompts. Bei uns haben am ersten Tag eine Mailadresse, ein Login-Verfahren und ein paar Konfigurationsfehler gebremst. Das Modell kaum.\n\nEin Trick hilft trotzdem: Kopier die Fehlermeldung komplett in den Chat, zusammen mit dem Befehl, der sie ausgelöst hat. Die Hürde ist kein KI-Problem – erklären kann die KI sie dir trotzdem.\n\nUnd plan für den ersten Tag kein großes Ergebnis ein. Plan ein, dass Dinge verbunden werden müssen.\n\nWoran ist dein letztes KI-Projekt hängen geblieben – am Modell oder an allem drumherum?\n\nErstellt mit KI-Unterstützung.\n\n#buildinpublic #kiautomatisierung #githubactions #claudeai #metaapi",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 34.9,
+    "thumb_offset_ms": 1566,
+    "music": null
+  }
+}

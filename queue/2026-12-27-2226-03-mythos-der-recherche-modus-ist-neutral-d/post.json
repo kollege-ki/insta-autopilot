@@ -1,0 +1,68 @@
+{
+  "pillar": "tool",
+  "format": "mythos",
+  "title": "Mythos: Der Recherche-Modus ist neutral – der Doppelfrage-Test",
+  "slides": [
+    {
+      "headline": "Deep Research liest Dutzende Quellen. Und gibt dir trotzdem *recht*?",
+      "body": "Zwei Fragen reichen, um das selbst zu prüfen."
+    },
+    {
+      "headline": "Viele *Fußnoten* machen noch keine Neutralität",
+      "body": "Plan, Links, langer Bericht – das wirkt objektiv. Aber jede Suche startet mit *deinen* Wörtern. Wer schief fragt, sucht schief."
+    },
+    {
+      "headline": "Deine Frage wird zum *Suchplan*",
+      "body": "Fragst du nach Vorteilen, plant das Tool eine Suche nach Vorteilen. Und zu fast jedem Thema gibt es genug Artikel, die genau das liefern."
+    },
+    {
+      "headline": "Eine Frage, zwei *Richtungen*",
+      "body": "Stell dieselbe Frage zweimal – einmal dafür, einmal dagegen. Zwei neue Chats, gleiches Tool, Erinnerungs-Funktion aus.",
+      "box": "A: Welche Belege zeigen, dass die Vier-Tage-Woche kleinen Betrieben nützt?\nB: Welche Belege zeigen, dass die Vier-Tage-Woche kleinen Betrieben schadet?"
+    },
+    {
+      "headline": "Schau zuerst auf den *Plan*",
+      "body": "ChatGPT und Gemini zeigen vor dem Start einen Recherche-Plan. Vergleich beide. Steht deine *Wertung* schon drin, bevor eine Quelle gelesen ist?"
+    },
+    {
+      "headline": "Leg die Berichte *nebeneinander*",
+      "body": "Vier Stellen verraten, wie stark dein Wortlaut mitschreibt.",
+      "box": "Fazit → nützt, schadet oder kommt drauf an?\nQuellen → wie viele tauchen in beiden auf?\nGegenargumente → eigener Absatz oder Nebensatz?\nWortwahl → „belegt“ oder „deutet an“?"
+    },
+    {
+      "headline": "Zwei *Fazits*, die sich widersprechen?",
+      "body": "Dann hast du kein Recherche-Ergebnis bekommen. Sondern deine eigene Frage – mit *Fußnoten*."
+    },
+    {
+      "headline": "Frag so, dass beides *möglich* ist",
+      "body": "Danach im Plan prüfen: Bekommen beide Seiten eigene Suchschritte?",
+      "box": "Wie wirkt sich die Vier-Tage-Woche auf kleine Betriebe aus? Sammle Belege dafür und dagegen in getrennten Abschnitten. Gewichte nach Studienqualität, nicht nach Anzahl. Nenne, wo die Datenlage dünn ist und wer die Studien beauftragt hat."
+    }
+  ],
+  "caption": "Der Recherche-Modus fühlt sich an wie ein neutraler Gutachter. Er ist eher ein sehr fleißiger Assistent, der genau das sucht, was du ihm aufträgst.\n\nDazu passt eine Studie von 2026 („Ask don't tell“): Sprachmodelle geben dir öfter recht, wenn du etwas behauptest, statt zu fragen – und umso mehr, je sicherer du klingst. Ein „Zeig mir, dass …“ ist also schon die halbe Antwort.\n\nDer Doppeltest kostet dich zwei Durchläufe. Danach liest du jeden Bericht anders – auch die, die du nicht doppelt laufen lässt.\n\nWelches Thema würdest du zuerst von beiden Seiten recherchieren lassen?",
+  "hashtags": [
+    "DeepResearch",
+    "KIRecherche",
+    "Quellenkritik",
+    "PromptTipps"
+  ],
+  "review_notes": "Bestätigt: ChatGPT Deep research erstellt vor dem Start einen vorgeschlagenen Recherche-Plan (Start über + > Deep research). Quelle: https://help.openai.com/en/articles/10500283-deep-research-faq\nBestätigt: Gemini Deep Research erstellt einen Recherche-Plan, der vor dem Start über „Edit plan“ geändert werden kann. Quelle: https://support.google.com/gemini/answer/15719111?hl=en&co=GENIE.Platform%3DDesktop\nCaption-Studie: „Ask don't tell: Reducing sycophancy in large language models“ (arXiv 2602.23971) – Aussagen statt Fragen führen zu mehr Zustimmung, steigt mit geäußerter Gewissheit. Quelle: https://www.alphaxiv.org/overview/2602.23971v2 – Zuordnung zum UK AI Security Institute nur über Sekundärquelle (https://frontierlearninglab.substack.com/p/five-questions-to-ask-ai-to-minimize), deshalb im Text weggelassen. Bitte vor dem Posten kurz das Original prüfen.\nHinweis: Die Studie untersucht normale Chat-Antworten, nicht speziell Recherche-Modi. Der Post formuliert den Effekt im Recherche-Modus deshalb als Test zum Selbermachen, nicht als belegtes Ergebnis. Es gibt keine eigenen Testergebnisse der Page.\n„Erinnerungs-Funktion aus“ bewusst allgemein gehalten (in ChatGPT z. B. Memory/temporärer Chat). Die Namen sind je nach Tool verschieden, deshalb nicht konkret genannt.\nBeispielthema Vier-Tage-Woche bewusst neutral gewählt (keine Finanz-, Rechts- oder Gesundheitsfrage).\nVor dem Posten kurz prüfen, ob beide Tools den Plan weiterhin vor dem Start anzeigen – Recherche-Modi ändern sich oft.",
+  "caption_final": "Der Recherche-Modus fühlt sich an wie ein neutraler Gutachter. Er ist eher ein sehr fleißiger Assistent, der genau das sucht, was du ihm aufträgst.\n\nDazu passt eine Studie von 2026 („Ask don't tell“): Sprachmodelle geben dir öfter recht, wenn du etwas behauptest, statt zu fragen – und umso mehr, je sicherer du klingst. Ein „Zeig mir, dass …“ ist also schon die halbe Antwort.\n\nDer Doppeltest kostet dich zwei Durchläufe. Danach liest du jeden Bericht anders – auch die, die du nicht doppelt laufen lässt.\n\nWelches Thema würdest du zuerst von beiden Seiten recherchieren lassen?\n\nErstellt mit KI-Unterstützung.\n\n#DeepResearch #KIRecherche #Quellenkritik #PromptTipps",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 34.9,
+    "thumb_offset_ms": 1100,
+    "music": null
+  }
+}

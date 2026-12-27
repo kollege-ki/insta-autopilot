@@ -1,0 +1,67 @@
+{
+  "pillar": "skill",
+  "format": "rolle",
+  "title": "Die KI als geduldiges Enkelkind: ein Gemini-Skill als IT-Support für deine Eltern",
+  "slides": [
+    {
+      "headline": "Wer erklärt Mama das WLAN, wenn du *wieder weg* bist?",
+      "body": "Die Antwort steckt schon in ihrem Handy. Sie weiß es nur noch nicht."
+    },
+    {
+      "headline": "Ein Enkelkind, das *nie seufzt*",
+      "body": "Du legst im Google-Konto deiner Eltern einen Gemini-*Skill* an: eine gespeicherte Anleitung. Sie erklärt langsam, fragt nach und wird nie ungeduldig.",
+      "box": "gemini.google.com → Seitenleiste → Anpassen → Skills → Erstellen → Manuell erstellen"
+    },
+    {
+      "headline": "Erst schauen, was *wirklich* dasteht",
+      "body": "Kennt die KI die Geräte nicht, rät sie. Geh einmal mit deinen Eltern durch die Wohnung und schreib alles auf.",
+      "box": "Handy → Marke, Modell\nLaptop → Windows oder Mac\nFernseher → Marke, genutzte Apps\nRouter → Anbieter\nMessenger → WhatsApp, Signal …\nPasswörter → niemals eintragen"
+    },
+    {
+      "headline": "Die Anleitung fürs *Enkelkind*",
+      "body": "Ein Schritt pro Nachricht, Alltagswörter statt Fachbegriffe. Und es sagt offen, dass es eine *KI* ist – falsche Enkel gibt's am Telefon genug.",
+      "box": "Hilf [Namen] bei Technik – geduldig wie ein Enkelkind. Sag ehrlich, dass du eine KI bist. Immer nur ein Schritt, dann frag: „Hat das geklappt?“ Keine Fachwörter: „das kleine Zahnrad“ statt „Einstellungen“. Beschreib, was am Bildschirm zu sehen ist. Ihre Geräte: [Inventur]. Notfälle: [Notfall-Liste]."
+    },
+    {
+      "headline": "Wann das Enkelkind sagt: *Ruf an*",
+      "body": "Bei Geld, Codes und Druck hilft die KI nicht weiter – sie schickt deine Eltern *zu dir*. Diese Liste kommt als Notfall-Liste in die Anleitung.",
+      "box": "Anrufer will Fernzugriff → auflegen, [dein Name] anrufen: [Nummer]\nSMS-Link von „Bank“ oder „Post“ → nicht klicken\nCode aus SMS weitergeben → nie\nPop-up „Virus gefunden“ → nichts klicken, [dein Name] anrufen\nGerät startet nicht → [dein Name] anrufen"
+    },
+    {
+      "headline": "Die *Beschreibung* entscheidet",
+      "body": "Gemini setzt einen Skill von selbst ein, wenn die Frage zur Beschreibung passt. Also schreib rein, wie *deine Eltern* fragen – nicht wie du.",
+      "box": "Verwenden bei Fragen zu Handy, Laptop, Fernseher, WLAN, Drucker, Fotos, WhatsApp – auch bei „geht nicht mehr“, „ist weg“, „was ist das da“."
+    },
+    {
+      "headline": "Generalprobe, *bevor* du fährst",
+      "body": "Lass deine Eltern drei echte Fragen stellen. Du sitzt daneben und greifst nicht ein. Wo sie hängen, schärfst du die *Anleitung* nach.",
+      "box": "„Wie schick ich Lisa ein Foto?“ → Schritt für Schritt?\n„Der Fernseher ist ganz blau“ → fragt sie nach?\n„Microsoft hat angerufen“ → kommt „Ruf an“?"
+    }
+  ],
+  "caption": "Das Enkelkind ersetzt dich nicht. Es sortiert, wann du wirklich gebraucht wirst. Die Anrufe sollen nicht verschwinden – nur die wichtigen sollen übrig bleiben.\n\nFalls du an Gems gedacht hast: Die hat Google in privaten Konten im Dezember durch Skills ersetzt. Und neue Custom GPTs lassen sich in privaten ChatGPT-Konten derzeit nicht anlegen. Darum läuft das hier über einen Skill direkt im Konto deiner Eltern – da muss niemand etwas teilen.\n\nNoch ein Tipp für die Generalprobe: Kleb einen Zettel an den Laptop. Darauf der Skill-Name mit Schrägstrich davor. Damit können deine Eltern das Enkelkind auch gezielt rufen, falls Gemini es nicht von selbst einsetzt.\n\nWelche Technikfrage stellen dir deine Eltern am öftesten?",
+  "hashtags": [
+    "geminiskills",
+    "kialltag",
+    "technikhilfe",
+    "elternunddigital",
+    "kollegeki"
+  ],
+  "review_notes": "DREH ANGEPASST: Die Idee nannte „Gem oder Custom GPT“. Beides ist für private Konten überholt: Gems wurden in privaten Google-Konten ab 17.11.2026 schreibgeschützt und am 17.12.2026 entfernt, Nachfolger sind Gemini Skills. Laut OpenAI-Hilfe können private ChatGPT-Konten (Free, Go, Plus, Pro) keine neuen GPTs anlegen oder veröffentlichen. Darum läuft der Post jetzt über einen Gemini-Skill direkt im Konto der Eltern (kein Teilen nötig). Menüpfad „Anpassen → Skills → Erstellen → Manuell erstellen“ laut Google-Hilfe – vor dem Posten einmal selbst in der Web-App nachklicken, Menünamen ändern sich gerade oft. Dabei auch prüfen, ob das Formular ein eigenes Feld für die Beschreibung hat (Slide 6) und ob Anleitung + Notfall-Liste in ein Feld passen. Aufruf: Laut Google-Blog „/“ plus Skill-Name. Einige Drittquellen nennen in neueren Oberflächen auch „@“ – darum steht in der Caption nur „Schrägstrich“, bitte prüfen. Dass Gemini passende Skills automatisch einsetzt, sagen Google-Blog und mehrere Anleitungen. Skills gibt es laut Quellen in privaten Konten ab 18 Jahren, auch in der mobilen App. Datenschutz-Hinweis im Post: keine Passwörter in den Skill (die eigene Telefonnummer in der Notfall-Liste ist bewusst drin). Eventuell ergänzen, dass die Eltern damit einverstanden sein sollten, dass du in ihrem Konto etwas einrichtest. Beispiele in den Boxen sind Illustrationen, keine Erlebnisse der Page.\nQuelle: https://support.google.com/gemini/answer/18560919?hl=de\nQuelle: https://blog.google/intl/de-de/produkte/suchen-entdecken/skills-starten-in-gemini/\nQuelle: https://www.androidauthority.com/google-gemini-skills-file-attachments-sharing-gems-retire-3735963/\nQuelle: https://help.openai.com/en/articles/8798878-sharing-and-publishing-gpts\nQuelle: https://www.all-ai.de/tutorials/tutorials-ki/google-gemini-skills-tutorial-start",
+  "caption_final": "Das Enkelkind ersetzt dich nicht. Es sortiert, wann du wirklich gebraucht wirst. Die Anrufe sollen nicht verschwinden – nur die wichtigen sollen übrig bleiben.\n\nFalls du an Gems gedacht hast: Die hat Google in privaten Konten im Dezember durch Skills ersetzt. Und neue Custom GPTs lassen sich in privaten ChatGPT-Konten derzeit nicht anlegen. Darum läuft das hier über einen Skill direkt im Konto deiner Eltern – da muss niemand etwas teilen.\n\nNoch ein Tipp für die Generalprobe: Kleb einen Zettel an den Laptop. Darauf der Skill-Name mit Schrägstrich davor. Damit können deine Eltern das Enkelkind auch gezielt rufen, falls Gemini es nicht von selbst einsetzt.\n\nWelche Technikfrage stellen dir deine Eltern am öftesten?\n\nErstellt mit KI-Unterstützung.\n\n#geminiskills #kialltag #technikhilfe #elternunddigital #kollegeki",
+  "images": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg"
+  ],
+  "reel": {
+    "file": "reel.mp4",
+    "seconds": 34.8,
+    "thumb_offset_ms": 1533,
+    "music": null
+  }
+}
