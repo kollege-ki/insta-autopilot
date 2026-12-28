@@ -125,6 +125,16 @@ class Instagram:
         published = self.post(f"{self.user_id}/media_publish", creation_id=parent["id"])
         return published["id"]
 
+    def find_carousel(self, caption: str, limit: int = 25) -> dict | None:
+        """Sucht unter den letzten Beiträgen ein Karussell mit derselben Caption (Schutz vor Doppel-Posts)."""
+        def norm(s):
+            return " ".join((s or "").split())
+        data = self.get(f"{self.user_id}/media", fields="id,caption,media_type,permalink,timestamp", limit=limit)
+        for m in data.get("data", []):
+            if m.get("media_type") == "CAROUSEL_ALBUM" and norm(m.get("caption")) == norm(caption):
+                return m
+        return None
+
     def publish_reel(self, video_path, caption: str, share_to_feed: bool = False,
                      thumb_offset_ms: int | None = None, video_url: str | None = None) -> str:
         """Reel per „resumable upload“: Container anlegen, Video direkt zu Meta hochladen,
