@@ -50,6 +50,8 @@ jobs:
           if [ "${{ inputs.reel_nachholen }}" = "true" ]; then ARGS="$ARGS --reel-nachholen"; fi
           python -m autopilot.publish $ARGS
       - name: Cockpit aktualisieren (nur wenn gepostet wurde)
+        if: ${{ !cancelled() }}
+        continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
           HAS_ANTHROPIC: ${{ secrets.ANTHROPIC_API_KEY != '' }}
@@ -58,6 +60,7 @@ jobs:
         run: |
           if [ -n "$(git status --porcelain queue posted data)" ]; then python -m autopilot.cockpit; fi
       - name: Änderungen speichern
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "insta-autopilot"
           git config user.email "actions@users.noreply.github.com"
