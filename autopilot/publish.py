@@ -12,6 +12,7 @@ import argparse
 import json
 import os
 import shutil
+import time
 from datetime import datetime, time as dtime, timedelta
 
 from .common import (HISTORY_FILE, POSTED, STATE_FILE, gh_warning, load_config, load_json,
@@ -48,6 +49,31 @@ def image_base_url(cfg: dict) -> str:
     if not repo:
         raise SystemExit("Keine public_base_url gesetzt und kein GITHUB_REPOSITORY – Bilder-URL unbekannt.")
     return f"https://raw.githubusercontent.com/{repo}/{branch}"
+
+
+def publish_once(ig, urls: list[str], caption: str) -> tuple[str, str | None]:
+    """Postet das Karussell genau einmal. Gibt (media_id, timestamp) zurück; timestamp ist nur
+    gesetzt, wenn der Beitrag schon vorher online war und bloß nachgetragen wird.
+    Schlägt schon die Prüfung fehl, bricht der Lauf ab – lieber kein Post als ein doppelter."""
+    online = ig.find_carousel(caption)
+    if online:
+        gh_warning(f"Schon online, wird nur nachgetragen: {online.get('permalink', online['id'])}")
+        return online["id"], online.get("timestamp")
+    try:
+        return ig.publish_carousel(urls, caption), None
+    except Exception as e:  # noqa: BLE001 – Meta meldet manchmal Fehler, obwohl der Post online ging
+        print(f"Fehler beim Veröffentlichen: {e} – prüfe, ob der Post trotzdem online ist", flush=True)
+        for _ in range(4):
+            time.sleep(15)
+            try:
+                online = ig.find_carousel(caption)
+            except Exception as e2:  # noqa: BLE001
+                print(f"Prüfung fehlgeschlagen: {e2}", flush=True)
+                continue
+            if online:
+                gh_warning(f"Meta meldete einen Fehler, der Post ist aber online: {e}")
+                return online["id"], None
+        raise
 
 
 def main() -> None:
@@ -109,12 +135,16 @@ def main() -> None:
 
     from .instagram import Instagram  # erst hier, damit Dry-Run ohne Token geht
     ig = Instagram(cfg)
-    media_id = ig.publish_carousel(urls, post["caption_final"])
+    media_id, online_since = publish_once(ig, urls, post["caption_final"])
+    posted_at = tz_now
+    if online_since:
+        posted_at = datetime.strptime(online_since, "%Y-%m-%dT%H:%M:%S%z").astimezone(tz_now.tzinfo)
+        slot = None
     permalink = ig.permalink(media_id)
     print(f"✓ Veröffentlicht: {media_id} {permalink}")
 
     post["published"] = {"media_id": media_id, "permalink": permalink,
-                         "posted_at": tz_now.isoformat(timespec="minutes"), "slot": slot or "manuell"}
+                         "posted_at": posted_at.isoformat(timespec="minutes"), "slot": slot or "manuell"}
     (item / "post.json").write_text(json.dumps(post, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     POSTED.mkdir(exist_ok=True)
     shutil.move(str(item), str(POSTED / item.name))
@@ -122,7 +152,7 @@ def main() -> None:
     entry = {
         "folder": item.name, "title": post["title"], "pillar": post["pillar"], "format": post.get("format", ""),
         "media_id": media_id, "permalink": permalink,
-        "posted_at": tz_now.isoformat(timespec="minutes"), "slot": slot or "manuell",
+        "posted_at": posted_at.isoformat(timespec="minutes"), "slot": slot or "manuell",
     }
     history.append(entry)
     save_json(HISTORY_FILE, history)
