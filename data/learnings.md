@@ -1,4 +1,4 @@
-# Learnings (Stand 01.01.2027, 9 ausgewertete Posts)
+# Learnings (Stand 02.01.2027, 9 ausgewertete Posts)
 
 ## Uhrzeiten (Ø Reichweite, Anzahl)
 - manuell: 0 (2)
